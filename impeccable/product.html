@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korvan Creatine – Kreatin-Monohydrat-Pulver, 281 g</title>
+<meta name="description" content="Kreatin-Monohydrat-Pulver mit einem einzigen Inhaltsstoff. 5.000 mg pro Portion, geschmacksneutral, 281 g Dose.">
+<meta name="theme-color" content="#0F1A16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#ECEDE8;--ground-2:#E1E3DC;--rule:#C6CBC2;
+  --enamel:#0F1A16;--enamel-2:#1D2B25;--on-enamel-2:#A9B8B0;
+  --green:#00874F;--green-d:#006E40;--yellow:#FFCE00;
+  --ink:#0F1A16;--ink-2:#46524C;
+  --f-sign:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-text:"Barlow",system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --line-x:22px;--gut:50px;--pad:20px;--maxw:1240px;--hdr:56px;
+}
+@media (min-width:900px){:root{--line-x:44px;--gut:112px;--pad:48px;--hdr:64px}}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 16px);scrollbar-color:var(--enamel) var(--ground-2)}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--f-text);font-feature-settings:"tnum" 1;accent-color:var(--green);caret-color:var(--green)}
+::selection{background:var(--yellow);color:var(--enamel)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--f-sign);font-weight:600;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--enamel);outline-offset:2px;box-shadow:0 0 0 6px var(--yellow);border-radius:4px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* line bullet: the route sign */
+.bullet{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--green);color:#fff;font:700 20px/1 var(--f-sign);flex:none}
+.bullet.on-green{background:#fff;color:var(--green)}
+
+/* announcement */
+.announce{background:var(--green);color:#fff;font-size:14px;text-align:center;padding:8px var(--pad)}
+.announce button{background:none;border:0;padding:2px 6px;margin-left:2px;font-weight:600;letter-spacing:.06em;color:#fff;border-bottom:1.5px dashed #fff;border-radius:0}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;height:var(--hdr);background:var(--enamel);color:#fff;display:flex;align-items:center;gap:10px;padding:0 12px 0 var(--pad)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none}
+.brand .word{font:600 24px/1 var(--f-sign);letter-spacing:.01em}
+.now{display:flex;align-items:center;gap:7px;min-width:0;flex:1 1 auto;justify-content:flex-start;height:40px;padding:0 10px;margin-left:6px;background:var(--enamel-2);border:0;border-radius:20px;color:#fff;font-size:14px;max-width:260px}
+.now-dot{width:12px;height:12px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 3px var(--enamel);flex:none}
+.now-lbl{color:var(--on-enamel-2);white-space:nowrap}
+.now-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now .ico{width:16px;height:16px;margin-left:auto;transition:transform .3s var(--ease)}
+.now[aria-expanded="true"] .ico{transform:rotate(180deg)}
+.nav-d{display:none}
+.cart-btn{position:relative;display:grid;place-items:center;width:44px;height:44px;margin-left:auto;background:none;border:0;border-radius:22px;color:#fff;flex:none}
+.cart-btn .count{position:absolute;top:3px;right:1px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--yellow);color:var(--enamel);font:700 12px/19px var(--f-text);text-align:center}
+.cart-btn .count[data-n="0"]{background:var(--enamel-2);color:var(--on-enamel-2)}
+@media (max-width:440px){.now-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media (min-width:900px){
+  .hdr{gap:28px;padding-right:var(--pad)}
+  .brand .word{font-size:28px}
+  .now{flex:0 1 auto;max-width:320px}
+  .nav-d{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:16px}
+  .nav-d a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+  .nav-d a:hover{border-color:var(--green)}
+  .cart-btn{margin-left:0}
+}
+
+/* station list (the line map) */
+.stations{position:fixed;z-index:39;top:var(--hdr);left:0;right:0;background:var(--enamel);color:#fff;padding:8px var(--pad) 22px;border-bottom:6px solid var(--green);transform-origin:top;animation:drop .35s var(--ease)}
+.stations[hidden]{display:none}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.stations ol{list-style:none;margin:0;padding:0 0 0 2px;position:relative;max-width:var(--maxw)}
+.stations ol::before{content:"";position:absolute;left:10px;top:20px;bottom:20px;width:6px;border-radius:3px;background:var(--green)}
+.stations li a{position:relative;display:flex;align-items:center;gap:16px;min-height:44px;padding:4px 0;text-decoration:none;font:600 22px/1.1 var(--f-sign)}
+.stations li a::before{content:"";width:14px;height:14px;margin-left:3px;border-radius:50%;background:#fff;border:4px solid var(--enamel);box-sizing:content-box;position:relative;z-index:1}
+.stations li a[aria-current="true"]::before{background:var(--yellow)}
+.stations li a:hover{color:var(--yellow)}
+.stations .pages{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;padding-top:14px;border-top:1px solid var(--enamel-2);font-size:15px}
+.stations .pages a{color:var(--on-enamel-2);min-height:44px;display:inline-flex;align-items:center}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 22px;border:0;border-radius:8px;font:600 18px/1 var(--f-text);text-decoration:none;transition:background-color .2s,transform .2s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-white{background:#fff;color:var(--enamel)}
+.btn-white:hover{background:var(--yellow)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-d)}
+.btn .amt{font-weight:600;padding-left:12px;border-left:1.5px solid currentColor}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* hero: the destination sign */
+.hero-sign{background:var(--green);color:#fff}
+.hero-in{max-width:var(--maxw);margin:0 auto;padding:26px var(--pad) 30px}
+.hero h1{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;font-size:clamp(46px,12.4vw,104px);line-height:.95;letter-spacing:-.015em}
+.hero h1 .bullet{width:46px;height:46px;font-size:32px;border-radius:10px;margin-top:3px}
+.hero .lede{margin-top:16px;font-size:18px;max-width:34ch}
+.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:22px}
+.hero-act .btn{flex:1 1 100%}
+.hero-act a.more{color:#fff;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.hero-photo{margin:0;background:var(--enamel)}
+.hero-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media (min-width:900px){
+  .hero-in{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:end;padding:64px var(--pad) 56px var(--gut)}
+  .hero h1{margin-left:calc(var(--line-x) - var(--gut) - 23px);gap:20px}
+  .hero h1 .bullet{width:64px;height:64px;font-size:44px;border-radius:13px;margin-top:10px}
+  .hero .lede{margin-top:0;font-size:20px}
+  .hero-act .btn{flex:0 1 auto}
+  .hero-photo img{aspect-ratio:auto;height:min(70vh,680px);object-position:50% 42%}
+}
+
+/* the route: one line through the whole page */
+.route{position:relative;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad) 0 var(--gut)}
+.route::before{content:"";position:absolute;z-index:1;left:calc(var(--line-x) - 3px);top:0;bottom:0;width:6px;background:var(--green)}
+.route .track{position:absolute;z-index:3;left:calc(var(--line-x) - 13px);top:0;bottom:56px;width:26px;pointer-events:none}
+.route .marker{position:sticky;top:46vh;display:block;width:26px;height:26px;border-radius:50%;background:var(--yellow);border:5px solid var(--enamel)}
+.route .terminus{position:absolute;z-index:1;left:calc(var(--line-x) - 18px);bottom:0;width:36px;height:6px;background:var(--green);border-radius:3px}
+.stop{position:relative;padding:76px 0 0}
+.stop>.dot{position:absolute;z-index:2;left:calc(var(--line-x) - var(--gut) - 12px);top:84px;width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid var(--enamel);transition:background-color .3s}
+.stop.passed>.dot{background:var(--green)}
+.stop.here>.dot{background:var(--yellow)}
+.stop-h{display:table;font-size:clamp(34px,9vw,60px);max-width:16ch;padding:.1em .28em .14em;margin-left:-.06em;border-radius:6px;background:var(--enamel);color:#fff}
+.enamel .stop-h{background:var(--green)}
+.on-green .stop-h{background:var(--enamel)}
+.stop-h+.stop-p,.stop-h+.note{margin-top:16px}
+/* station names on the rail (wide screens) */
+.stop>.dot::after{display:none}
+@media (min-width:1200px){
+  :root{--gut:236px}
+  .stop>.dot::after{display:block;content:attr(data-name);position:absolute;left:30px;top:-3px;white-space:nowrap;font:600 19px/1 var(--f-sign);color:var(--ink)}
+  .enamel>.dot::after,.on-green>.dot::after{color:#fff}
+}
+/* branches: on wide screens a list leaves the main line as a horizontal branch */
+@media (min-width:900px){
+  .branch{position:relative;padding-top:44px !important}
+  .branch::before{content:"";position:absolute;z-index:1;top:13px;left:calc(var(--line-x) - var(--gut));right:0;height:6px;border-radius:3px;background:var(--green)}
+  .branch>li.sub::before,.branch>div.sub::before{display:block !important;left:0;top:-38px}
+}
+.stop-p{margin-top:14px;max-width:58ch;color:var(--ink-2)}
+@media (min-width:900px){.stop{padding-top:128px}.stop>.dot{top:140px}}
+
+/* sub-stops (small stations hanging off the line) */
+.sub{position:relative}
+.sub::before{content:"";position:absolute;z-index:2;left:calc(var(--line-x) - var(--gut) - 7px);top:var(--sub-top,6px);width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--enamel)}
+
+/* facts as a timetable */
+.timetable{width:100%;margin-top:28px;border-collapse:collapse;font-size:17px}
+.timetable th,.timetable td{text-align:left;padding:14px 0;border-top:1px solid var(--rule);vertical-align:baseline}
+.timetable tr:last-child th,.timetable tr:last-child td{border-bottom:1px solid var(--rule)}
+.timetable th{font:600 26px/1.1 var(--f-sign);width:42%;padding-right:12px}
+.timetable td{color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1.5px solid var(--enamel);border-radius:18px;font-size:15px;font-weight:500}
+.chips .ico{width:16px;height:16px;color:var(--green);stroke-width:2.4}
+.assure{display:grid;gap:4px;margin-top:22px;font-size:15px;color:var(--ink-2)}
+@media (min-width:900px){
+  .facts-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:end}
+  .timetable{margin-top:0}
+}
+
+/* how-to: three steps */
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:26px}
+.steps li{--sub-top:4px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.steps .bullet{grid-row:span 2;width:34px;height:34px;font-size:22px;background:var(--enamel)}
+.steps h3{font-size:26px;align-self:center}
+.steps p{color:var(--ink-2);grid-column:2}
+@media (min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.steps li.sub::before{display:none}}
+
+/* day stations */
+.day{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:40px}
+.day li{--sub-top:-2px}
+.day figure{margin:0}
+.day img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:var(--ground-2)}
+.day h3{font-size:30px;margin-top:4px;hyphens:auto;overflow-wrap:break-word}
+.day p{margin-top:6px;color:var(--ink-2);max-width:46ch}
+.day .txt{margin-top:14px}
+@media (min-width:900px){
+  .day{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+  .day img{aspect-ratio:4/5}
+  .day h3{font-size:26px}
+}
+
+/* product on enamel */
+.enamel{color:#fff}
+.route{isolation:isolate;--xs:max(0px,(100vw - var(--maxw)) / 2)}
+.enamel::after,.stop.on-green::after{content:"";position:absolute;z-index:-1;inset:0 calc(-1 * var(--pad) - var(--xs)) 0 calc(-1 * var(--gut) - var(--xs));background:var(--enamel)}
+.stop.on-green::after{background:var(--green)}
+body{overflow-x:clip}
+.stop.enamel{padding-bottom:64px;margin-top:76px;padding-top:56px}
+.stop.enamel>.dot{top:64px;border-color:#fff;background:var(--enamel)}
+.stop.enamel.passed>.dot{background:var(--green)}
+.stop.enamel.here>.dot{background:var(--yellow)}
+.enamel .stop-p{color:var(--on-enamel-2)}
+.pdp-mini{display:grid;gap:26px;margin-top:26px}
+.pdp-mini .shot{margin:0;background:#E9EAE6;border-radius:6px;overflow:hidden}
+.pdp-mini .shot img{width:100%;aspect-ratio:1/1;object-fit:contain}
+@media (min-width:900px){
+  .stop.enamel{padding:96px 0 96px;margin-top:128px}
+  .stop.enamel>.dot{top:104px}
+  .pdp-mini{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:40px}
+}
+
+/* buy widget (shared with the product page) */
+.buy{display:grid;gap:20px}
+.buy fieldset{border:0;margin:0;padding:0;min-width:0}
+.buy legend{font:600 20px/1.1 var(--f-sign);margin-bottom:10px;padding:0}
+.modes{display:grid;gap:8px}
+.opt{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 12px;min-height:60px;padding:10px 14px;border:2px solid currentColor;border-radius:8px;cursor:pointer;transition:background-color .2s,color .2s}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .tick{width:20px;height:20px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center}
+.opt .tick::after{content:"";width:10px;height:10px;border-radius:50%;background:currentColor;transform:scale(0);transition:transform .2s var(--ease)}
+.opt b{font-weight:600}
+.opt small{grid-column:2 / span 2;font-size:14px}
+.opt .tag{font:700 15px/1 var(--f-sign);padding:5px 8px;border-radius:5px;background:var(--yellow);color:var(--enamel)}
+.opt:has(input:checked) .tick::after{transform:scale(1)}
+.opt:has(input:focus-visible){outline:3px solid var(--enamel);outline-offset:2px;box-shadow:0 0 0 6px var(--yellow)}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pack{position:relative;display:grid;justify-items:center;gap:2px;padding:12px 4px;border:2px solid currentColor;border-radius:8px;text-align:center;cursor:pointer;transition:background-color .2s,color .2s}
+.pack input{position:absolute;opacity:0;pointer-events:none}
+.pack b{font:600 24px/1 var(--f-sign)}
+.pack span{font-size:14px}
+.pack:has(input:focus-visible){outline:3px solid var(--enamel);outline-offset:2px;box-shadow:0 0 0 6px var(--yellow)}
+/* on enamel */
+.enamel .opt:has(input:checked),.enamel .pack:has(input:checked){background:#fff;color:var(--enamel)}
+/* on green */
+.on-green .opt,.on-green .pack{border-color:rgba(255,255,255,.75)}
+.on-green .opt:has(input:checked),.on-green .pack:has(input:checked){background:#fff;color:var(--enamel);border-color:#fff}
+.total{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;padding-top:14px;border-top:1.5px solid currentColor}
+.total>span:last-child{white-space:nowrap;margin-left:auto}
+.total .price{font:700 40px/1 var(--f-sign);color:var(--yellow);white-space:nowrap}
+.on-green .total .price{color:#fff}
+.total .per{font-size:15px}
+.total s{margin-right:8px;font-size:22px;font-weight:500}
+.buy .fine{font-size:14px}
+.buy .btn{width:100%}
+.enamel .buy .more{color:#fff;justify-self:start;min-height:44px;display:inline-flex;align-items:center}
+
+/* reviews */
+.quotes{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:34px}
+.quotes li{--sub-top:8px}
+.quotes blockquote{margin:0;font:500 27px/1.15 var(--f-sign);max-width:30ch}
+.stars{display:flex;gap:2px;color:var(--green);margin-bottom:10px}
+.stars .ico{width:18px;height:18px;fill:currentColor;stroke:none}
+.quotes .who{margin-top:10px;font-size:15px;color:var(--ink-2)}
+.sample{display:inline-block;margin-left:8px;padding:2px 8px;border:1px solid var(--ink-2);border-radius:10px;font-size:13px}
+.note{margin-top:12px;font-size:15px;color:var(--ink-2);max-width:58ch}
+@media (min-width:900px){.quotes{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.quotes li.sub::before{display:none}}
+
+/* faq */
+.faq{margin-top:26px;padding-top:6px;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:12px 0;font:600 22px/1.15 var(--f-sign);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ico{transition:transform .3s var(--ease)}
+.faq details[open] summary .ico{transform:rotate(45deg)}
+.faq .a{padding:0 0 18px;color:var(--ink-2);max-width:62ch}
+.faq .a p+p{margin-top:8px}
+.ask{margin-top:22px;font-size:16px}
+@media (min-width:900px){.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}.faq{margin-top:0}}
+
+/* newsletter: green flood at the end of the line */
+.on-green{color:#fff}
+.stop.on-green{margin-top:76px;padding:56px 0 64px}
+.stop.on-green::before{content:"";position:absolute;z-index:1;left:calc(var(--line-x) - var(--gut) - 3px);top:0;bottom:40px;width:6px;background:#fff}
+.route .terminus{background:#fff;bottom:40px}
+.stop.on-green>.dot{top:64px}
+.on-green .stop-p{color:#fff}
+.news{display:grid;gap:24px;margin-top:4px}
+.news img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.news form{display:grid;gap:10px;margin-top:20px;max-width:460px}
+.news label{font-weight:500}
+.news .row{display:flex;gap:8px}
+.news input{flex:1;min-width:0;height:54px;padding:0 14px;border:2px solid #fff;border-radius:8px;background:var(--green-d);color:#fff;font:inherit}
+.news input::placeholder{color:#D7EEE2}
+.news input[aria-invalid="true"]{border-color:var(--yellow)}
+.news .msg{min-height:1.4em;font-size:15px;font-weight:500}
+.news .legal{font-size:14px}
+@media (min-width:900px){.stop.on-green{padding:96px 0 104px;margin-top:128px}.stop.on-green>.dot{top:104px}.news{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}}
+
+/* footer */
+.ftr{background:var(--enamel);color:#fff;padding:56px var(--pad) 40px}
+.ftr-in{max-width:var(--maxw);margin:0 auto;display:grid;gap:34px}
+.ftr .brand .word{font-size:30px}
+.ftr-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+.ftr h2{font-size:20px;color:var(--on-enamel-2);font-weight:500;margin-bottom:8px}
+.ftr ul{list-style:none;margin:0;padding:0}
+.ftr li a{display:inline-flex;min-height:40px;align-items:center;text-decoration:none}
+.ftr li a:hover{text-decoration:underline}
+.ftr .small{font-size:14px;color:var(--on-enamel-2);max-width:72ch}
+.ftr .bottom{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;padding-top:20px;border-top:1px solid var(--enamel-2);font-size:14px;color:var(--on-enamel-2)}
+.ftr .bottom button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:.2em;min-height:40px}
+@media (min-width:900px){.ftr{padding:80px var(--pad) 40px var(--gut)}.ftr-in{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.ftr-cols{grid-template-columns:repeat(3,minmax(0,1fr))}.ftr .small,.ftr .bottom{grid-column:1 / -1}}
+
+/* cart drawer */
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(15,26,22,.5);opacity:0;transition:opacity .3s}
+.scrim.open{opacity:1}
+.drawer{position:fixed;z-index:61;top:0;right:0;bottom:0;width:min(420px,100%);display:flex;flex-direction:column;background:var(--ground);box-shadow:-20px 0 50px -20px rgba(15,26,22,.45);transform:translateX(100%);transition:transform .45s var(--ease)}
+.drawer.open{transform:none}
+.drawer[hidden],.scrim[hidden]{display:none}
+.drawer-hd{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 20px;min-height:var(--hdr);background:var(--green);color:#fff}
+.drawer-hd h2{font-size:28px;flex:1}
+.icon-btn{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:22px;background:none;color:inherit}
+.drawer-body{flex:1;overflow:auto;padding:8px 20px;overscroll-behavior:contain}
+.lines{list-style:none;margin:0;padding:0}
+.line{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.line img{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:6px}
+.line h3{font:600 21px/1.1 var(--f-sign)}
+.line .meta{font-size:14px;color:var(--ink-2)}
+.line .amt{font-weight:600;text-align:right}
+.qty{display:inline-flex;align-items:center;margin-top:8px;border:1.5px solid var(--enamel);border-radius:8px}
+.qty button{width:40px;height:40px;border:0;background:none;display:grid;place-items:center}
+.qty output{min-width:24px;text-align:center;font-weight:600}
+.rm{background:none;border:0;padding:0;margin-top:8px;font-size:14px;color:var(--ink-2);text-decoration:underline;text-underline-offset:.2em;min-height:40px}
+.empty{padding:36px 0;display:grid;gap:14px;justify-items:start}
+.empty h3{font-size:28px}
+.empty p{color:var(--ink-2)}
+.drawer-ft{padding:16px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);display:grid;gap:10px;background:var(--ground)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-size:17px}
+.sum strong{font:700 30px/1 var(--f-sign)}
+.drawer-ft .fine{font-size:14px;color:var(--ink-2)}
+.drawer-ft .btn{width:100%}
+
+/* product page: gallery + green buy box */
+.pdp-in{max-width:var(--maxw);margin:0 auto}
+.gal{background:var(--ground-2)}
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track figure{flex:0 0 100%;margin:0;scroll-snap-align:start;aspect-ratio:1/1;background:var(--ground-2)}
+.gal-track img{width:100%;height:100%;object-fit:cover}
+.gal-track .pack-bg{background:#E9EAE6}
+.gal-track .pack-bg img{object-fit:contain;padding:6%}
+.gal-ctl{display:flex;align-items:center;gap:12px;padding:10px var(--pad)}
+.gal-n{font:600 18px/1 var(--f-sign);min-width:44px}
+.thumbs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.thumbs button{flex:none;width:48px;height:48px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#fff}
+.thumbs button[aria-current="true"]{border-color:var(--enamel)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.buybox{background:var(--green);padding:26px var(--pad) 30px}
+.buybox h1{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font-size:clamp(44px,12vw,72px);line-height:.95}
+.buybox h1 .bullet{width:42px;height:42px;font-size:28px;border-radius:9px}
+.buy-lede{margin-top:14px;font-size:18px;max-width:40ch}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:20px 0 24px;border-top:1.5px solid #fff;border-bottom:1.5px solid #fff;font:600 19px/1.15 var(--f-sign)}
+.specs li{padding:10px 8px 10px 0}
+.specs li+li{padding-left:10px;border-left:1.5px solid #fff}
+.assure-g{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.assure-g li{display:inline-flex;align-items:center;gap:6px}
+.assure-g .ico{width:16px;height:16px;stroke-width:2.4}
+@media (min-width:900px){
+  .pdp-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;padding:0 var(--pad) 0 var(--gut)}
+  .gal{position:sticky;top:calc(var(--hdr) + 24px);margin:32px 0;background:none}
+  .gal-track figure{border-radius:8px;overflow:hidden}
+  .gal-ctl{padding:14px 0}
+  .thumbs button{width:64px;height:64px}
+  .buybox{margin:24px 0 0 40px;padding:28px 32px 32px;border-radius:10px}
+  .buybox h1{font-size:60px}
+  .buy-lede{margin-top:10px}
+  .specs{margin:14px 0 18px}
+  .buybox .buy{gap:14px}
+  .buybox .modes{grid-template-columns:1fr 1fr}
+  .buybox .opt small{grid-column:1 / -1}
+  .gal{margin:24px 0}
+}
+
+/* benefits */
+.benefit{display:grid;gap:30px}
+.perks{margin:28px 0 0;display:grid;gap:22px}
+.perks .sub{--sub-top:6px}
+.perks dt{font:600 26px/1.1 var(--f-sign)}
+.perks dd{margin:4px 0 0;color:var(--ink-2);max-width:46ch}
+.benefit-img{margin:0}
+.benefit-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+@media (min-width:900px){.benefit{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center}}
+
+/* supplement facts: a printed timetable panel */
+.facts-panel{margin-top:28px;background:#fff;border:2px solid var(--enamel);border-radius:8px;overflow:hidden}
+.sfacts{width:100%;border-collapse:collapse}
+.sfacts caption{text-align:left;padding:12px 16px;background:var(--enamel);color:#fff;font:600 26px/1.1 var(--f-sign)}
+.sfacts th,.sfacts td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--rule)}
+.sfacts thead th{font-size:14px;font-weight:500;color:var(--ink-2)}
+.sfacts thead th:last-child,.sfacts td{text-align:right}
+.sfacts tbody th{font:600 22px/1.15 var(--f-sign)}
+.sfacts td{font:700 26px/1 var(--f-sign);color:var(--green)}
+.label-rows{margin:0;padding:4px 16px}
+.label-rows div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.label-rows dt{font-weight:600}
+.label-rows dd{margin:0;color:var(--ink-2)}
+.warn{padding:12px 16px 16px;font-size:14px;color:var(--ink-2)}
+.label-rows.on-dark{padding:0;margin-top:22px}
+.label-rows.on-dark div{border-color:var(--enamel-2);grid-template-columns:1fr}
+.label-rows.on-dark dd{color:var(--on-enamel-2)}
+@media (min-width:900px){.facts-panel{margin-top:0}}
+.pdp-mini .shot img{aspect-ratio:4/3;object-fit:cover}
+
+/* sticky mobile buy bar */
+.sticky-buy{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom)) var(--pad);background:var(--enamel);color:#fff;transform:translateY(110%);transition:transform .4s var(--ease)}
+.sticky-buy.show{transform:none}
+.sb-txt{display:grid;min-width:0}
+.sb-name{font:600 19px/1.1 var(--f-sign)}
+.sb-sel{font-size:13px;color:var(--on-enamel-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb-price{font:700 24px/1 var(--f-sign);color:var(--yellow)}
+.sticky-buy .btn{min-height:48px;padding:0 16px;font-size:16px}
+@media (min-width:900px){.sticky-buy{display:none}}
+@media (prefers-reduced-motion:reduce){.sticky-buy{transition:none}}
+
+/* toast */
+.toast{position:fixed;z-index:70;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;padding:12px 18px;border-radius:24px;background:var(--enamel);color:#fff;font-size:15px;font-weight:500;pointer-events:none;transition:opacity .3s,transform .4s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* split-flap state change */
+.fl{display:inline-block;white-space:pre;animation:flap .5s var(--ease) both}
+@keyframes flap{from{transform:perspective(240px) rotateX(-88deg);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .fl,.stations{animation:none}
+  .drawer,.scrim,.toast,.btn,.opt,.pack{transition:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+</svg>
+
+<div class="announce"><p>10 % auf deine erste Bestellung: <button type="button" data-copy="WELCOME10" aria-label="Code WELCOME10 kopieren">WELCOME10</button></p></div>
+
+<header class="hdr">
+  <a class="brand" href="index.html" aria-label="Korvan Startseite"><span class="bullet">K</span><span class="word">korvan</span></a>
+  <button class="now" type="button" aria-expanded="false" aria-controls="stations"><span class="now-dot" aria-hidden="true"></span><span class="now-lbl">Du bist hier:</span><span class="now-name" data-now>Start</span><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></button>
+  <nav class="nav-d" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="#inhalt">Inhaltsstoffe</a><a href="#so-gehts">Anwendung</a><a href="#fragen">Fragen</a><a href="#">Bestellung verfolgen</a></nav>
+  <button class="cart-btn" type="button" data-open-cart aria-label="Warenkorb öffnen"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span class="count" data-count data-n="0">0</span></button>
+</header>
+<nav class="stations" id="stations" hidden aria-label="Haltestellen dieser Seite">
+  <ol data-station-list></ol>
+  <div class="pages"><a href="index.html">Startseite</a><a href="product.html">Korvan Creatine</a><a href="#">Bestellung verfolgen</a><a href="#">Abo verwalten</a></div>
+</nav>
+
+<main>
+  <section class="pdp" data-stop="Produkt" id="produkt" aria-labelledby="h-prod">
+    <div class="pdp-in">
+      <div class="gal">
+        <div class="gal-track" data-gal tabindex="0" role="region" aria-label="Produktbilder, zum Blättern wischen">
+          <figure class="pack-bg"><img src="img/95d8d2-product-photo.webp" width="848" height="1000" alt="Packshot: Korvan Creatine Monohydrate, Dose mit 281 g" fetchpriority="high"></figure>
+          <figure><img src="img/01f5cf-product-photo.webp" width="1024" height="1024" loading="lazy" alt="Korvan-Dose auf einem Steinpodest mit Messlöffel voll Pulver"></figure>
+          <figure><img src="img/288ac7-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Hand nimmt eine Portion Pulver mit dem Messlöffel aus der geöffneten Dose"></figure>
+          <figure><img src="img/725c0c-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Korvan-Dose neben einem Schälchen Pulver und einem Glas Wasser"></figure>
+          <figure><img src="img/e788d0-product-photo.webp" width="1024" height="1024" loading="lazy" alt="Korvan-Dose in einer geöffneten Versandbox mit Seidenpapier"></figure>
+        </div>
+        <div class="gal-ctl">
+          <span class="gal-n" aria-live="polite"><span data-gal-n>1</span> / 5</span>
+          <div class="thumbs" role="group" aria-label="Bild auswählen">
+            <button type="button" data-thumb="0" aria-label="Bild 1" aria-current="true"><img src="img/95d8d2-product-photo.webp" alt=""></button>
+            <button type="button" data-thumb="1" aria-label="Bild 2"><img src="img/01f5cf-product-photo.webp" alt=""></button>
+            <button type="button" data-thumb="2" aria-label="Bild 3"><img src="img/288ac7-product-photo.webp" alt=""></button>
+            <button type="button" data-thumb="3" aria-label="Bild 4"><img src="img/725c0c-product-photo.webp" alt=""></button>
+            <button type="button" data-thumb="4" aria-label="Bild 5"><img src="img/e788d0-product-photo.webp" alt=""></button>
+          </div>
+        </div>
+      </div>
+      <div class="buybox on-green">
+        <h1 id="h-prod"><span class="bullet on-green" aria-hidden="true">K</span><span>Korvan Creatine</span></h1>
+        <p class="buy-lede">Kreatin-Monohydrat-Pulver. Ein Inhaltsstoff, 5.000 mg pro Portion, löst sich in Wasser oder Saft.</p>
+        <ul class="specs"><li>5.000 mg<br>pro Portion</li><li>1<br>Inhaltsstoff</li><li>281 g<br>pro Dose</li></ul>
+        <form class="buy" data-buy data-main-buy novalidate>
+          <fieldset><legend>Wie möchtest du bestellen?</legend>
+            <div class="modes">
+              <label class="opt"><input type="radio" name="mode" value="abo" checked><span class="tick" aria-hidden="true"></span><b>Abo</b><span class="tag">−25 %</span><small>Lieferung alle 28 Tage, jederzeit kündbar</small></label>
+              <label class="opt"><input type="radio" name="mode" value="once"><span class="tick" aria-hidden="true"></span><b>Einmalkauf</b><span></span><small>Eine Lieferung</small></label>
+            </div>
+          </fieldset>
+          <fieldset><legend>Wie viele Dosen?</legend>
+            <div class="packs">
+              <label class="pack"><input type="radio" name="packs" value="1" checked><b>1 Dose</b><span data-pp="1">29,99 €</span></label>
+              <label class="pack"><input type="radio" name="packs" value="2"><b>2 Dosen</b><span data-pp="2">25,00 € / Dose</span></label>
+              <label class="pack"><input type="radio" name="packs" value="3"><b>3 Dosen</b><span data-pp="3">23,33 € / Dose</span></label>
+            </div>
+          </fieldset>
+          <div class="total" aria-live="polite"><span class="per" data-per>1 Dose, Einmalkauf</span><span><s data-was hidden></s><span class="price" data-price>29,99 €</span></span></div>
+          <button class="btn btn-white" type="submit" data-main-add>In den Warenkorb</button>
+          <p class="fine" data-abo-note>Mit dem Abo stimmst du einer Zahlung alle 28 Tage zum angezeigten Preis zu, bis du kündigst.</p>
+          <ul class="assure-g"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Jederzeit kündbar</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Rückgabe innerhalb der Frist</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Sichere Kasse</li></ul>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="route">
+    <span class="track" aria-hidden="true"><span class="marker"></span></span>
+
+    <section class="stop" id="vorteile" data-stop="Vorteile" aria-labelledby="h-vorteile">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="benefit">
+        <div>
+          <h2 class="stop-h" id="h-vorteile">Dein tägliches Kreatin. Ohne Aufwand.</h2>
+          <p class="stop-p">Dein Tag ist voll genug. Deine Kreatin-Routine darf einfach sein.</p>
+          <dl class="perks">
+            <div class="sub"><dt>Für Trainingstage gemacht</dt><dd>Passt direkt in deine Trainingstage, damit dein Kopf bei der nächsten Einheit bleibt.</dd></div>
+            <div class="sub"><dt>Ein Messlöffel am Tag</dt><dd>Mehr musst du dir nicht merken.</dd></div>
+            <div class="sub"><dt>Schmeckt nach nichts</dt><dd>Kein Aroma. Es passt in jedes Getränk, das du sowieso magst.</dd></div>
+          </dl>
+        </div>
+        <figure class="benefit-img"><img src="img/288ac7-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Hand nimmt mit dem Messlöffel Pulver aus der Korvan-Dose, daneben ein Glas Wasser"></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="inhalt" data-stop="Inhaltsstoffe" aria-labelledby="h-inhalt">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="facts-grid">
+        <div>
+          <h2 class="stop-h" id="h-inhalt">Was in deiner Portion steckt.</h2>
+          <p class="stop-p">Ein Inhaltsstoff. Die vollständigen Angaben stehen auch auf dem Etikett.</p>
+          <ul class="chips" aria-label="Rezeptur">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>glutenfrei</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>laktosefrei</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>ohne Gentechnik</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>maisfrei</li>
+          </ul>
+        </div>
+        <div class="facts-panel">
+          <table class="sfacts">
+            <caption>Nährwertangaben</caption>
+            <thead><tr><th scope="col">Pro Portion (1 Messlöffel)</th><th scope="col">Menge</th></tr></thead>
+            <tbody><tr><th scope="row">Kreatin-Monohydrat</th><td>5.000 mg</td></tr></tbody>
+          </table>
+          <dl class="label-rows">
+            <div><dt>Zutaten</dt><dd>Kreatin-Monohydrat</dd></div>
+            <div><dt>Inhalt</dt><dd>281 g Pulver</dd></div>
+            <div><dt>Verzehr</dt><dd>1 Messlöffel täglich in etwa 240 ml Wasser oder Saft</dd></div>
+          </dl>
+          <p class="warn">Die empfohlene Tagesdosis nicht überschreiten. Bei Schwangerschaft, in der Stillzeit oder bei Einnahme von Medikamenten vorher ärztlich beraten lassen. Außerhalb der Reichweite von Kindern aufbewahren.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stop" id="so-gehts" data-stop="Anwendung" aria-labelledby="h-so">
+      <span class="dot" aria-hidden="true"></span>
+      <h2 class="stop-h" id="h-so">So nimmst du es.</h2>
+      <p class="stop-p">Ein Messlöffel in etwa 240 ml Flüssigkeit, in Sekunden fertig, ohne weitere Schritte.</p>
+      <ol class="steps branch">
+        <li class="sub"><span class="bullet" aria-hidden="true">1</span><h3>Messlöffel nehmen</h3><p>Eine Portion sind 5.000 mg Kreatin-Monohydrat.</p></li>
+        <li class="sub"><span class="bullet" aria-hidden="true">2</span><h3>In dein Getränk rühren</h3><p>Etwa 240 ml Wasser oder Saft reichen.</p></li>
+        <li class="sub"><span class="bullet" aria-hidden="true">3</span><h3>Jeden Tag wiederholen</h3><p>Zu der Tageszeit, die in deinen Alltag passt.</p></li>
+      </ol>
+    </section>
+
+    <section class="stop" id="dein-tag" data-stop="Dein Tag" aria-labelledby="h-tag">
+      <span class="dot" aria-hidden="true"></span>
+      <h2 class="stop-h" id="h-tag">Passt an jede Haltestelle deines Tages.</h2>
+      <p class="stop-p">Du brauchst keine neue Gewohnheit. Häng die Portion an eine, die du schon hast.</p>
+      <ol class="day branch">
+        <li class="sub"><figure><img src="img/402229-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Korvan-Dose auf der Fensterbank, dahinter Sonnenaufgang, daneben eine Tasse"></figure><div class="txt"><h3>Mit dem Morgenkaffee</h3><p>Die Dose steht neben der Tasse. Ein Löffel ins Glas, bevor der Tag losgeht.</p></div></li>
+        <li class="sub"><figure><img src="img/6193ba-product-photo.webp" width="1024" height="1024" loading="lazy" alt="Frau mit Handtuch über der Schulter hält draußen eine Dose Korvan Creatine"></figure><div class="txt"><h3>Nach dem Spaziergang</h3><p>Zurück von draußen, ein Glas Wasser, Portion rein.</p></div></li>
+        <li class="sub"><figure><img src="img/c33061-product-photo.webp" width="1024" height="1536" loading="lazy" alt="Korvan-Dose in einer offenen Schreibtischschublade neben Notizbuch und Stift"></figure><div class="txt"><h3>In der Schreibtischschublade</h3><p>Für die Tage im Büro. Die Dose wartet da, wo du sie siehst.</p></div></li>
+        <li class="sub"><figure><img src="img/84502e-product-photo.webp" width="1024" height="1536" loading="lazy" alt="Hand nimmt mit dem Messlöffel Pulver aus der Korvan-Dose in der Küche"></figure><div class="txt"><h3>Vor dem Training</h3><p>Im Shaker anrühren und mitnehmen.</p></div></li>
+        <li class="sub"><figure><img src="img/edc1d1-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Mann sitzt entspannt im Sessel mit einem Glas in der Hand, daneben die Korvan-Dose"></figure><div class="txt"><h3>Wieder zu Hause</h3><p>Aufs Sofa, Getränk in die Hand, Tag abgehakt.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="stop enamel" id="neu" data-stop="Neu bei Kreatin" aria-labelledby="h-neu">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="pdp-mini">
+        <div>
+          <h2 class="stop-h" id="h-neu">Neu bei Kreatin? Fang hier an.</h2>
+          <p class="stop-p">Korvan Creatine ist Kreatin-Monohydrat-Pulver: ein einziger Inhaltsstoff, 5.000 mg pro Portion, eingerührt in Wasser oder Saft.</p>
+          <dl class="label-rows on-dark">
+            <div><dt>Für wen</dt><dd>Erwachsene, die regelmäßig trainieren und eine einfache tägliche Routine mögen.</dd></div>
+            <div><dt>Bevor du startest</dt><dd>Lies Inhaltsstoffe und Verzehrempfehlung. Bist du unsicher, ob Kreatin zu dir passt, frag eine medizinische Fachperson.</dd></div>
+          </dl>
+          <a class="btn btn-green" href="#produkt" style="margin-top:26px">Zur Auswahl</a>
+        </div>
+        <figure class="shot"><img src="img/4c99ed-product-photo.webp" width="1536" height="1024" loading="lazy" alt="Korvan-Dose auf einer hellen Fensterbank, daneben ein Glas Wasser"></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="stimmen" data-stop="Stimmen" aria-labelledby="h-stimmen">
+      <span class="dot" aria-hidden="true"></span>
+      <h2 class="stop-h" id="h-stimmen">Was Leute im Alltag damit machen.</h2>
+      <p class="note">Beispieltexte für diesen Entwurf. Im Shop erscheinen hier die echten Bewertungen deiner Kundinnen und Kunden.</p>
+      <ul class="quotes branch">
+        <li class="sub"><div class="stars" aria-label="5 von 5 Sternen"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><blockquote>„Schmeckt wirklich nach nichts. Ich rühre es morgens in meinen Saft und denke nicht weiter drüber nach.“</blockquote><p class="who">Lena <span class="sample">Musterbewertung</span></p></li>
+        <li class="sub"><div class="stars" aria-label="5 von 5 Sternen"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><blockquote>„Ein Messlöffel, fertig. Die Dose steht bei mir in der Schreibtischschublade.“</blockquote><p class="who">Jonas <span class="sample">Musterbewertung</span></p></li>
+        <li class="sub"><div class="stars" aria-label="4 von 5 Sternen"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico" style="opacity:.25"><use href="#i-star"/></svg></div><blockquote>„Bin neu bei Kreatin und fand gut, dass nur ein Inhaltsstoff drin ist.“</blockquote><p class="who">Aylin <span class="sample">Musterbewertung</span></p></li>
+      </ul>
+    </section>
+
+    <section class="stop" id="fragen" data-stop="Fragen" aria-labelledby="h-fragen">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="faq-grid">
+        <div>
+          <h2 class="stop-h" id="h-fragen">Fragen, beantwortet.</h2>
+          <p class="stop-p">Alles, was du vor der ersten Dose wissen willst.</p>
+          <p class="ask">Noch etwas offen? <a href="#">Schreib uns</a>, wir antworten per E-Mail.</p>
+        </div>
+        <div class="faq">
+          <details><summary>Wie nehme ich Kreatin-Monohydrat?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Ein Messlöffel am Tag, also 5.000 mg, in etwa 240 ml Wasser oder Saft einrühren und trinken. Die empfohlene Tagesdosis nicht überschreiten.</p></div></details>
+          <details><summary>Was ist drin?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Nur Kreatin-Monohydrat, 5.000 mg pro Portion. Glutenfrei, laktosefrei, ohne Gentechnik, maisfrei.</p></div></details>
+          <details><summary>Was sollte ich vorher wissen?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Bist du schwanger, stillst du oder nimmst du Medikamente, sprich vorher mit einer Ärztin oder einem Arzt. Außerhalb der Reichweite von Kindern aufbewahren.</p></div></details>
+          <details><summary>Wie funktioniert das Abo?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Du sparst 25 % und bekommst alle 28 Tage eine neue Lieferung. Du kannst jederzeit kündigen.</p></div></details>
+          <details><summary>Wohin und wie schnell liefert ihr?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Lieferländer und Versandzeit siehst du an der Kasse, bevor du bezahlst.</p></div></details>
+          <details><summary>Kann ich zurückgeben?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="a"><p>Ja. Passt es nicht für dich, schick es innerhalb der Rückgabefrist zurück.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="stop on-green" id="post" data-stop="Newsletter" aria-labelledby="h-post">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="news">
+        <div>
+          <h2 class="stop-h" id="h-post">Neuigkeiten, ohne Lärm.</h2>
+          <p class="stop-p">Neue Produkte und Angebote per E-Mail. Für deine erste Bestellung gibt es 10 % mit dem Code WELCOME10.</p>
+          <form data-news novalidate>
+            <label for="nl-mail">Deine E-Mail-Adresse</label>
+            <div class="row"><input id="nl-mail" type="email" name="email" autocomplete="email" placeholder="name@beispiel.de" aria-describedby="nl-msg"><button class="btn btn-white" type="submit">Eintragen</button></div>
+            <p class="msg" id="nl-msg" role="status"></p>
+            <p class="legal">Mit dem Eintragen stimmst du zu, E-Mails von Korvan zu erhalten. Abmelden geht jederzeit. <a href="#">Datenschutz</a></p>
+          </form>
+        </div>
+        <img src="img/e9ea63-product-photo.webp" width="1024" height="1536" loading="lazy" alt="Frau sitzt am Fenster und schaut hinaus, neben ihr eine Korvan-Dose">
+      </div>
+    </section>
+    <span class="terminus" aria-hidden="true"></span>
+  </div>
+</main>
+
+<div class="sticky-buy" data-sticky aria-hidden="true">
+  <div class="sb-txt"><span class="sb-name">Korvan Creatine</span><span class="sb-sel" data-sb-sel>1 Dose, Abo alle 28 Tage</span></div>
+  <span class="sb-price" data-sb-price>22,49 €</span>
+  <button class="btn btn-green" type="button" data-sb-add tabindex="-1">In den Warenkorb</button>
+</div>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div>
+      <a class="brand" href="index.html" aria-label="Korvan Startseite"><span class="bullet">K</span><span class="word">korvan</span></a>
+      <p class="small" style="margin-top:14px">Einfach gebaut. Für den Alltag gemacht.</p>
+    </div>
+    <div class="ftr-cols">
+      <div><h2>Entdecken</h2><ul><li><a href="#">Alle Produkte</a></li><li><a href="product.html">Korvan Creatine</a></li><li><a href="#">Über Korvan</a></li></ul></div>
+      <div><h2>Hilfe</h2><ul><li><a href="#">Bestellung verfolgen</a></li><li><a href="#">Abo verwalten</a></li><li><a href="#">Kontakt</a></li></ul></div>
+      <div><h2>Rechtliches</h2><ul><li><a href="#">AGB</a></li><li><a href="#">Datenschutz</a></li><li><a href="#">Widerrufsrecht</a></li><li><a href="#">Impressum</a></li></ul></div>
+    </div>
+    <p class="small">Nahrungsergänzungsmittel. Die empfohlene tägliche Verzehrmenge nicht überschreiten. Nahrungsergänzungsmittel sind kein Ersatz für eine abwechslungsreiche und ausgewogene Ernährung und eine gesunde Lebensweise. Außerhalb der Reichweite von kleinen Kindern aufbewahren.</p>
+    <div class="bottom"><span>© 2026 Korvan. Alle Rechte vorbehalten.</span><span>Sichere Kasse</span><button type="button">Cookie-Einstellungen</button></div>
+  </div>
+</footer>
+
+<div class="scrim" data-scrim hidden></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-h" hidden>
+  <div class="drawer-hd"><span class="bullet on-green" aria-hidden="true">K</span><h2 id="cart-h">Dein Warenkorb</h2><button class="icon-btn" type="button" data-close-cart aria-label="Warenkorb schließen"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="drawer-body">
+    <ul class="lines" data-lines></ul>
+    <div class="empty" data-empty><h3>Noch leer.</h3><p>Eine Dose reicht für den Anfang.</p><a class="btn btn-green" href="product.html">Zu Korvan Creatine</a></div>
+  </div>
+  <div class="drawer-ft" data-foot>
+    <div class="sum"><span>Zwischensumme</span><strong data-subtotal>0,00 €</strong></div>
+    <p class="fine">Versand und Steuern berechnen wir an der Kasse.</p>
+    <button class="btn btn-green" type="button" data-checkout>Zur Kasse</button>
+    <p class="fine" data-checkout-note hidden>Das ist ein Designentwurf. Im Shop geht es hier zur Kasse.</p>
+  </div>
+</aside>
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script>
+(() => {
+  const PRICE = {1: 29.99, 2: 49.99, 3: 69.99};
+  const ABO = 0.75;
+  const IMG = 'img/95d8d2-product-photo.webp';
+  const KEY = 'korvan-linie-cart';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const eur = n => n.toLocaleString('de-DE', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' €';
+  const unit = (p, m) => m === 'abo' ? Math.round(PRICE[p] * ABO * 100) / 100 : PRICE[p];
+  const label = (p, m) => (p === 1 ? '1 Dose' : p + ' Dosen') + ', ' + (m === 'abo' ? 'Abo alle 28 Tage' : 'Einmalkauf');
+
+  // split-flap: state changes cascade per character
+  function flip(el, text) {
+    if (!el || el.textContent === text) return;
+    if (reduce) { el.textContent = text; return; }
+    el.textContent = '';
+    [...text].forEach((c, i) => { const s = document.createElement('span'); s.className = 'fl'; s.textContent = c; s.style.animationDelay = i * 26 + 'ms'; el.appendChild(s); });
+  }
+
+  // toast
+  const toast = $('[data-toast]'); let tt;
+  function say(msg) { toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2200); }
+
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); say('Code ' + b.dataset.copy + ' kopiert'); }
+    catch { say('Code: ' + b.dataset.copy); }
+  }));
+
+  // cart
+  let cart = [];
+  try { cart = JSON.parse(localStorage.getItem(KEY)) || []; } catch { cart = []; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch {} };
+  const drawer = $('#cart'), scrim = $('[data-scrim]');
+  let lastFocus = null;
+
+  function render() {
+    const n = cart.reduce((a, l) => a + l.qty, 0);
+    $$('[data-count]').forEach(c => { flip(c, String(n)); c.dataset.n = n; });
+    $$('[data-open-cart]').forEach(b => b.setAttribute('aria-label', 'Warenkorb öffnen, ' + n + (n === 1 ? ' Artikel' : ' Artikel')));
+    const ul = $('[data-lines]');
+    ul.innerHTML = '';
+    cart.forEach((l, i) => {
+      const li = document.createElement('li');
+      li.className = 'line';
+      li.innerHTML = `<img src="${IMG}" alt="" width="72" height="72"><div><h3>Korvan Creatine</h3><p class="meta">${label(l.packs, l.mode)}</p>
+        <div class="qty"><button type="button" data-dec aria-label="Eins weniger"><svg class="ico"><use href="#i-minus"/></svg></button><output aria-live="polite">${l.qty}</output><button type="button" data-inc aria-label="Eins mehr"><svg class="ico"><use href="#i-plus"/></svg></button></div><br>
+        <button class="rm" type="button" data-rm>Entfernen</button></div><p class="amt">${eur(unit(l.packs, l.mode) * l.qty)}</p>`;
+      $('[data-inc]', li).onclick = () => { l.qty++; commit(); };
+      $('[data-dec]', li).onclick = () => { l.qty > 1 ? l.qty-- : cart.splice(i, 1); commit(); };
+      $('[data-rm]', li).onclick = () => { cart.splice(i, 1); commit(); say('Entfernt'); };
+      ul.appendChild(li);
+    });
+    $('[data-empty]').hidden = cart.length > 0;
+    $('[data-foot]').hidden = cart.length === 0;
+    flip($('[data-subtotal]'), eur(cart.reduce((a, l) => a + unit(l.packs, l.mode) * l.qty, 0)));
+  }
+  function commit() { save(); render(); }
+
+  function add(packs, mode) {
+    const hit = cart.find(l => l.packs === packs && l.mode === mode);
+    hit ? hit.qty++ : cart.push({packs, mode, qty: 1});
+    commit(); openCart();
+  }
+  function openCart() {
+    lastFocus = document.activeElement;
+    drawer.hidden = scrim.hidden = false;
+    requestAnimationFrame(() => { drawer.classList.add('open'); scrim.classList.add('open'); });
+    document.body.style.overflow = 'hidden';
+    $('[data-close-cart]').focus();
+  }
+  function closeCart() {
+    drawer.classList.remove('open'); scrim.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => { drawer.hidden = scrim.hidden = true; }, reduce ? 0 : 420);
+    lastFocus && lastFocus.focus();
+  }
+  $$('[data-open-cart]').forEach(b => b.addEventListener('click', openCart));
+  $('[data-close-cart]').addEventListener('click', closeCart);
+  scrim.addEventListener('click', closeCart);
+  drawer.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeCart();
+    if (e.key === 'Tab') {
+      const f = $$('a[href],button:not([disabled]),input', drawer).filter(x => x.offsetParent);
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+  $('[data-checkout]').addEventListener('click', () => { $('[data-checkout-note]').hidden = false; });
+  $$('[data-quick-add]').forEach(b => b.addEventListener('click', () => add(1, 'once')));
+
+  // buy widgets
+  $$('[data-buy]').forEach(form => {
+    const upd = () => {
+      const p = +form.packs.value, m = form.mode.value;
+      flip($('[data-price]', form), eur(unit(p, m)));
+      const was = $('[data-was]', form);
+      was.hidden = m !== 'abo'; was.textContent = m === 'abo' ? eur(PRICE[p]) : '';
+      $('[data-per]', form).textContent = label(p, m);
+      [1, 2, 3].forEach(k => { const el = $(`[data-pp="${k}"]`, form); el.textContent = k === 1 ? eur(unit(1, m)) : eur(unit(k, m) / k) + ' / Dose'; });
+      const sub = $('[data-abo-note]', form); if (sub) sub.hidden = m !== 'abo';
+      form.dispatchEvent(new CustomEvent('buychange', {detail: {p, m}, bubbles: true}));
+    };
+    form.addEventListener('change', upd);
+    form.addEventListener('submit', e => { e.preventDefault(); add(+form.packs.value, form.mode.value); });
+    upd();
+  });
+
+  // newsletter
+  $$('[data-news]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault();
+    const i = f.email, msg = $('.msg', f);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value.trim())) {
+      i.setAttribute('aria-invalid', 'true'); msg.textContent = 'Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.de.'; i.focus(); return;
+    }
+    i.removeAttribute('aria-invalid'); msg.textContent = 'Danke, du bist eingetragen.'; f.reset();
+  }));
+
+  // the line: which station are you at?
+  const stops = $$('[data-stop]');
+  const nowBtn = $('.now'), list = $('#stations'), ol = $('[data-station-list]');
+  stops.forEach(s => { const d = $('.dot', s); if (d) d.dataset.name = s.dataset.stop; const li = document.createElement('li'); li.innerHTML = `<a href="#${s.id}">${s.dataset.stop}</a>`; ol.appendChild(li); });
+  const links = $$('a', ol);
+  function setHere(idx) {
+    stops.forEach((s, i) => { s.classList.toggle('passed', i < idx); s.classList.toggle('here', i === idx); });
+    links.forEach((a, i) => a.setAttribute('aria-current', i === idx ? 'true' : 'false'));
+    flip($('[data-now]'), stops[idx].dataset.stop);
+  }
+  let current = -1;
+  const pick = () => {
+    const y = innerHeight * .46; let idx = 0;
+    stops.forEach((s, i) => { if (s.getBoundingClientRect().top <= y) idx = i; });
+    if (idx !== current) { current = idx; setHere(idx); }
+  };
+  let raf = 0;
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; pick(); }); }, {passive: true});
+  pick();
+
+  function toggleList(open) {
+    if (open) list.style.top = $('.hdr').getBoundingClientRect().bottom + 'px';
+    list.hidden = !open; nowBtn.setAttribute('aria-expanded', String(open));
+    if (open) (links[current] || links[0]).focus();
+  }
+  nowBtn.addEventListener('click', () => toggleList(list.hidden));
+  list.addEventListener('click', e => { if (e.target.closest('a')) toggleList(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { toggleList(false); nowBtn.focus(); } });
+  document.addEventListener('click', e => { if (!list.hidden && !list.contains(e.target) && !nowBtn.contains(e.target)) toggleList(false); });
+
+  // gallery
+  const track = $('[data-gal]'), thumbs = $$('[data-thumb]');
+  const go = i => track.scrollTo({left: track.clientWidth * i, behavior: reduce ? 'auto' : 'smooth'});
+  thumbs.forEach(b => b.addEventListener('click', () => go(+b.dataset.thumb)));
+  track.addEventListener('scroll', () => {
+    const i = Math.round(track.scrollLeft / track.clientWidth);
+    $('[data-gal-n]').textContent = i + 1;
+    thumbs.forEach((b, k) => b.setAttribute('aria-current', String(k === i)));
+  }, {passive: true});
+  track.addEventListener('keydown', e => {
+    const i = Math.round(track.scrollLeft / track.clientWidth);
+    if (e.key === 'ArrowRight') go(Math.min(4, i + 1));
+    if (e.key === 'ArrowLeft') go(Math.max(0, i - 1));
+  });
+
+  // sticky buy bar mirrors the main buy box
+  const main = $('[data-main-buy]'), bar = $('[data-sticky]'), mainAdd = $('[data-main-add]');
+  const sync = () => {
+    const p = +main.packs.value, m = main.mode.value;
+    $('[data-sb-sel]').textContent = label(p, m);
+    flip($('[data-sb-price]'), eur(unit(p, m)));
+  };
+  main.addEventListener('buychange', sync); sync();
+  $('[data-sb-add]').addEventListener('click', () => add(+main.packs.value, main.mode.value));
+  new IntersectionObserver(([e]) => {
+    const show = !e.isIntersecting;
+    bar.classList.toggle('show', show);
+    bar.setAttribute('aria-hidden', String(!show));
+    $('[data-sb-add]').tabIndex = show ? 0 : -1;
+    document.body.style.paddingBottom = show && innerWidth < 900 ? bar.offsetHeight + 'px' : '';
+  }).observe(mainAdd);
+
+  render();
+})();
+</script>
+</body>
+</html>

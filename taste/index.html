@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="de" data-type="product" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korvan Creatine: Kreatin ohne Geschmack für dein Training</title>
+<meta name="description" content="Kreatin-Monohydrat als Pulver, 5.000 mg pro Portion, eine Zutat. Die Dose mit 281 g kostet 29,99 €, im Abo alle 28 Tage 25 % weniger.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korvan Creatine: Kreatin ohne Geschmack">
+<meta property="og:description" content="Kreatin-Monohydrat, 5.000 mg pro Portion, 281 g für 29,99 €.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f7f7">
+<!-- <link rel="canonical" href="https://[the store's domain]/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f7f7f7; --p-surface: #ebebeb; --p-ink: #0d2a1c; --p-muted: #5f6b64;
+  --p-accent: #f6e016; --p-accent-ink: #0d2a1c; --p-action: #0d2a1c; --p-action-ink: #f7f7f7;
+  --p-inv-bg: #0d2a1c; --p-inv-surface: #1c3629; --p-inv-ink: #f7f7f7; --p-inv-muted: #97a39c;
+  --p-inv-accent: #f6e016; --p-inv-accent-ink: #0d2a1c; --p-inv-action: #f6e016; --p-inv-action-ink: #0d2a1c;
+  --font-display: "Figtree", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+}
+</style>
+<!-- page CSS: only what sits inside a visual or the order card, and what the kit lacks (the cart) -->
+<style>
+/* the cart in the bar: a plain word with its count, kept in the bar at every width */
+.nav__cart { display: inline-flex; align-items: center; gap: var(--s-2); height: 44px; padding: 0 var(--s-2); border: 0; background: none; color: var(--ink); font: 500 15px/1 var(--font-text); cursor: pointer; flex: none; }
+.nav__cart b { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 12px; background: var(--p-accent); color: var(--p-accent-ink); font-weight: 500; font-size: 13px; }
+@media (max-width: 1023px) { .nav__cart { margin-left: auto; } .nav .nav__cart + .nav__actions { margin-left: 0; } }
+@media (max-width: 639px) { :root:has(> body > nav.actionbar) .nav:not(.is-open) .nav__cart + .nav__actions + .nav__toggle { margin-left: 0; } }
+/* the hero's picture element fills the frame like a bare img */
+.hero__media > picture { position: absolute; inset: 0; display: block; }
+.menu-card .panel { --p-h: 200px; }
+.menu-card .panel > img { width: 100%; height: 100%; object-fit: cover; }
+/* the order card: the photograph and the card one height */
+.buy__photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; background: var(--surface); min-height: 100%; }
+@media (max-width: 1023px) { .buy__photo { aspect-ratio: 4 / 5; min-height: 0; } }
+@media (max-width: 639px) { .buy__photo { aspect-ratio: auto; height: 620px; } }
+.opt { min-height: 48px; }
+.buy { gap: var(--s-4); }
+.buy.card { --card-pad: var(--s-5); }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); }
+.buy legend { margin-bottom: var(--s-1); }
+/* the questions' photograph beside them */
+.faq__pic { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 1 / 1; }
+@media (max-width: 1023px) { .faq__pic { aspect-ratio: 16 / 10; } }
+/* screens at the tablet and the phone: the pair stays two-up, long sections take two screens */
+@media (max-width: 1023px) { #geschmack .grid { grid-template-columns: 1fr 1fr; } #geschmack .pair__pic { grid-column: auto; aspect-ratio: 4 / 5; } .develop { aspect-ratio: 16 / 10; } }
+@media (min-width: 640px) and (max-width: 1023px) {
+  #geschmack .pair__pic { aspect-ratio: 3 / 5; }
+  #produkt .grid > .buy { grid-column: 1 / span 7; }
+  #produkt .grid > .buy__photo { grid-column: 8 / -1; aspect-ratio: auto; min-height: 100%; }
+  #faq .faq__pic { aspect-ratio: 8 / 3; }
+}
+@media (max-width: 639px) { #geschmack .pair__pic { aspect-ratio: 1 / 2; } #faq .faq__pic { aspect-ratio: auto; height: 600px; } }
+.faq__pic > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.buy__photo { position: relative; }
+.buy__photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.buy { display: grid; gap: var(--s-5); align-content: start; }
+.buy fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.buy legend { font-size: var(--t-label); font-weight: 500; color: var(--muted); margin-bottom: var(--s-2); padding: 0; }
+.opt { position: relative; display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: var(--s-3); min-height: 56px; padding: var(--s-2) var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-md); cursor: pointer; background: var(--bg); }
+.opt input { appearance: none; width: 20px; height: 20px; margin: 0; border: 1.5px solid var(--ink); border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
+.opt input:checked::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+.opt:has(input:checked) { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.opt__name { font-weight: 500; }
+.opt__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
+.opt__price { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.opt__tag { display: inline-block; margin-left: var(--s-2); padding: 2px 8px; border-radius: 10px; background: var(--p-accent); color: var(--p-accent-ink); font-size: 13px; font-weight: 500; }
+.buy__total { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4); padding-top: var(--s-4); border-top: 1px solid var(--line); }
+.buy__total strong { font: var(--display-weight) var(--t-h3)/1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.buy .btn { width: 100%; justify-content: center; }
+/* the pair: two photographs, one ratio */
+.pair__pic { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 5 / 4; }
+.pair__pic > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* picture-develops: the brand band's one photograph beside the rows */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit, 560px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-6); } }
+/* the newsletter field in the dark footer */
+.news { display: grid; gap: var(--s-3); }
+.news__row { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+@media (max-width: 639px) { .news__row > * { flex: 1 1 100%; } }
+.news input { flex: 1; min-width: 0; height: 48px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: transparent; color: var(--ink); font: 400 16px var(--font-text); }
+.news .btn { flex: none; }
+/* the cart drawer */
+.cart { margin: 0 0 0 auto; width: min(440px, 100vw); max-width: 100vw; height: 100dvh; max-height: 100dvh; padding: 0; border: 0; background: var(--p-bg); color: var(--p-ink); }
+.cart::backdrop { background: color-mix(in oklab, var(--p-ink) 45%, transparent); }
+.cart[open] { display: grid; grid-template-rows: auto 1fr auto; }
+.cart__head { display: flex; align-items: center; justify-content: space-between; padding: var(--s-4) var(--s-5); border-bottom: 1px solid var(--line); }
+.cart__head h2 { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: 0; }
+.cart__x, .cart__q button { width: 44px; height: 44px; display: inline-grid; place-items: center; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: none; color: var(--p-ink); cursor: pointer; font: 400 20px/1 var(--font-text); }
+.cart__list { list-style: none; margin: 0; padding: var(--s-2) var(--s-5); overflow-y: auto; }
+.cart__item { display: grid; grid-template-columns: 72px 1fr; gap: var(--s-4); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.cart__item img { width: 72px; height: 72px; object-fit: cover; border-radius: var(--r-sm); }
+.cart__item p { margin: 0; }
+.cart__meta { color: var(--p-muted); font-size: var(--t-small); }
+.cart__row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); margin-top: var(--s-2); }
+.cart__q { display: inline-flex; align-items: center; gap: var(--s-2); }
+.cart__q output { min-width: 24px; text-align: center; font-variant-numeric: tabular-nums; }
+.cart__rm { border: 0; background: none; color: var(--p-muted); text-decoration: underline; cursor: pointer; font: 400 var(--t-small) var(--font-text); min-height: 44px; }
+.cart__empty { padding: var(--s-6) 0; color: var(--p-muted); }
+.cart__foot { display: grid; gap: var(--s-3); padding: var(--s-5); border-top: 1px solid var(--line); }
+.cart__sum { display: flex; justify-content: space-between; font-weight: 500; font-variant-numeric: tabular-nums; }
+.cart__foot .btn { width: 100%; justify-content: center; }
+.cart__note { color: var(--p-muted); font-size: var(--t-small); margin: 0; }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js"><link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+</head>
+<body>
+<!-- type: product (site-kind other)
+     deal: hero film (no play control: the store has no film, the poster is the client's photograph), nav nav-cards,
+     close close-word, footer footer-dark, rhythm brand-band, buttons arrow, mark dots, palette offwhite-bottle-yellow,
+     type figtree, radius soft
+     moments: pinned-chapters in #routine (the three training-day steps), picture-develops in #marke (the brand band's photograph) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Korvan</a>
+    <nav class="nav__links" aria-label="Hauptmenü">
+      <div class="nav__item">
+        <a class="nav__link" href="product.html">Kreatin <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="product.html#kaufen">
+              <div class="panel"><img src="img/tub-front.webp" width="848" height="1000" alt="Die Dose Korvan Creatine von vorn" loading="lazy" data-source="client" data-subject="product"></div>
+              <span class="t-card">Korvan Creatine</span>
+              <span class="t-small muted">281 g Pulver, eine, zwei oder drei Dosen</span>
+            </a>
+            <a class="menu-card span-4" href="product.html#zutaten">
+              <div class="panel"><img src="img/scoop-powder.webp" width="1536" height="1024" alt="Ein Messlöffel Pulver auf Marmor" loading="lazy" data-source="client" data-subject="detail"></div>
+              <span class="t-card">Nährwerte</span>
+              <span class="t-small muted">Eine Zutat, 5.000 mg pro Portion</span>
+            </a>
+            <a class="menu-card span-4" href="product.html#anwendung">
+              <div class="panel"><img src="img/morning-coffee.webp" width="1536" height="1024" alt="Die Dose neben einer Tasse Kaffee am Fenster" loading="lazy" data-source="client" data-subject="use"></div>
+              <span class="t-card">Anwendung</span>
+              <span class="t-small muted">Ein Messlöffel am Tag in Wasser oder Saft</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#geschmack">Geschmack</a></div>
+      <div class="nav__item"><a class="nav__link" href="#routine">Routine</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Fragen</a></div>
+    </nav>
+    <button class="nav__cart" type="button" data-cart-open aria-haspopup="dialog">Warenkorb <b data-cart-count>0</b></button>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#produkt">Kreatin kaufen</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <dialog class="cart" aria-labelledby="cart-h" data-cart>
+    <div class="cart__head"><h2 id="cart-h">Dein Warenkorb</h2><button class="cart__x" type="button" data-cart-close aria-label="Warenkorb schließen">&times;</button></div>
+    <ul class="cart__list" data-cart-list></ul>
+    <div class="cart__foot">
+      <p class="cart__sum"><span>Zwischensumme</span><span data-cart-sum>0,00 €</span></p>
+      <button class="btn btn--primary" type="button" data-cart-checkout>Zur Kasse gehen</button>
+      <p class="cart__note">Mit dem Code WELCOME10 sparst du an der Kasse 10 % auf deine erste Bestellung.</p>
+    </div>
+  </dialog>
+</header>
+
+<main id="top">
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <picture>
+          <source media="(max-width: 639px)" srcset="img/hero-hand-dark-tall.webp">
+          <img src="img/hero-hand-dark.webp" width="1536" height="1024" alt="Eine Hand öffnet die Dose Korvan Creatine auf einem dunklen Tisch, daneben ein Glas Wasser" style="--ly-pos: 50% 40%; --ly-pos-phone: 50% 30%" fetchpriority="high" data-source="client" data-subject="product">
+        </picture>
+        <div class="hero__over">
+          <div>
+            <p class="hero-notice">10 % auf deine erste Bestellung mit dem Code WELCOME10</p>
+            <h1 id="hero-h">Kreatin ohne Geschmack für dein Training</h1>
+            <p class="hero__lead">Reines Kreatin-Monohydrat, 5.000 mg pro Portion. Es schmeckt nach nichts, also rührst du es in das Getränk, das du sowieso trinkst.</p>
+            <div class="btn-row"><a class="btn btn--primary" href="#produkt">Kreatin kaufen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#routine">Anwendung ansehen</a></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="produkt" style="--hm: 2" aria-labelledby="produkt-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="produkt-h">Drei Größen. <span class="muted">Im Abo 25 % günstiger.</span></h2>
+      </div>
+      <div class="grid">
+        <form class="card buy span-6" data-buy aria-label="Korvan Creatine bestellen">
+          <fieldset>
+            <legend>Menge</legend>
+            <label class="opt"><input type="radio" name="packs" value="1" checked><span class="opt__name">1 Dose<small>29,99 € pro Dose</small></span><span class="opt__price">29,99 €</span></label>
+            <label class="opt"><input type="radio" name="packs" value="2"><span class="opt__name">2 Dosen<small>25,00 € pro Dose</small></span><span class="opt__price">49,99 €</span></label>
+            <label class="opt"><input type="radio" name="packs" value="3"><span class="opt__name">3 Dosen<small>23,33 € pro Dose</small></span><span class="opt__price">69,99 €</span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Kaufart</legend>
+            <label class="opt"><input type="radio" name="plan" value="abo" checked><span class="opt__name">Abo<span class="opt__tag">−25 %</span><small>Alle 28 Tage, jederzeit kündbar</small></span><span class="opt__price" data-price-abo>22,49 €</span></label>
+            <label class="opt"><input type="radio" name="plan" value="einmal"><span class="opt__name">Einmalkauf<small>Eine Lieferung</small></span><span class="opt__price" data-price-once>29,99 €</span></label>
+          </fieldset>
+          <button class="btn btn--primary" type="submit">Kreatin kaufen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          <span hidden data-buy-total></span>
+          <p class="form__status sr-only" role="status" data-buy-status></p>
+        </form>
+        <figure class="buy__photo span-6 start-7"><img src="img/tub-studio.webp" width="1200" height="1200" alt="Die Dose Korvan Creatine, 281 g, vor hellgrauem Grund" loading="lazy" data-source="client" data-subject="product"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="geschmack" aria-labelledby="geschmack-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="geschmack-h">Schmeckt nach nichts. <span class="muted">Passt in jedes Getränk.</span></h2>
+        <p>Kein Aroma: ein Messlöffel in Wasser oder Saft, in Sekunden angerührt.</p>
+      </div>
+      <div class="grid">
+        <figure class="pair__pic span-6"><img src="img/scoop-table.webp" width="1536" height="1024" alt="Ein Messlöffel Pulver über der offenen Dose, daneben ein Glas Wasser" loading="lazy" data-source="client" data-subject="use"></figure>
+        <figure class="pair__pic span-6"><img src="img/glass-water.webp" width="1024" height="1024" alt="Ein Glas Wasser im Sonnenlicht auf einem Leinentuch" loading="lazy" data-source="client" data-subject="detail" style="object-position: 50% 60%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- pinned-chapters (references/moments.md): the section is the host, two screens tall; three steps from the store's own routine -->
+  <section class="section" id="routine" style="--h: 2; --hm: 2" data-moment="pinned-chapters" aria-labelledby="routine-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="routine-h">Dein Trainingstag mit Korvan Creatine</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Vor dem Training: anrühren</h3>
+            <p>Gib einen Messlöffel in deinen Shaker und füll ihn mit Wasser oder Saft auf, bevor du losgehst.</p>
+            <figure class="mo-pc__visual"><img src="img/mix-counter.webp" alt="Eine Hand nimmt einen Messlöffel Pulver aus der Dose auf der Küchentheke" width="1024" height="1536" loading="lazy" data-source="client" data-subject="use"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Im Training: zwischen den Sätzen trinken</h3>
+            <p>Nimm zwischen zwei Übungen einen Schluck aus dem kalten Shaker.</p>
+            <figure class="mo-pc__visual"><img src="img/stretch-mat.webp" alt="Eine Frau dehnt sich auf der Matte, die Dose steht neben ihr" width="1024" height="1536" loading="lazy" data-source="client" data-subject="people"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Nach dem Training: aufs Sofa</h3>
+            <p>Zurück zu Hause setzt du dich mit deinem Drink aufs Sofa.</p>
+            <figure class="mo-pc__visual"><img src="img/sofa-drink.webp" alt="Ein Mann sitzt mit einem Glas auf dem Sofa, die Dose steht auf dem Tisch" width="1536" height="1024" loading="lazy" data-source="client" data-subject="people"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section ground-brand" id="marke" aria-labelledby="marke-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="marke-h">Korvan Creatine, einfach gebaut</h2>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Klare Etiketten<small>Jedes Produkt nennt alle Nährwerte und die empfohlene Anwendung.</small></span></li>
+          <li><span class="rows__name">Feste Standards<small>Glutenfrei, laktosefrei, ohne Gentechnik und maisfrei.</small></span></li>
+          <li><span class="rows__name">Einfache Rückgabe<small>Passt es nicht zu dir, schickst du es innerhalb von 30 Tagen zurück.</small></span></li>
+        </ul>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/woman-tub.webp" alt="Eine Frau mit Handtuch über der Schulter hält die Dose Korvan Creatine auf einem Weg in der Sonne" width="1024" height="1024" loading="lazy" data-source="client" data-subject="people"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="--hm: 2" aria-labelledby="fragen-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6 stack-5">
+        <div class="stack-4">
+          <h2 id="fragen-h">Fragen zu Korvan Creatine</h2>
+          <p>Etwas fehlt? <a class="link" href="mailto:hallo@korvan.example">Schreib uns eine E-Mail</a></p>
+        </div>
+      <div class="faq">
+        <div class="faq__item"><h3>Wie nehme ich Korvan Creatine?</h3><p>Rühr einen Messlöffel am Tag in etwa 240 ml Wasser oder Saft. Mehr ist nicht zu tun.</p></div>
+        <div class="faq__item"><h3>Welche Zutat steckt in der Dose?</h3><p>Nur Kreatin-Monohydrat, 5.000 mg pro Portion. Es gibt keine weiteren Zutaten.</p></div>
+        <div class="faq__item"><h3>Was sollte ich vor der ersten Portion wissen?</h3><p>Nimm nicht mehr als die empfohlene Tagesmenge. Bist du schwanger, stillst du oder nimmst du Medikamente, frag vorher deine Ärztin oder deinen Arzt.</p></div>
+        <div class="faq__item"><h3>Wie funktioniert das Abo alle 28 Tage?</h3><p>Du bekommst alle 28 Tage eine Lieferung und zahlst 25 % weniger. Kündigen kannst du jederzeit.</p></div>
+        <div class="faq__item"><h3>Kann ich meine Bestellung zurückschicken?</h3><p>Ja, innerhalb von 30 Tagen.</p></div>
+      </div>
+      </div>
+      <figure class="faq__pic span-6 start-7"><img src="img/reading-chair.webp" width="1536" height="1024" alt="Eine Frau liest im Sessel, im Regal hinter ihr steht die Dose Korvan Creatine" loading="lazy" data-source="client" data-subject="people"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Deine erste Dose Korvan Creatine</h2><p class="t-lead">281 g für 29,99 €, mit WELCOME10 sparst du 10 %.</p></div>
+        <a class="btn btn--primary" href="#produkt">Kreatin kaufen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Korvan</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-2 footer__col"><h3>Shop</h3><ul><li><a href="product.html">Korvan Creatine</a></li><li><a href="#produkt">Abo und Mengen</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Hilfe</h3><ul><li><a href="#faq">Fragen</a></li><li><a href="mailto:hallo@korvan.example">Kontakt</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Rechtliches</h3><ul><li><a href="rechtliches.html#agb">AGB</a></li><li><a href="rechtliches.html#datenschutz">Datenschutz</a></li><li><a href="rechtliches.html#widerruf">Widerrufsrecht</a></li><li><a href="rechtliches.html#impressum">Impressum</a></li></ul></div>
+        <form class="news span-5 start-8" action="mailto:newsletter@korvan.example" method="post" enctype="text/plain" data-endpoint="" novalidate>
+          <label for="news-email">E-Mail für den Newsletter</label>
+          <div class="news__row">
+            <input id="news-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="news-email-err">
+            <button class="btn btn--secondary" type="submit">Newsletter abonnieren</button>
+          </div>
+          <p class="field__error" id="news-email-err" hidden>Schreib eine E-Mail-Adresse mit @, etwa name@beispiel.de.</p>
+          <p class="form__status" role="status" data-form-status></p>
+        </form>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Korvan</span>
+        <span>Nahrungsergänzungsmittel. Kein Ersatz für eine abwechslungsreiche Ernährung.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Schnellaktionen">
+  <a class="btn btn--primary" href="#produkt">Kreatin kaufen</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script>
+/* the cart: one list in localStorage, shared by both pages; the order card adds to it, the drawer shows it */
+(() => {
+  const KEY = 'korvan-cart';
+  const PRICE = { 1: 29.99, 2: 49.99, 3: 69.99 };
+  const eur = (n) => n.toFixed(2).replace('.', ',') + ' €';
+  const price = (packs, plan) => Math.round(PRICE[packs] * (plan === 'abo' ? 0.75 : 1) * 100) / 100;
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
+  const save = (c) => { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {} render(); };
+  const dlg = document.querySelector('[data-cart]');
+  const list = dlg.querySelector('[data-cart-list]');
+  function render() {
+    const c = load();
+    const n = c.reduce((s, i) => s + i.qty, 0);
+    document.querySelectorAll('[data-cart-count]').forEach((b) => { b.textContent = n; });
+    document.querySelectorAll('[data-cart-open]').forEach((b) => b.setAttribute('aria-label', 'Warenkorb, ' + n + ' Artikel'));
+    dlg.querySelector('[data-cart-sum]').textContent = eur(c.reduce((s, i) => s + price(i.packs, i.plan) * i.qty, 0));
+    dlg.querySelector('[data-cart-checkout]').disabled = !n;
+    list.innerHTML = c.length ? '' : '<li class="cart__empty">Dein Warenkorb ist leer.</li>';
+    c.forEach((i, k) => {
+      const li = document.createElement('li');
+      li.className = 'cart__item';
+      li.innerHTML = '<img src="img/tub-front.webp" width="848" height="1000" alt="">' +
+        '<div><p>Korvan Creatine, ' + i.packs + (i.packs > 1 ? ' Dosen' : ' Dose') + '</p>' +
+        '<p class="cart__meta">' + (i.plan === 'abo' ? 'Abo alle 28 Tage, −25 %' : 'Einmalkauf') + ' · ' + eur(price(i.packs, i.plan)) + '</p>' +
+        '<div class="cart__row"><span class="cart__q"><button type="button" data-q="-1" aria-label="Eins weniger">−</button><output aria-live="polite">' + i.qty + '</output><button type="button" data-q="1" aria-label="Eins mehr">+</button></span>' +
+        '<button class="cart__rm" type="button" data-rm>Entfernen</button></div></div>';
+      li.querySelectorAll('[data-q]').forEach((b) => b.addEventListener('click', () => { const c2 = load(); c2[k].qty = Math.max(1, c2[k].qty + Number(b.dataset.q)); save(c2); }));
+      li.querySelector('[data-rm]').addEventListener('click', () => { const c2 = load(); c2.splice(k, 1); save(c2); });
+      list.appendChild(li);
+    });
+  }
+  const open = () => { render(); dlg.showModal(); };
+  document.querySelectorAll('[data-cart-open]').forEach((b) => b.addEventListener('click', open));
+  dlg.querySelector('[data-cart-close]').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  document.querySelectorAll('form[data-buy]').forEach((f) => {
+    const sync = () => {
+      const packs = Number(f.packs.value);
+      f.querySelector('[data-price-abo]').textContent = eur(price(packs, 'abo'));
+      f.querySelector('[data-price-once]').textContent = eur(price(packs, 'einmal'));
+      f.querySelector('[data-buy-total]').textContent = eur(price(packs, f.plan.value));
+    };
+    f.addEventListener('change', sync);
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const c = load(); const packs = Number(f.packs.value); const plan = f.plan.value;
+      const hit = c.find((i) => i.packs === packs && i.plan === plan);
+      if (hit) hit.qty += 1; else c.push({ packs, plan, qty: 1 });
+      save(c); open();
+      const st = f.querySelector('[data-buy-status]'); if (st) st.textContent = 'Korvan Creatine liegt im Warenkorb.';
+    });
+    sync();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
