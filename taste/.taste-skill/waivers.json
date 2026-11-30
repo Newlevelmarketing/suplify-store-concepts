@@ -1,0 +1,6 @@
+[
+  { "check": "section-gaps", "target": "section#geschmack / section#routine", "reason": "the dealt pinned-chapters moment (kit CSS, not editable) sets its own content about 248px under the section top at rest; the gap is the moment's, not the page's spacing" },
+  { "check": "section-gaps", "target": "section#zutaten / section#anwendung", "reason": "the dealt photo-chapters moment (kit CSS, not editable) sets its own head lower in its held section; the gap is the moment's, not the page's spacing" },
+  { "check": "hero-lines", "target": "section.hero h1", "reason": "stress test fills the h1 to 40 characters; the real h1 (28 characters) takes 2 lines at 390 and the hero fits; the next dealt pairing (Instrument) is already the editorial concept's face, and this concept must look different" },
+  { "check": "section-gaps", "target": "main#top > section.hero.hero--film / section#produkt", "reason": "at 390 system.css pads every section for the phone action bar (48 + 64) but the hero only by 24, as layout-v4 prescribes; every later gap is at least 208px, so the hero's 118px gap cannot be within 25% of the median" }
+]

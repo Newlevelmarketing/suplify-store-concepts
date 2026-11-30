@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:00:00Z",
+  "title": "Design System: Korvan Linie K",
+  "extensions": {
+    "colorMeta": {
+      "line-green": { "role": "primary", "displayName": "Linie K Green", "canonical": "#00874F", "tonalRamp": ["#04291A", "#063F27", "#015834", "#006E40", "#00874F", "#3FA877", "#9AD3B4", "#DDF1E6"] },
+      "line-green-deep": { "role": "primary", "displayName": "Deep Line Green", "canonical": "#006E40", "tonalRamp": ["#04291A", "#063F27", "#015834", "#006E40", "#00874F", "#3FA877", "#9AD3B4", "#DDF1E6"] },
+      "signal-yellow": { "role": "secondary", "displayName": "Signal Yellow", "canonical": "#FFCE00", "tonalRamp": ["#3D3000", "#6B5500", "#A08000", "#D4A900", "#FFCE00", "#FFDC4D", "#FFEA99", "#FFF7D6"] },
+      "enamel": { "role": "neutral", "displayName": "Enamel", "canonical": "#0F1A16", "tonalRamp": ["#070C0A", "#0F1A16", "#1D2B25", "#33433C", "#4E5F57", "#74857C", "#A9B8B0", "#DDE4E0"] },
+      "enamel-raised": { "role": "neutral", "displayName": "Raised Enamel", "canonical": "#1D2B25", "tonalRamp": ["#070C0A", "#0F1A16", "#1D2B25", "#33433C", "#4E5F57", "#74857C", "#A9B8B0", "#DDE4E0"] },
+      "enamel-muted-text": { "role": "neutral", "displayName": "Enamel Muted Text", "canonical": "#A9B8B0", "tonalRamp": ["#070C0A", "#0F1A16", "#1D2B25", "#33433C", "#4E5F57", "#74857C", "#A9B8B0", "#DDE4E0"] },
+      "platform-concrete": { "role": "neutral", "displayName": "Platform Concrete", "canonical": "#ECEDE8", "tonalRamp": ["#1E1F1C", "#3A3C36", "#5C5F57", "#82867C", "#A9ADA3", "#C6CBC2", "#E1E3DC", "#ECEDE8"] },
+      "platform-shade": { "role": "neutral", "displayName": "Platform Shade", "canonical": "#E1E3DC", "tonalRamp": ["#1E1F1C", "#3A3C36", "#5C5F57", "#82867C", "#A9ADA3", "#C6CBC2", "#E1E3DC", "#ECEDE8"] },
+      "rule-grey": { "role": "neutral", "displayName": "Rule Grey", "canonical": "#C6CBC2", "tonalRamp": ["#1E1F1C", "#3A3C36", "#5C5F57", "#82867C", "#A9ADA3", "#C6CBC2", "#E1E3DC", "#ECEDE8"] },
+      "ink-secondary": { "role": "neutral", "displayName": "Secondary Ink", "canonical": "#46524C", "tonalRamp": ["#141A17", "#26302B", "#36413C", "#46524C", "#5F6B65", "#838E88", "#B0B8B3", "#DFE3E1"] },
+      "sign-white": { "role": "neutral", "displayName": "Sign White", "canonical": "#FFFFFF", "tonalRamp": ["#2A2B29", "#4A4C48", "#6E706B", "#93958F", "#B8BAB4", "#DADBD7", "#F2F2F0", "#FFFFFF"] },
+      "pack-plate": { "role": "neutral", "displayName": "Pack Plate", "canonical": "#E9EAE6", "tonalRamp": ["#1E1F1C", "#3A3C36", "#5C5F57", "#82867C", "#A9ADA3", "#C6CBC2", "#E1E3DC", "#E9EAE6"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Destination Sign", "purpose": "Hero sign and product name in the buy box, always led by a line bullet." },
+      "headline": { "displayName": "Station Sign", "purpose": "Section headings, always on a sign plate." },
+      "title": { "displayName": "Timetable Head", "purpose": "Row heads, step titles, benefit terms, facts caption, FAQ questions at 22px." },
+      "price": { "displayName": "Fare", "purpose": "Totals, cart sum, sticky-bar price, facts amounts." },
+      "body": { "displayName": "Text", "purpose": "Running text with tabular figures; 58ch under stop headings." },
+      "label": { "displayName": "Fine Print", "purpose": "Meta lines, chips, assurances, announcement bar." }
+    },
+    "shadows": [
+      { "name": "drawer-lift", "value": "-20px 0 50px -20px rgba(15,26,22,.45)", "purpose": "Cart drawer only; the one lift in the system." },
+      { "name": "focus-halo", "value": "outline: 3px solid #0F1A16; outline-offset: 2px; box-shadow: 0 0 0 6px #FFCE00", "purpose": "Global focus-visible ring, also on buy options and pack choices." }
+    ],
+    "motion": [
+      { "name": "ease-line", "value": "cubic-bezier(.16,1,.3,1)", "purpose": "System ease for every transform transition." },
+      { "name": "control", "value": "200ms", "purpose": "Button, option and pack background/color changes; option tick scale." },
+      { "name": "station-fill", "value": "300ms", "purpose": "Station dot fill as stops are passed; scrim fade; chevron rotation." },
+      { "name": "station-list-drop", "value": "350ms", "purpose": "Station overlay drop-in (8px, fade)." },
+      { "name": "bar-slide", "value": "400ms", "purpose": "Sticky buy bar and toast entry." },
+      { "name": "drawer-slide", "value": "450ms", "purpose": "Cart drawer slide-in from the right." },
+      { "name": "split-flap", "value": "500ms perspective(240px) rotateX(-88deg) to none", "purpose": "Per-character flip when price or cart count changes." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Disables smooth scroll, flap, drop and all transitions; the current station shows as a static lit dot." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "max-width: 440px" },
+      { "name": "wide", "value": "900px" },
+      { "name": "rail", "value": "1200px" }
+    ],
+    "line": [
+      { "name": "line-weight", "value": "6px", "purpose": "Main route, branches, station-list line, terminus bar height." },
+      { "name": "line-x", "value": "22px / 44px from 900px", "purpose": "Horizontal position of the route inside the gutter." },
+      { "name": "station-dot", "value": "24px, 5px enamel ring", "purpose": "Section stop; white ahead, green passed, yellow here." },
+      { "name": "sub-stop-dot", "value": "14px, 4px enamel ring", "purpose": "List items hanging off the line." },
+      { "name": "here-marker", "value": "26px yellow, 5px enamel ring, sticky at 46vh", "purpose": "Scroll-linked Du bist hier marker." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Green Button",
+      "kind": "button",
+      "refersTo": "button-green",
+      "description": "Primary action on concrete and in the cart drawer; price split off by a rule.",
+      "html": "<button class=\"ds-btn ds-btn-green\">In den Warenkorb <span class=\"ds-amt\">29,99 €</span></button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 22px;border:0;border-radius:8px;font:600 18px/1 \"Barlow\",system-ui,sans-serif;font-feature-settings:\"tnum\" 1;cursor:pointer;transition:background-color .2s,transform .2s cubic-bezier(.16,1,.3,1)}.ds-btn:active{transform:scale(.98)}.ds-btn:focus-visible{outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-btn-green{background:var(--green,#00874F);color:#fff}.ds-btn-green:hover{background:var(--green-d,#006E40)}.ds-amt{padding-left:12px;border-left:1.5px solid currentColor}"
+    },
+    {
+      "name": "Sign White Button",
+      "kind": "button",
+      "refersTo": "button-sign-white",
+      "description": "Primary action inside a green flood (hero sign, buy box); hovers to signal yellow.",
+      "html": "<div class=\"ds-flood\"><button class=\"ds-btn-white\">In den Warenkorb <span class=\"ds-amt\">29,99 €</span></button></div>",
+      "css": ".ds-flood{background:var(--green,#00874F);padding:24px}.ds-btn-white{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 22px;border:0;border-radius:8px;background:#fff;color:var(--enamel,#0F1A16);font:600 18px/1 \"Barlow\",system-ui,sans-serif;cursor:pointer;transition:background-color .2s,transform .2s cubic-bezier(.16,1,.3,1)}.ds-btn-white:hover{background:var(--yellow,#FFCE00)}.ds-btn-white:active{transform:scale(.98)}.ds-btn-white:focus-visible{outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-amt{padding-left:12px;border-left:1.5px solid currentColor}"
+    },
+    {
+      "name": "Line Bullet and Sign Plate Heading",
+      "kind": "custom",
+      "refersTo": "sign-plate",
+      "description": "The route mark and the enamel station sign every section heading sits on.",
+      "html": "<div class=\"ds-sign-demo\"><span class=\"ds-bullet\">K</span><h2 class=\"ds-plate\">So geht's</h2></div>",
+      "css": ".ds-sign-demo{display:grid;gap:16px;justify-items:start;background:#ECEDE8;padding:24px}.ds-bullet{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--green,#00874F);color:#fff;font:700 20px/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif}.ds-plate{display:table;margin:0;font:600 clamp(34px,9vw,60px)/1.02 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:-.01em;padding:.1em .28em .14em;border-radius:6px;background:var(--enamel,#0F1A16);color:#fff}"
+    },
+    {
+      "name": "Route with Station Dots",
+      "kind": "custom",
+      "refersTo": "route",
+      "description": "The 6px line with section dots in their three states and a sub-stop.",
+      "html": "<div class=\"ds-route\"><div class=\"ds-stop\"><span class=\"ds-dot ds-passed\"></span>Was drin ist</div><div class=\"ds-stop\"><span class=\"ds-dot ds-here\"></span>So geht's</div><div class=\"ds-stop ds-sub\"><span class=\"ds-dot ds-small\"></span>Messlöffel nehmen</div><div class=\"ds-stop\"><span class=\"ds-dot\"></span>Dein Tag</div></div>",
+      "css": ".ds-route{position:relative;background:#ECEDE8;padding:16px 16px 16px 56px;font:600 22px/1.1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;color:#0F1A16}.ds-route::before{content:\"\";position:absolute;left:25px;top:0;bottom:0;width:6px;background:var(--green,#00874F)}.ds-stop{position:relative;min-height:48px;display:flex;align-items:center}.ds-sub{font-size:19px}.ds-dot{position:absolute;left:-43px;width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid #0F1A16;box-sizing:border-box;transition:background-color .3s}.ds-small{left:-38px;width:14px;height:14px;border-width:4px;box-sizing:content-box}.ds-passed{background:var(--green,#00874F)}.ds-here{background:var(--yellow,#FFCE00)}"
+    },
+    {
+      "name": "Buy Widget Options",
+      "kind": "custom",
+      "refersTo": "buy-option",
+      "description": "Abo/Einmalkauf radio rows and pack choices; currentColor strokes adapt to enamel and green floods.",
+      "html": "<div class=\"ds-buy\"><label class=\"ds-opt\"><input type=\"radio\" name=\"ds-mode\" checked><span class=\"ds-tick\"></span><b>Abo</b><span class=\"ds-tag\">−25 %</span><small>Lieferung alle 28 Tage, jederzeit kündbar</small></label><label class=\"ds-opt\"><input type=\"radio\" name=\"ds-mode\"><span class=\"ds-tick\"></span><b>Einmalkauf</b><span></span><small>Eine Lieferung</small></label><div class=\"ds-packs\"><label class=\"ds-pack\"><input type=\"radio\" name=\"ds-p\" checked><b>1</b><span>Dose</span></label><label class=\"ds-pack\"><input type=\"radio\" name=\"ds-p\"><b>2</b><span>Dosen</span></label><label class=\"ds-pack\"><input type=\"radio\" name=\"ds-p\"><b>3</b><span>Dosen</span></label></div><div class=\"ds-total\"><span>Gesamt</span><span class=\"ds-price\">22,49 €</span></div></div>",
+      "css": ".ds-buy{display:grid;gap:8px;padding:24px;background:var(--enamel,#0F1A16);color:#fff;font:400 17px/1.55 \"Barlow\",system-ui,sans-serif;font-feature-settings:\"tnum\" 1}.ds-opt{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 12px;min-height:60px;padding:10px 14px;border:2px solid currentColor;border-radius:8px;cursor:pointer;transition:background-color .2s,color .2s}.ds-opt input,.ds-pack input{position:absolute;opacity:0;pointer-events:none}.ds-tick{width:20px;height:20px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center}.ds-tick::after{content:\"\";width:10px;height:10px;border-radius:50%;background:currentColor;transform:scale(0);transition:transform .2s cubic-bezier(.16,1,.3,1)}.ds-opt:has(input:checked) .ds-tick::after{transform:scale(1)}.ds-opt small{grid-column:2 / span 2;font-size:14px}.ds-tag{font:700 15px/1 \"Barlow Condensed\",sans-serif;padding:5px 8px;border-radius:5px;background:#FFCE00;color:#0F1A16}.ds-packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.ds-pack{position:relative;display:grid;justify-items:center;gap:2px;padding:12px 4px;border:2px solid currentColor;border-radius:8px;cursor:pointer;transition:background-color .2s,color .2s}.ds-pack b{font:600 24px/1 \"Barlow Condensed\",sans-serif}.ds-pack span{font-size:14px}.ds-opt:has(input:checked),.ds-pack:has(input:checked){background:#fff;color:#0F1A16}.ds-opt:has(input:focus-visible),.ds-pack:has(input:focus-visible){outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-total{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;margin-top:12px;border-top:1.5px solid currentColor}.ds-price{font:700 40px/1 \"Barlow Condensed\",sans-serif;color:#FFCE00}"
+    },
+    {
+      "name": "Header with Du bist hier",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Sticky enamel bar: line bullet wordmark, current-station pill, cart with yellow count.",
+      "html": "<header class=\"ds-hdr\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-b\">K</span><span>korvan</span></a><button class=\"ds-now\"><span class=\"ds-now-dot\"></span><span class=\"ds-now-lbl\">Du bist hier:</span><b>So geht's</b></button><button class=\"ds-cart\" aria-label=\"Warenkorb\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z\"/><path d=\"M9 10V6.5a3 3 0 0 1 6 0V10\"/></svg><span class=\"ds-count\">1</span></button></header>",
+      "css": ".ds-hdr{display:flex;align-items:center;gap:10px;height:56px;padding:0 12px 0 20px;background:var(--enamel,#0F1A16);color:#fff;font:400 14px/1.4 \"Barlow\",system-ui,sans-serif}.ds-brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:600 24px/1 \"Barlow Condensed\",sans-serif}.ds-b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:#00874F;font:700 20px/1 \"Barlow Condensed\",sans-serif}.ds-now{display:flex;align-items:center;gap:7px;height:40px;padding:0 12px;border:0;border-radius:20px;background:#1D2B25;color:#fff;font:inherit;cursor:pointer}.ds-now:focus-visible,.ds-cart:focus-visible{outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-now-dot{width:12px;height:12px;border-radius:50%;background:#FFCE00;box-shadow:0 0 0 3px #0F1A16}.ds-now-lbl{color:#A9B8B0}.ds-cart{position:relative;display:grid;place-items:center;width:44px;height:44px;margin-left:auto;border:0;border-radius:22px;background:none;color:#fff;cursor:pointer}.ds-count{position:absolute;top:3px;right:1px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:#FFCE00;color:#0F1A16;font:700 12px/19px \"Barlow\",sans-serif;text-align:center}"
+    },
+    {
+      "name": "Cart Drawer Header and Line",
+      "kind": "card",
+      "refersTo": "cart-drawer-header",
+      "description": "Green-flooded drawer header over a concrete cart line with quantity stepper; the only lifted surface.",
+      "html": "<aside class=\"ds-drawer\"><div class=\"ds-dh\"><span class=\"ds-bw\">K</span><h2>Dein Warenkorb</h2></div><div class=\"ds-line\"><div class=\"ds-thumb\"></div><div><h3>Korvan Creatine</h3><p>Abo · 1 Dose</p><div class=\"ds-qty\"><button aria-label=\"Weniger\">−</button><output>1</output><button aria-label=\"Mehr\">+</button></div></div><b>22,49 €</b></div></aside>",
+      "css": ".ds-drawer{width:min(420px,100%);background:#ECEDE8;box-shadow:-20px 0 50px -20px rgba(15,26,22,.45);font:400 17px/1.55 \"Barlow\",system-ui,sans-serif;color:#0F1A16;font-feature-settings:\"tnum\" 1}.ds-dh{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 12px 12px 20px;background:var(--green,#00874F);color:#fff}.ds-dh h2{margin:0;font:600 28px/1.02 \"Barlow Condensed\",sans-serif}.ds-bw{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:#fff;color:#00874F;font:700 20px/1 \"Barlow Condensed\",sans-serif}.ds-line{display:grid;grid-template-columns:72px 1fr auto;gap:12px;margin:0 20px;padding:16px 0;border-bottom:1px solid #C6CBC2}.ds-thumb{width:72px;height:72px;border-radius:6px;background:#fff}.ds-line h3{margin:0;font:600 21px/1.1 \"Barlow Condensed\",sans-serif}.ds-line p{margin:0;font-size:14px;color:#46524C}.ds-qty{display:inline-flex;align-items:center;margin-top:8px;border:1.5px solid #0F1A16;border-radius:8px}.ds-qty button{width:40px;height:40px;border:0;background:none;font:inherit;cursor:pointer}.ds-qty button:focus-visible{outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-qty output{min-width:24px;text-align:center;font-weight:600}"
+    },
+    {
+      "name": "Standard Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Non-interactive formula-standard pill with a green stroke icon.",
+      "html": "<span class=\"ds-chip\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Glutenfrei</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1.5px solid #0F1A16;border-radius:18px;font:500 15px/1 \"Barlow\",system-ui,sans-serif;color:#0F1A16;background:#ECEDE8}.ds-chip svg{color:#00874F}"
+    },
+    {
+      "name": "Input on Green",
+      "kind": "input",
+      "refersTo": "input-on-green",
+      "description": "Newsletter field inside the green terminus flood; yellow border on error.",
+      "html": "<div class=\"ds-flood-in\"><label for=\"ds-mail\">E-Mail</label><input id=\"ds-mail\" class=\"ds-input\" type=\"email\" placeholder=\"du@beispiel.de\"></div>",
+      "css": ".ds-flood-in{display:grid;gap:10px;padding:24px;background:var(--green,#00874F);color:#fff;font:500 17px/1.55 \"Barlow\",system-ui,sans-serif}.ds-input{height:54px;padding:0 14px;border:2px solid #fff;border-radius:8px;background:var(--green-d,#006E40);color:#fff;font:400 17px \"Barlow\",system-ui,sans-serif}.ds-input::placeholder{color:#D7EEE2}.ds-input:focus-visible{outline:3px solid #0F1A16;outline-offset:2px;box-shadow:0 0 0 6px #FFCE00}.ds-input[aria-invalid=\"true\"]{border-color:#FFCE00}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Linie K",
+    "overview": "The store is one transit line. A 6 px green line runs down the left of every page; each section is a station on it, marked by a round station dot, and the visitor's own position is lit in signal yellow as \"Du bist hier\". Headings are enamel station signs, the product sits on the line, and lists leave it as branches on wide screens. The ground is pale platform concrete, the hardware is black-green enamel with white lettering, and the line green does not accent: it floods whole regions (the hero destination sign, the product page buy box, the cart drawer header, the newsletter terminus).\n\nDensity is calm and phone-first: one column at 390 px, generous stop spacing (76 px, 128 px wide), thumb-reach actions in 54 px sign buttons. Type is signage: Barlow Condensed in sentence case for everything a sign would carry, Barlow for running text, tabular figures everywhere so prices and doses line up like a timetable. Depth is flat; the only lift in the system is the cart drawer sliding over the platform.\n\nThe world rejects the supplement category's dark gym hero and the white lab card grid. Content hangs off the line rather than sitting in boxed cards.",
+    "keyCharacteristics": [
+      "One continuous 6 px line-green route with station dots on every section",
+      "Signal yellow only as a signal: current position, price, offer, attention states",
+      "Whole-region green floods, never green accents sprinkled on white",
+      "Enamel sign plates for section headings, line bullets (rounded square with a letter or number) as the route mark",
+      "Condensed sign lettering in sentence case, tabular numerals",
+      "Flat surfaces; one soft shadow on the cart drawer"
+    ],
+    "rules": [
+      { "name": "The Flood Rule", "body": "Line green fills whole regions or draws the line; it is not used as a decorative accent on small elements other than bullets, icons and data figures.", "section": "colors" },
+      { "name": "The Signal Rule", "body": "Yellow marks where you are, what it costs, and what needs attention. It never fills a section, a card or a button at rest.", "section": "colors" },
+      { "name": "The Sign Lettering Rule", "body": "Anything a station sign would carry is set in Barlow Condensed, sentence case, never uppercase-tracked.", "section": "typography" },
+      { "name": "The Timetable Figures Rule", "body": "Tabular figures are on globally (`tnum`); prices, doses and counts must align.", "section": "typography" },
+      { "name": "The One Lift Rule", "body": "Only the cart drawer casts a shadow. Everything else sits on the platform.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** run the 6px line-green route through every page and give every section a station dot on it.",
+      "**Do** flood whole regions in line green or enamel; place white sign buttons and inverted bullets inside green floods.",
+      "**Do** set every section heading on a sign plate (enamel on concrete, green on enamel, enamel on green).",
+      "**Do** keep signal yellow to position, price, offer and attention states.",
+      "**Do** use Barlow Condensed in sentence case for sign text and keep tabular figures on.",
+      "**Do** use the system ease (cubic-bezier(.16,1,.3,1)) and honour reduced motion with static states."
+    ],
+    "donts": [
+      "**Don't** wrap repeated items such as steps, day stations or reviews in boxed cards; hang them off the line as sub-stops or branches.",
+      "**Don't** add shadows to anything but the cart drawer.",
+      "**Don't** use yellow as a section, card or resting-button fill.",
+      "**Don't** set sign text in uppercase with wide tracking."
+    ]
+  }
+}

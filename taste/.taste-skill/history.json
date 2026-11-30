@@ -1,0 +1,35 @@
+{
+ "moments": [
+  {
+   "id": "pinned-chapters",
+   "at": "2026-11-30T10:50:58.816Z",
+   "seed": "746b5740"
+  },
+  {
+   "id": "picture-develops",
+   "at": "2026-11-30T10:50:58.816Z",
+   "seed": "746b5740"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-11-30T10:51:58.256Z",
+   "seed": "c68dd430"
+  },
+  {
+   "id": "photo-chapters",
+   "at": "2026-11-30T10:51:58.256Z",
+   "seed": "c68dd430"
+  }
+ ],
+ "palettes": [
+  "offwhite-bottle-yellow"
+ ],
+ "types": [
+  "figtree"
+ ],
+ "dealt": [
+  "figtree",
+  "instrument-serif",
+  "mona"
+ ]
+}
