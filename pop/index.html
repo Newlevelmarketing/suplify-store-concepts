@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Korvan · Creatin, das nach nichts schmeckt</title>
+<meta name="description" content="Reines Creatin-Monohydrat ohne Geschmack. Ein Scoop, ein Glas, fertig.">
+<meta name="theme-color" content="#ff4f9a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js'</script>
+<style>
+:root{--ink:#1b1035;--cream:#fff6e5;--pink:#ff4f9a;--yellow:#ffd93d;--purple:#7b4dff;--mint:#34d9a0;--orange:#ff7a2f;--r:26px;--bw:3px;--sh:0 6px 0 var(--ink);--bounce:cubic-bezier(.34,1.56,.64,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{font-family:'Nunito',system-ui,sans-serif;font-weight:700;color:var(--ink);background:var(--cream);line-height:1.5;font-size:17px;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+h1,h2,h3,.disp{font-family:'Bagel Fat One','Nunito',sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:clamp(44px,12.5vw,112px)}
+h2{font-size:clamp(36px,9.5vw,76px)}
+h3{font-size:clamp(24px,6vw,32px);line-height:1.08}
+p{font-weight:600}
+.wrap{max-width:1240px;margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:4px solid var(--purple);outline-offset:3px;border-radius:8px}
+
+/* announcement */
+.ann{background:var(--ink);color:var(--yellow);text-align:center;font-weight:800;font-size:14px;padding:9px 16px;letter-spacing:.02em}
+.ann b{background:var(--yellow);color:var(--ink);padding:1px 8px;border-radius:99px;margin-left:6px;display:inline-block}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:var(--bw) solid var(--ink)}
+.hd .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:'Bagel Fat One',sans-serif;font-size:30px;line-height:1;margin-right:auto}
+.logo svg{width:34px;height:34px;transition:transform .6s var(--bounce)}
+.logo:hover svg{transform:rotate(-200deg)}
+.nav{display:none;gap:6px}
+.nav a{text-decoration:none;font-weight:900;padding:8px 14px;border-radius:99px;transition:transform .25s var(--bounce),background .2s}
+.nav a:hover{background:var(--yellow);transform:rotate(-3deg) scale(1.06)}
+.ibtn{width:48px;height:48px;border:var(--bw) solid var(--ink);border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 0 var(--ink);position:relative;transition:transform .2s var(--bounce),box-shadow .2s}
+.ibtn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+.ibtn svg{width:24px;height:24px}
+.cart-b{background:var(--yellow)}
+.cnt{position:absolute;top:-9px;right:-9px;min-width:26px;height:26px;padding:0 6px;border-radius:99px;background:var(--pink);border:var(--bw) solid var(--ink);font-size:13px;font-weight:900;display:grid;place-items:center;font-family:'Nunito',sans-serif}
+.cnt.bump{animation:bump .5s var(--bounce)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.7) rotate(12deg)}100%{transform:scale(1)}}
+.mnav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--yellow);border-bottom:var(--bw) solid var(--ink);padding:10px 16px 18px}
+.mnav.open{display:block}
+.mnav a{display:block;font-family:'Bagel Fat One',sans-serif;font-size:30px;text-decoration:none;padding:6px 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:12px 28px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--yellow);font-family:'Bagel Fat One',sans-serif;font-size:21px;letter-spacing:.01em;text-decoration:none;box-shadow:var(--sh);transition:transform .25s var(--bounce),box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 9px 0 var(--ink)}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--ink)}
+.btn.pk{background:var(--pink)}.btn.wh{background:#fff}.btn.mn{background:var(--mint)}.btn.in{background:var(--ink);color:var(--yellow)}
+.btn svg{width:22px;height:22px}
+.btn.full{width:100%}
+
+/* decorations */
+.blk{position:relative;padding:64px 18px 96px}
+.blk::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:26px;background:radial-gradient(circle at 22px 26px,var(--nx,var(--cream)) 21px,transparent 22px) 0 0/44px 26px repeat-x;z-index:2;pointer-events:none}
+.blk.last::after{display:none}
+.seal{width:var(--s,120px);height:var(--s,120px);display:grid;place-items:center;position:absolute;text-align:center;font-family:'Bagel Fat One',sans-serif;line-height:1;z-index:3}
+.seal>svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--f,var(--yellow));stroke:var(--ink);stroke-width:3;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.seal>svg polygon{vector-effect:non-scaling-stroke}
+.seal span{position:relative;font-size:var(--fs,19px);padding:0 10px}
+.seal span small{display:block;font-family:'Nunito',sans-serif;font-weight:900;font-size:.58em;letter-spacing:.04em;text-transform:uppercase;margin-top:3px}
+.spin{animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wob{animation:wob 3.4s ease-in-out infinite}
+@keyframes wob{0%,100%{transform:rotate(var(--r0,-6deg)) translateY(0)}50%{transform:rotate(calc(var(--r0,-6deg) + 7deg)) translateY(-8px)}}
+.tag{display:inline-block;background:var(--yellow);border:var(--bw) solid var(--ink);border-radius:99px;padding:6px 16px;font-weight:900;font-size:14px;letter-spacing:.05em;text-transform:uppercase;transform:rotate(-2.5deg);box-shadow:0 4px 0 var(--ink)}
+.card{background:#fff;border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh)}
+.sprk{display:inline-block;width:1em;height:1em;vertical-align:-.1em}
+
+/* reveal */
+.js .pop{opacity:0}
+.js .pop.in{opacity:1;animation:popin .75s var(--bounce) backwards;animation-delay:var(--d,0s)}
+@keyframes popin{from{opacity:0;transform:translateY(34px) scale(.9) rotate(-3deg)}}
+
+/* hero */
+.hero{background:var(--pink);padding-top:40px;overflow:hidden}
+.hero .wrap{display:grid;gap:34px}
+.hero h1 mark{background:var(--yellow);color:var(--ink);padding:0 .16em;border:var(--bw) solid var(--ink);border-radius:.3em;display:inline-block;transform:rotate(-3deg);box-shadow:0 5px 0 var(--ink);margin:.04em 0}
+.hero p.lead{font-size:20px;max-width:30em;margin:20px 0 28px;font-weight:700}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.mini{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-weight:800;font-size:15px}
+.mini span{display:flex;align-items:center;gap:7px}
+.mini svg{width:18px;height:18px}
+.art{position:relative;width:min(84vw,430px);margin:6px auto 0;aspect-ratio:4/5}
+.art .back{position:absolute;inset:0;background:var(--yellow);border:var(--bw) solid var(--ink);border-radius:220px 220px 30px 30px;transform:rotate(-6deg) translate(-4%,3%)}
+.art .front{position:absolute;inset:0;border:var(--bw) solid var(--ink);border-radius:220px 220px 30px 30px;overflow:hidden;box-shadow:10px 10px 0 var(--ink);transform:rotate(3deg);background:#ddd}
+.art .front img{width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+.art .s1{--s:128px;--f:var(--mint);--fs:21px;right:-14px;top:6%}
+.art .s2{--s:112px;--f:var(--purple);--fs:18px;color:#fff;left:-18px;bottom:20%}
+.art .s3{left:auto;right:-6px;bottom:4%;position:absolute;transform:rotate(5deg);background:#fff;font-family:'Bagel Fat One',sans-serif;font-size:19px;padding:8px 16px;border:var(--bw) solid var(--ink);border-radius:99px;box-shadow:0 5px 0 var(--ink);z-index:3}
+
+/* marquee */
+.mq{display:flex;background:var(--ink);color:var(--yellow);border-block:var(--bw) solid var(--ink);overflow:hidden;white-space:nowrap;transform:rotate(-1.4deg);margin:-14px -8px 0;position:relative;z-index:5;padding:14px 0}
+.mq div{flex:none;display:inline-flex;gap:30px;padding-right:30px;animation:mq 26s linear infinite;font-family:'Bagel Fat One',sans-serif;font-size:26px}
+.mq span{display:inline-flex;align-items:center;gap:30px}
+.mq .sprk{color:var(--pink)}
+@keyframes mq{to{transform:translateX(-100%)}}
+
+/* benefits */
+.ben{background:var(--cream);padding-top:80px}
+.ben .head,.sec-head{max-width:760px;margin-bottom:36px}
+.ben .grid{display:grid;gap:20px}
+.bc{padding:26px 24px 28px;position:relative;transition:transform .3s var(--bounce)}
+.bc:hover{transform:rotate(-1.5deg) translateY(-6px)}
+.bc .num{font-family:'Bagel Fat One',sans-serif;width:56px;height:56px;border-radius:50%;border:var(--bw) solid var(--ink);display:grid;place-items:center;font-size:26px;margin-bottom:16px;background:var(--c)}
+.bc p{margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{border:var(--bw) solid var(--ink);border-radius:99px;padding:8px 18px;font-weight:900;background:#fff;display:flex;gap:8px;align-items:center}
+.chip svg{width:18px;height:18px}
+.brand3{display:grid;gap:14px;margin-top:40px;counter-reset:b}
+.brand3 div{display:flex;gap:16px;align-items:flex-start;padding:18px 20px}
+.brand3 b{font-family:'Bagel Fat One',sans-serif;font-weight:400;font-size:34px;line-height:1;color:var(--pink);-webkit-text-stroke:2px var(--ink);min-width:48px}
+.brand3 h3{font-size:24px}
+.brand3 p{font-size:16px;margin-top:2px}
+
+/* shop */
+.shop{background:var(--purple);color:#fff}
+.shop h2{margin-bottom:10px}
+.shop .sub{max-width:34em;margin-bottom:34px;font-size:19px}
+.pcard{color:var(--ink);display:grid;overflow:hidden}
+.pcard .pic{position:relative;background:var(--yellow);border-bottom:var(--bw) solid var(--ink);aspect-ratio:1/1;overflow:hidden}
+.pcard .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.pcard .pic .seal{--s:104px;--f:var(--pink);--fs:19px;right:12px;top:12px}
+.pcard .pic .seal.b{--f:var(--mint);left:12px;right:auto;top:auto;bottom:12px;--s:96px;--fs:16px}
+.pcard .info{padding:24px 20px 26px}
+.pcard .kicker{font-weight:900;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.pcard h3{font-size:clamp(34px,9vw,48px);margin:4px 0 6px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 14px}
+.seg button,.packs button{border:var(--bw) solid var(--ink);border-radius:18px;background:#fff;padding:10px 12px;text-align:left;line-height:1.25;transition:transform .25s var(--bounce),background .2s;font-weight:800}
+.seg button b,.packs button b{display:block;font-family:'Bagel Fat One',sans-serif;font-weight:400;font-size:19px}
+.seg button small,.packs button small{font-weight:800;font-size:13px;opacity:.8}
+.seg button[aria-pressed=true],.packs button[aria-pressed=true]{background:var(--yellow);box-shadow:0 4px 0 var(--ink);transform:translateY(-3px) rotate(-1deg)}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.packs button{text-align:center;padding:12px 4px}
+.price{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.price .now{font-family:'Bagel Fat One',sans-serif;font-size:46px;line-height:1}
+.price .was{text-decoration:line-through;opacity:.6;font-size:20px}
+.price .save{background:var(--mint);border:var(--bw) solid var(--ink);border-radius:99px;font-size:13px;padding:2px 12px;font-weight:900;transform:rotate(-3deg)}
+.note{font-size:14px;margin-top:12px;font-weight:700;opacity:.8;text-align:center}
+.more{display:inline-block;margin-top:16px;font-weight:900;text-decoration-thickness:3px;text-underline-offset:4px}
+
+/* how */
+.how{background:var(--yellow)}
+.how .grid{display:grid;gap:26px;margin-top:34px}
+.step{overflow:hidden;position:relative;transition:transform .3s var(--bounce)}
+.step:hover{transform:rotate(1.5deg) translateY(-6px)}
+.step .ph{aspect-ratio:16/11;overflow:hidden;border-bottom:var(--bw) solid var(--ink)}
+.step .ph img{width:100%;height:100%;object-fit:cover}
+.step .tx{padding:18px 20px 24px}
+.step .n{position:absolute;left:14px;top:14px;width:52px;height:52px;border-radius:50%;background:var(--pink);border:var(--bw) solid var(--ink);display:grid;place-items:center;font-family:'Bagel Fat One',sans-serif;font-size:26px;z-index:2;transform:rotate(-8deg)}
+.step p{margin-top:6px}
+
+/* reviews */
+.rev{background:var(--mint)}
+.rev .grid{display:grid;gap:22px;margin-top:30px}
+.rc{padding:24px 22px;transition:transform .3s var(--bounce)}
+.rc:nth-child(1){transform:rotate(-1.2deg)}.rc:nth-child(2){transform:rotate(1deg)}.rc:nth-child(3){transform:rotate(-.6deg)}
+.rc:hover{transform:rotate(0) translateY(-6px) scale(1.02)}
+.stars{display:flex;gap:3px;color:var(--orange);margin-bottom:10px}
+.stars svg{width:24px;height:24px;stroke:var(--ink);stroke-width:2}
+.rc q{display:block;font-size:19px;font-weight:800;quotes:none;line-height:1.4}
+.who{display:flex;align-items:center;gap:12px;margin-top:18px;font-weight:800;font-size:15px}
+.av{width:44px;height:44px;border-radius:50%;border:var(--bw) solid var(--ink);display:grid;place-items:center;font-family:'Bagel Fat One',sans-serif;background:var(--c,var(--yellow));font-size:20px}
+.who small{display:block;opacity:.7;font-size:13px}
+
+/* faq */
+.faqs{background:var(--cream)}
+.faqs .wrap{display:grid;gap:30px}
+.fq{display:grid;gap:12px}
+details.f{border:var(--bw) solid var(--ink);border-radius:22px;background:#fff;box-shadow:0 5px 0 var(--ink);transition:transform .25s var(--bounce)}
+details.f[open]{background:var(--yellow);transform:rotate(-.6deg)}
+details.f summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;align-items:center;font-weight:900;font-size:18px;min-height:64px}
+details.f summary::-webkit-details-marker{display:none}
+details.f summary i{font-style:normal;font-family:'Bagel Fat One',sans-serif;color:var(--pink);-webkit-text-stroke:1.5px var(--ink);font-size:22px}
+details.f summary::after{content:"+";margin-left:auto;font-family:'Bagel Fat One',sans-serif;font-size:30px;width:38px;height:38px;border-radius:50%;background:var(--pink);border:var(--bw) solid var(--ink);display:grid;place-items:center;flex:none;line-height:1;transition:transform .4s var(--bounce)}
+details.f[open] summary::after{transform:rotate(135deg)}
+details.f .a{padding:0 18px 18px 18px}
+.ask{margin-top:24px;padding:22px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+
+/* news */
+.news{background:var(--orange)}
+.news .box{background:var(--ink);color:#fff;border:var(--bw) solid var(--ink);border-radius:34px;padding:36px 22px;position:relative;box-shadow:0 8px 0 rgba(27,16,53,.35)}
+.news h2{color:var(--yellow)}
+.news .code{display:inline-block;background:var(--yellow);color:var(--ink);padding:4px 16px;border-radius:12px;font-family:'Bagel Fat One',sans-serif;font-size:26px;letter-spacing:.06em;transform:rotate(-2deg);margin:14px 0}
+.nf{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.nf input{min-height:58px;border-radius:99px;border:var(--bw) solid #fff;background:#fff;padding:0 24px;font:inherit;font-weight:800;color:var(--ink);width:100%}
+.nf input::placeholder{color:#6a5f86}
+.ok{color:var(--mint);font-weight:900;margin-top:12px;display:none}
+.fine{font-size:13px;opacity:.8;margin-top:12px}
+
+/* footer */
+.ft{background:var(--ink);color:#fff;padding:64px 18px 40px}
+.ft .cols{display:grid;gap:30px;grid-template-columns:1fr 1fr}
+.ft .brand{grid-column:1/-1}
+.ft .brand .logo{color:var(--yellow);font-size:40px}
+.ft h4{font-family:'Bagel Fat One',sans-serif;font-weight:400;color:var(--yellow);font-size:22px;margin-bottom:10px}
+.ft ul{list-style:none;padding:0;display:grid;gap:8px}
+.ft a{text-decoration:none;font-weight:700}
+.ft a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pay span{background:#fff;color:var(--ink);border-radius:10px;padding:4px 12px;font-weight:900;font-size:13px}
+.legal{margin-top:40px;padding-top:24px;border-top:2px dashed rgba(255,255,255,.3);font-size:13px;opacity:.85;display:grid;gap:10px}
+
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(27,16,53,.6);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--cream);border-left:var(--bw) solid var(--ink);z-index:100;transform:translateX(105%);visibility:hidden;transition:transform .5s var(--bounce),visibility 0s .5s;display:flex;flex-direction:column}
+.drawer.on{transform:none;visibility:visible;transition:transform .5s var(--bounce),visibility 0s}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:var(--bw) solid var(--ink);background:var(--pink)}
+.dh h2{font-size:34px}
+.db{flex:1;overflow:auto;padding:18px;display:grid;align-content:start;gap:14px}
+.empty{text-align:center;padding:40px 10px}
+.empty .disp{font-size:34px;margin-bottom:8px}
+.li{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:12px}
+.li img{width:78px;height:78px;border-radius:16px;border:var(--bw) solid var(--ink);object-fit:cover;object-position:50% 70%}
+.li h4{font-family:'Bagel Fat One',sans-serif;font-weight:400;font-size:20px;line-height:1.1}
+.li small{display:block;font-weight:800;opacity:.75;font-size:13px}
+.li .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px}
+.qty{display:flex;align-items:center;border:var(--bw) solid var(--ink);border-radius:99px;background:#fff;overflow:hidden}
+.qty button{width:38px;height:38px;font-size:22px;font-weight:900;display:grid;place-items:center}
+.qty button:active{background:var(--yellow)}
+.qty span{min-width:26px;text-align:center;font-weight:900}
+.rm{font-size:13px;font-weight:900;text-decoration:underline;text-underline-offset:3px}
+.df{padding:16px 18px calc(18px + env(safe-area-inset-bottom));border-top:var(--bw) solid var(--ink);background:var(--yellow);display:grid;gap:12px}
+.df .tot{display:flex;justify-content:space-between;font-family:'Bagel Fat One',sans-serif;font-size:26px}
+.df p{font-size:13px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--yellow);padding:12px 22px;border-radius:99px;font-weight:900;z-index:120;transition:transform .5s var(--bounce);border:var(--bw) solid var(--yellow);max-width:92vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+
+@media(min-width:700px){
+.ben .grid,.how .grid,.rev .grid{grid-template-columns:repeat(3,1fr)}
+.brand3{grid-template-columns:repeat(3,1fr)}
+.brand3 div{flex-direction:column}
+.nf{flex-direction:row}
+.nf .btn{flex:none}
+.ft .cols{grid-template-columns:1.6fr 1fr 1fr 1fr}
+.ft .brand{grid-column:auto}
+}
+@media(min-width:960px){
+body{font-size:18px}
+.hd .wrap{padding:12px 32px}
+.nav{display:flex}
+.burger{display:none}
+.blk{padding:96px 32px 128px}
+.hero{padding-top:64px}
+.hero .wrap{grid-template-columns:1.15fr 1fr;align-items:center;gap:56px}
+.art{width:100%;max-width:470px;margin:0 auto}
+.pcard{grid-template-columns:1fr 1fr}
+.pcard .pic{aspect-ratio:auto;border-bottom:0;border-right:var(--bw) solid var(--ink);min-height:560px}
+.pcard .info{padding:40px}
+.faqs .wrap{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faqs .sticky{position:sticky;top:110px}
+.news .box{padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.mq div{font-size:32px}
+.ft{padding:84px 32px 48px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.js .pop{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="seal" viewBox="0 0 100 100"><polygon points="50,2 60.35,11.36 74,8.43 78.28,21.72 91.57,26 88.64,39.65 98,50 88.64,60.35 91.57,74 78.28,78.28 74,91.57 60.35,88.64 50,98 39.65,88.64 26,91.57 21.72,78.28 8.43,74 11.36,60.35 2,50 11.36,39.65 8.43,26 21.72,21.72 26,8.43 39.65,11.36"/></symbol>
+<symbol id="spark" viewBox="0 0 100 100"><path fill="currentColor" d="M50 0C54 36 64 46 100 50C64 54 54 64 50 100C46 64 36 54 0 50C36 46 46 36 50 0Z"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7L12 17.8 5.8 21.2l1.3-7L2 9.4l7-.9z" stroke-linejoin="round"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="mark" viewBox="0 0 40 40"><path d="M20 4a16 16 0 1 1-14.2 8.7" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M2 4l10 1-4 9z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="ann">10&nbsp;% Rabatt auf deine erste Bestellung <b>WELCOME10</b></div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Korvan Startseite"><svg style="color:var(--pink)" aria-hidden="true"><use href="#mark"/></svg>korvan</a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="#how">So geht’s</a>
+      <a href="#shop">Shop</a>
+      <a href="#faq">FAQ</a>
+      <a href="#track" data-track>Bestellung verfolgen</a>
+    </nav>
+    <button class="ibtn cart-b" id="cartBtn" aria-label="Warenkorb öffnen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span class="cnt" id="cnt">0</span>
+    </button>
+    <button class="ibtn burger" id="burger" aria-label="Menü" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="mnav" id="mnav">
+      <a href="#how">So geht’s</a><a href="#shop">Shop</a><a href="#faq">FAQ</a><a href="#track" data-track>Bestellung verfolgen</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="blk hero" style="--nx:var(--cream)">
+  <div class="wrap">
+    <div>
+      <span class="tag pop">Für alle, die regelmäßig trainieren</span>
+      <h1 class="pop" style="margin-top:18px">Creatin, das nach <mark>nichts</mark> schmeckt.</h1>
+      <p class="lead pop">Reines Creatin-Monohydrat ohne Geschmack. Du rührst es einfach in jedes Getränk, das du sowieso schon magst.</p>
+      <div class="cta pop">
+        <a class="btn" href="#shop">Jetzt holen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn wh" href="#how">So geht’s</a>
+      </div>
+      <div class="mini pop">
+        <span><svg aria-hidden="true"><use href="#tick"/></svg>30 Tage Rückgabe</span>
+        <span><svg aria-hidden="true"><use href="#tick"/></svg>Jederzeit kündbar</span>
+      </div>
+    </div>
+    <div class="art pop" style="--d:.15s">
+      <div class="back"></div>
+      <div class="front"><img src="img/jar.webp" alt="Dose Korvan Creatin-Monohydrat auf einer sonnigen Fensterbank neben einem Glas Wasser" width="1536" height="1024" fetchpriority="high"></div>
+      <div class="seal s1 wob" style="--r0:8deg"><svg aria-hidden="true"><use href="#seal"/></svg><span>5.000 mg<small>pro Portion</small></span></div>
+      <div class="seal s2 wob" style="--r0:-10deg"><svg aria-hidden="true"><use href="#seal"/></svg><span>1 Zutat<small>sonst nix</small></span></div>
+      <div class="s3 wob" style="--r0:4deg">0 % Geschmack</div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true">
+  <div>
+    <span>Nur 1 Zutat <svg class="sprk"><use href="#spark"/></svg></span><span>5.000 mg pro Portion <svg class="sprk"><use href="#spark"/></svg></span><span>Null Geschmack <svg class="sprk"><use href="#spark"/></svg></span><span>Mixt sich in Sekunden <svg class="sprk"><use href="#spark"/></svg></span><span>30 Tage Rückgabe <svg class="sprk"><use href="#spark"/></svg></span><span>Jederzeit kündbar <svg class="sprk"><use href="#spark"/></svg></span>
+  </div>
+  <div>
+    <span>Nur 1 Zutat <svg class="sprk"><use href="#spark"/></svg></span><span>5.000 mg pro Portion <svg class="sprk"><use href="#spark"/></svg></span><span>Null Geschmack <svg class="sprk"><use href="#spark"/></svg></span><span>Mixt sich in Sekunden <svg class="sprk"><use href="#spark"/></svg></span><span>30 Tage Rückgabe <svg class="sprk"><use href="#spark"/></svg></span><span>Jederzeit kündbar <svg class="sprk"><use href="#spark"/></svg></span>
+  </div>
+</div>
+
+<section class="blk ben" style="--nx:var(--purple)">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag pop" style="background:var(--mint)">Das Korvan-Prinzip</span>
+      <h2 class="pop" style="margin-top:14px">Einfach. Pur. Fertig.</h2>
+    </div>
+    <div class="grid">
+      <article class="card bc pop" style="--c:var(--pink)"><div class="num">1</div><h3>Nur eine Zutat</h3><p>Creatin-Monohydrat, sonst nichts. Kein Füllkram und kein Rätselraten auf dem Etikett.</p></article>
+      <article class="card bc pop" style="--c:var(--yellow);--d:.1s"><div class="num">2</div><h3>Pulver, das sich löst</h3><p>Ein Scoop, ein Glas, umrühren. In Sekunden ist es fertig, ganz ohne Extra-Schritte.</p></article>
+      <article class="card bc pop" style="--c:var(--mint);--d:.2s"><div class="num">3</div><h3>Passt in deine Routine</h3><p>Ohne Geschmack geht es in Wasser, Saft oder in dein Lieblingsgetränk.</p></article>
+    </div>
+    <div class="chips pop">
+      <span class="chip"><svg aria-hidden="true"><use href="#tick"/></svg>Glutenfrei</span>
+      <span class="chip"><svg aria-hidden="true"><use href="#tick"/></svg>Laktosefrei</span>
+      <span class="chip"><svg aria-hidden="true"><use href="#tick"/></svg>Ohne Gentechnik</span>
+      <span class="chip"><svg aria-hidden="true"><use href="#tick"/></svg>Maisfrei</span>
+    </div>
+    <div class="brand3">
+      <div class="card pop"><b>01</b><span><h3>Klare Etiketten</h3><p>Zu jedem Produkt gibt es alle Nährwerte und die empfohlene Einnahme.</p></span></div>
+      <div class="card pop" style="--d:.1s"><b>02</b><span><h3>Saubere Standards</h3><p>Glutenfrei, laktosefrei, ohne Gentechnik und ohne Mais.</p></span></div>
+      <div class="card pop" style="--d:.2s"><b>03</b><span><h3>Einfache Rückgabe</h3><p>Passt nicht zu dir? Schick es innerhalb der Rückgabefrist zurück.</p></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk shop" id="shop" style="--nx:var(--yellow)">
+  <div class="wrap">
+    <span class="tag pop" style="background:var(--pink)">Im Rampenlicht</span>
+    <h2 class="pop" style="margin-top:14px">Dein täglicher Begleiter.</h2>
+    <p class="sub pop">Creatin-Monohydrat-Pulver. Eine Formel mit nur einer Zutat, 5.000 mg pro Portion, und sie mischt sich in Wasser oder Saft.</p>
+
+    <article class="card pcard pop" id="pc">
+      <div class="pic">
+        <img src="img/brick.webp" alt="Korvan Creatine, 281 g Dose mit einem Messlöffel Pulver auf einem Ziegelstein" width="1024" height="1536" loading="lazy">
+        <div class="seal wob" style="--r0:-8deg" id="subSeal"><svg aria-hidden="true"><use href="#seal"/></svg><span>–25 %<small>im Abo</small></span></div>
+        <div class="seal b wob" style="--r0:7deg"><svg aria-hidden="true"><use href="#seal"/></svg><span>281 g<small>Pulver</small></span></div>
+      </div>
+      <div class="info">
+        <div class="kicker">Sport &amp; Training</div>
+        <h3>Korvan Creatine</h3>
+        <p>Creatin-Monohydrat-Pulver, 281 g.</p>
+
+        <div class="seg" role="group" aria-label="Kaufoption">
+          <button type="button" data-sub="1" aria-pressed="true"><b>Abo</b><small>Alle 28 Tage · spare 25 %</small></button>
+          <button type="button" data-sub="0" aria-pressed="false"><b>Einmalkauf</b><small>Eine Lieferung</small></button>
+        </div>
+        <div class="packs" role="group" aria-label="Packungsgröße">
+          <button type="button" data-p="1" aria-pressed="true"><b>1 Pack</b><small id="pp1">29,99 € / Pack</small></button>
+          <button type="button" data-p="2" aria-pressed="false"><b>2 Packs</b><small id="pp2">25,00 € / Pack</small></button>
+          <button type="button" data-p="3" aria-pressed="false"><b>3 Packs</b><small id="pp3">23,33 € / Pack</small></button>
+        </div>
+        <div class="price"><span class="now" id="pNow">22,49 €</span><span class="was" id="pWas">29,99 €</span><span class="save" id="pSave">–25 %</span></div>
+        <button class="btn full" id="addBtn" type="button">In den Warenkorb
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <p class="note" id="pNote">Lieferung alle 28 Tage · jederzeit kündbar</p>
+        <a class="more" href="product.html">Alle Details ansehen</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="blk how" id="how" style="--nx:var(--mint)">
+  <div class="wrap">
+    <span class="tag pop" style="background:#fff">So geht’s</span>
+    <h2 class="pop" style="margin-top:14px">Dein Training. Deine Routine.</h2>
+    <p class="pop" style="max-width:32em;margin-top:12px;font-size:19px">Kein komplizierter Plan. Nur eine einfache Routine, die jede Einheit mitmacht.</p>
+    <div class="grid">
+      <article class="card step pop"><div class="n">1</div><div class="ph"><img src="img/scoop.webp" alt="Ein Messlöffel Creatin-Pulver über der offenen Dose" width="1536" height="1024" loading="lazy" style="object-position:40% 50%"></div><div class="tx"><h3>Vor dem Training</h3><p>Misch dein Getränk im Shaker, bevor du loslegst.</p></div></article>
+      <article class="card step pop" style="--d:.12s"><div class="n">2</div><div class="ph"><img src="img/woman.webp" alt="Lächelnde Frau mit Handtuch um den Hals hält die Korvan-Dose" width="1024" height="1024" loading="lazy" style="object-position:50% 30%"></div><div class="tx"><h3>Zwischen den Sätzen</h3><p>Nimm einen Schluck aus dem kalten Shaker.</p></div></article>
+      <article class="card step pop" style="--d:.24s"><div class="n">3</div><div class="ph"><img src="img/morning.webp" alt="Korvan-Dose neben einer Tasse bei Morgensonne am Fenster" width="1536" height="1024" loading="lazy" style="object-position:55% 50%"></div><div class="tx"><h3>Erholung zuhause</h3><p>Zuhause aufs Sofa, Getränk in die Hand. Fertig.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="blk rev" id="reviews" style="--nx:var(--cream)">
+  <div class="wrap">
+    <span class="tag pop" style="background:var(--yellow)">Stimmen</span>
+    <h2 class="pop" style="margin-top:14px">Das sagt die Crew.</h2>
+    <div class="grid">
+      <figure class="card rc pop">
+        <div class="stars" aria-label="5 von 5 Sternen"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <q>Endlich Creatin ohne Geschmack. Ich rühre es morgens in meinen Saft und merke es überhaupt nicht.</q>
+        <figcaption class="who"><span class="av" style="--c:var(--pink)">L</span><span>Lena K.<small>Verifizierter Kauf</small></span></figcaption>
+      </figure>
+      <figure class="card rc pop" style="--d:.1s">
+        <div class="stars" aria-label="5 von 5 Sternen"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <q>Ein Scoop, ein Glas Wasser, fertig. Das Abo läuft bei mir einfach im Hintergrund, ohne Stress.</q>
+        <figcaption class="who"><span class="av" style="--c:var(--yellow)">J</span><span>Jonas M.<small>Verifizierter Kauf</small></span></figcaption>
+      </figure>
+      <figure class="card rc pop" style="--d:.2s">
+        <div class="stars" aria-label="5 von 5 Sternen"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <q>Das Etikett ist klar und die Zutatenliste kurz. Genau so wollte ich es haben.</q>
+        <figcaption class="who"><span class="av" style="--c:var(--purple);color:#fff">M</span><span>Mara S.<small>Verifizierter Kauf</small></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="blk faqs" id="faq" style="--nx:var(--orange)">
+  <div class="wrap">
+    <div class="sticky">
+      <span class="tag pop" style="background:var(--pink)">FAQ</span>
+      <h2 class="pop" style="margin-top:14px">Fragen? Antworten!</h2>
+      <p class="pop" style="margin-top:12px;max-width:26em">Alles, was du über Korvan, unsere Produkte und deinen Alltag damit wissen musst.</p>
+      <div class="card ask pop"><b>Noch eine Frage?</b><span style="font-weight:600">Unser Team antwortet dir per E-Mail.</span><a class="btn pk" href="#contact" style="min-height:50px;font-size:18px;padding:8px 22px">Schreib uns</a></div>
+    </div>
+    <div class="fq">
+      <details class="f pop"><summary><i>01</i>Wohin liefert ihr?</summary><div class="a"><p>Wir liefern innerhalb Deutschlands und in viele weitere EU-Länder. Die vollständige Liste siehst du im Checkout.</p></div></details>
+      <details class="f pop"><summary><i>02</i>Wie lange dauert der Versand?</summary><div class="a"><p>In der Regel ist deine Bestellung nach 2 bis 4 Werktagen da. Sobald sie unterwegs ist, bekommst du eine Mail mit der Sendungsnummer.</p></div></details>
+      <details class="f pop"><summary><i>03</i>Wie sieht es mit Rückgabe aus?</summary><div class="a"><p>Du hast 30 Tage Zeit. Passt es nicht zu dir, schick es innerhalb dieser Frist zurück.</p></div></details>
+      <details class="f pop"><summary><i>04</i>Wie nehme ich Creatin Monohydrat?</summary><div class="a"><p>Ein Scoop pro Tag in etwa 240 ml Wasser oder Saft verrühren. Mehr braucht es nicht.</p></div></details>
+      <details class="f pop"><summary><i>05</i>Was steckt in Creatin Monohydrat?</summary><div class="a"><p>Nur eine Zutat: Creatin-Monohydrat, 5.000 mg pro Portion.</p></div></details>
+      <details class="f pop"><summary><i>06</i>Was sollte ich vor der Einnahme wissen?</summary><div class="a"><p>Überschreite die empfohlene Tagesdosis nicht. Bist du schwanger, stillst oder nimmst Medikamente, sprich vorher mit einer Ärztin oder einem Arzt. Außerhalb der Reichweite von kleinen Kindern aufbewahren.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="blk news" id="news" style="--nx:var(--ink)">
+  <div class="wrap">
+    <div class="box pop">
+      <div>
+        <h2>10&nbsp;% Rabatt auf deine erste Bestellung</h2>
+        <div class="code" aria-label="Code WELCOME10">WELCOME10</div>
+        <p>Trag dich ein, hol dir den Code und bleib bei neuen Produkten und Angeboten auf dem Laufenden.</p>
+      </div>
+      <div>
+        <form class="nf" id="nf" novalidate>
+          <label class="sr" for="em">Deine E-Mail</label>
+          <input id="em" type="email" placeholder="Deine E-Mail" autocomplete="email" required>
+          <button class="btn" type="submit">Anmelden</button>
+        </form>
+        <p class="ok" id="ok" role="status">Geschafft! Dein Code lautet WELCOME10.</p>
+        <p class="fine">Mit der Anmeldung stimmst du dem Erhalt von E-Mails von Korvan zu. Abmeldung jederzeit möglich. <a href="#privacy">Datenschutz</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft" id="contact">
+  <div class="wrap">
+    <div class="cols">
+      <div class="brand">
+        <a class="logo" href="index.html"><svg style="color:var(--pink)" aria-hidden="true"><use href="#mark"/></svg>korvan</a>
+        <p style="margin-top:14px;max-width:22em">Gute Sachen, direkt in dein Postfach. Hör von neuen Produkten und Angeboten.</p>
+        <div class="pay" aria-label="Sicherer Checkout"><span>Sicher bezahlen</span><span>VISA</span><span>MASTER</span><span>AMEX</span><span>PayPal</span></div>
+      </div>
+      <div><h4>Entdecken</h4><ul><li><a href="product.html">Alle Produkte</a></li><li><a href="product.html">Creatin Monohydrat</a></li><li><a href="#how">Über Korvan</a></li></ul></div>
+      <div><h4>Hilfe</h4><ul><li><a href="#track">Bestellung verfolgen</a></li><li><a href="#manage">Abo verwalten</a></li><li><a href="#contact">Kontakt</a></li></ul></div>
+      <div><h4>Rechtliches</h4><ul><li><a href="#terms">AGB</a></li><li><a href="#privacy">Datenschutz</a></li><li><a href="#withdrawal">Widerrufsrecht</a></li><li><a href="#imprint">Impressum</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <p>Nahrungsergänzungsmittel. Die empfohlene tägliche Verzehrmenge darf nicht überschritten werden. Nahrungsergänzungsmittel sind kein Ersatz für eine abwechslungsreiche, ausgewogene Ernährung und eine gesunde Lebensweise. Außerhalb der Reichweite von kleinen Kindern aufbewahren.</p>
+      <p>© 2026 Korvan. Alle Rechte vorbehalten. · <a href="#cookies">Cookie-Einstellungen</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Warenkorb">
+  <div class="dh"><h2>Dein Korb</h2><button class="ibtn" id="dClose" aria-label="Warenkorb schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="db" id="dBody"></div>
+  <div class="df" id="dFoot">
+    <div class="tot"><span>Zwischensumme</span><span id="dTot">0,00 €</span></div>
+    <button class="btn in full" id="checkout" type="button">Zur Kasse</button>
+    <p>Versand und Rabattcode berechnest du im Checkout.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+var BASE={1:29.99,2:49.99,3:69.99};
+function unit(p,sub){var b=BASE[p];return sub?Math.round(b*75)/100:b}
+function eur(n){return n.toFixed(2).replace('.',',')+' €'}
+var KEY='korvan-pop-cart',cart=[];
+try{cart=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){cart=[]}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+var $=function(i){return document.getElementById(i)};
+var drawer=$('drawer'),ov=$('ov'),body=$('dBody'),toastEl=$('toast'),lastFocus=null;
+function count(){return cart.reduce(function(a,i){return a+i.qty},0)}
+function render(){
+  var c=count(),cn=$('cnt');cn.textContent=c;
+  if(!cart.length){
+    body.innerHTML='<div class="empty"><div class="disp">Hier ist noch Platz.</div><p>Dein Korb ist leer. Hol dir deine erste Dose.</p></div>';
+    $('dFoot').style.display='none';return;
+  }
+  $('dFoot').style.display='';
+  var tot=0;
+  body.innerHTML=cart.map(function(it,idx){
+    var u=unit(it.packs,it.sub);tot+=u*it.qty;
+    return '<div class="card li"><img src="img/brick.webp" alt="" width="78" height="78"><div><h4>Korvan Creatine</h4><small>'+it.packs+(it.packs>1?' Packs':' Pack')+' · '+(it.sub?'Abo, alle 28 Tage':'Einmalkauf')+'</small>'
+    +'<div class="row"><div class="qty"><button data-a="dec" data-i="'+idx+'" aria-label="Weniger">−</button><span>'+it.qty+'</span><button data-a="inc" data-i="'+idx+'" aria-label="Mehr">+</button></div><b>'+eur(u*it.qty)+'</b></div>'
+    +'<button class="rm" data-a="rm" data-i="'+idx+'">Entfernen</button></div></div>';
+  }).join('');
+  $('dTot').textContent=eur(tot);
+}
+function openD(){lastFocus=document.activeElement;drawer.classList.add('on');ov.classList.add('on');drawer.setAttribute('aria-hidden','false');setTimeout(function(){$('dClose').focus()},50)}
+function closeD(){drawer.classList.remove('on');ov.classList.remove('on');drawer.setAttribute('aria-hidden','true');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){toastEl.classList.remove('on')},2600)}
+function add(packs,sub){
+  var f=cart.filter(function(i){return i.packs===packs&&i.sub===sub})[0];
+  if(f)f.qty++;else cart.push({packs:packs,sub:sub,qty:1});
+  save();render();var cn=$('cnt');cn.classList.remove('bump');void cn.offsetWidth;cn.classList.add('bump');openD();
+}
+body.addEventListener('click',function(e){
+  var b=e.target.closest('[data-a]');if(!b)return;var i=+b.dataset.i,a=b.dataset.a;
+  if(a==='inc')cart[i].qty++;
+  if(a==='dec'){cart[i].qty--;if(cart[i].qty<1)cart.splice(i,1)}
+  if(a==='rm')cart.splice(i,1);
+  save();render();
+});
+$('cartBtn').addEventListener('click',openD);$('dClose').addEventListener('click',closeD);ov.addEventListener('click',closeD);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeD()});
+$('checkout').addEventListener('click',function(){toast('Das ist eine Design-Vorschau. Hier startet der Checkout.')});
+Array.prototype.forEach.call(document.querySelectorAll('[data-track]'),function(a){a.addEventListener('click',function(e){e.preventDefault();toast('Hier öffnet sich die Sendungsverfolgung.')})});
+
+/* burger */
+var bg=$('burger'),mn=$('mnav');
+bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mn.addEventListener('click',function(e){if(e.target.tagName==='A')mn.classList.remove('open')});
+
+/* buy box */
+var st={sub:true,p:1};
+function upd(){
+  var u=unit(st.p,st.sub),b=BASE[st.p];
+  $('pNow').textContent=eur(u);
+  $('pWas').style.display=$('pSave').style.display=st.sub?'':'none';
+  $('pWas').textContent=eur(b);
+  $('subSeal').style.display=st.sub?'':'none';
+  for(var k=1;k<=3;k++)$('pp'+k).textContent=eur(unit(k,st.sub)/k)+' / Pack';
+  $('pNote').textContent=st.sub?'Lieferung alle 28 Tage · jederzeit kündbar':'Eine Lieferung · 30 Tage Rückgabe';
+}
+Array.prototype.forEach.call(document.querySelectorAll('.seg button'),function(b){b.addEventListener('click',function(){st.sub=b.dataset.sub==='1';Array.prototype.forEach.call(document.querySelectorAll('.seg button'),function(x){x.setAttribute('aria-pressed',x===b)});upd()})});
+Array.prototype.forEach.call(document.querySelectorAll('.packs button'),function(b){b.addEventListener('click',function(){st.p=+b.dataset.p;Array.prototype.forEach.call(document.querySelectorAll('.packs button'),function(x){x.setAttribute('aria-pressed',x===b)});upd()})});
+$('addBtn').addEventListener('click',function(){add(st.p,st.sub)});
+upd();render();
+
+/* newsletter */
+$('nf').addEventListener('submit',function(e){e.preventDefault();var v=$('em').value;if(!/^\S+@\S+\.\S+$/.test(v)){$('em').focus();toast('Bitte gib eine gültige E-Mail ein.');return}$('ok').style.display='block';$('em').value=''});
+
+/* reveal */
+var els=document.querySelectorAll('.pop');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  Array.prototype.forEach.call(els,function(e){io.observe(e)});
+}else{Array.prototype.forEach.call(els,function(e){e.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
