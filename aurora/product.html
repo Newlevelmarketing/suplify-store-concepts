@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 ul{margin:0;padding:0;list-style:none}
 h1,h2,h3,h4,p,figure,blockquote{margin:0}
-h1,h2,h3{font-weight:600;letter-spacing:-.045em;line-height:1.02;hyphens:auto;overflow-wrap:anywhere;text-wrap:balance}
+h1,h2,h3{font-weight:600;letter-spacing:-.045em;line-height:1.02;hyphens:manual;overflow-wrap:anywhere;text-wrap:balance}
 h1{font-size:clamp(44px,8.6vw,124px)}
 h2{font-size:clamp(34px,5.6vw,76px)}
 h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.03em;line-height:1.1}
@@ -148,7 +148,7 @@ section{position:relative}
 .band h2{margin-top:16px;max-width:15ch}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,64px)}
 .num{padding:clamp(22px,3vw,40px);border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
-.num b{display:block;font-weight:600;font-size:clamp(46px,6.4vw,96px);letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums;background:linear-gradient(120deg,#fff 30%,#b9b4f0);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.num b{display:block;font-weight:600;font-size:clamp(46px,6.4vw,96px);letter-spacing:-.055em;line-height:1.12;padding-bottom:.04em;font-variant-numeric:tabular-nums;background:linear-gradient(120deg,#fff 30%,#b9b4f0);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .num b small{font-size:.36em;letter-spacing:-.02em;font-weight:500;margin-left:.2em;-webkit-text-fill-color:#c9ccdb;color:#c9ccdb}
 .num span{display:block;margin-top:14px;color:#aeb2c4;font-size:15px;max-width:26ch}
 
@@ -184,7 +184,7 @@ section{position:relative}
 .ing .glow{inset:-30% -10% -30% 40%;opacity:.8}
 .ing > *{position:relative}
 .ing h2{margin:14px 0 16px;font-size:clamp(32px,4.6vw,64px)}
-.ing .big{white-space:nowrap;font-size:clamp(46px,6.4vw,96px);font-weight:600;letter-spacing:-.06em;line-height:.95}
+.ing .big{white-space:nowrap;font-size:clamp(46px,6.4vw,96px);font-weight:600;letter-spacing:-.06em;line-height:1.1;padding-bottom:.05em}
 
 /* reviews + faq */
 .rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -225,7 +225,7 @@ section{position:relative}
 /* cart drawer (frosted) */
 .ov{position:fixed;inset:0;z-index:55;background:rgba(10,11,18,.32);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .5s}
 .ov.open{opacity:1;pointer-events:auto}
-.drw{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(450px,100%);display:flex;flex-direction:column;background:rgba(248,248,246,.93);-webkit-backdrop-filter:blur(40px) saturate(1.8);backdrop-filter:blur(40px) saturate(1.8);border-left:1px solid rgba(255,255,255,.7);transform:translateX(104%);transition:transform .7s var(--ease);visibility:hidden}
+.drw{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(450px,100%);display:flex;flex-direction:column;background:rgba(248,248,246,.98);-webkit-backdrop-filter:blur(40px) saturate(1.8);backdrop-filter:blur(40px) saturate(1.8);border-left:1px solid rgba(255,255,255,.7);transform:translateX(104%);transition:transform .7s var(--ease);visibility:hidden}
 .drw.open{transform:none;visibility:visible}
 .drw-h{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;min-height:64px;border-bottom:1px solid var(--line-soft)}
 .drw-h h2{font-size:22px;letter-spacing:-.035em}
