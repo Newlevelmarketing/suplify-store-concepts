@@ -28,7 +28,7 @@ ul{list-style:none}
 :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em;hyphens:auto;overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em;hyphens:manual;overflow-wrap:break-word}
 h1{font-size:clamp(40px,10.4vw,86px)}
 h2{font-size:clamp(32px,7.4vw,56px)}
 h3{font-size:clamp(22px,4.4vw,28px)}
@@ -407,7 +407,7 @@ em{font-style:italic}
 (function(){
   var K=window.KV,$=K.$,f=K.fmt,o=null;
   try{o=JSON.parse(localStorage.getItem('korvan-apothecary-last')||'null')}catch(e){}
-  if(!o)o={no:'#1001',items:[{pack:2,mode:'once',qty:1}],sub:49.99,disc:0,ship:0,total:49.99,addr:{n:'',st:'',zip:'',city:'',land:'Deutschland'},email:''};
+  if(!o)o={no:'#1001',items:[{pack:2,mode:'once',qty:1}],sub:49.99,disc:0,ship:4.9,total:54.89,addr:{n:'',st:'',zip:'',city:'',land:'Deutschland'},email:''};
   $('#ono').textContent='Bestellung '+o.no;
   if(o.email)$('#mailTo').textContent=' an '+o.email;
   var h='',abo=false;

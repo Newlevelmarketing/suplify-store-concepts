@@ -28,7 +28,7 @@ ul{list-style:none}
 :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em;hyphens:auto;overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em;hyphens:manual;overflow-wrap:break-word}
 h1{font-size:clamp(40px,10.4vw,86px)}
 h2{font-size:clamp(32px,7.4vw,56px)}
 h3{font-size:clamp(22px,4.4vw,28px)}
@@ -314,7 +314,7 @@ h2.st:first-of-type{margin-top:0}
 
     <h2 class="st"><span class="no">II.</span>Kontakt</h2>
     <div class="fld"><input id="email" type="email" required placeholder=" " autocomplete="email"><label for="email">E-Mail-Adresse</label></div>
-    <label class="chk"><input type="checkbox" checked> Neuigkeiten und Angebote per E-Mail erhalten</label>
+    <label class="chk"><input type="checkbox"> Neuigkeiten und Angebote per E-Mail erhalten</label>
 
     <h2 class="st"><span class="no">III.</span>Lieferadresse</h2>
     <div class="fld"><select id="land" autocomplete="country-name"><option>Deutschland</option></select><label for="land">Land</label></div>
@@ -331,7 +331,7 @@ h2.st:first-of-type{margin-top:0}
     <label class="ro"><input type="radio" name="pay" value="card" checked><i></i><div><b>Kreditkarte</b></div><span class="paym"><img src="img/pay/visa.svg" alt="Visa"><img src="img/pay/mastercard.svg" alt="Mastercard"><img src="img/pay/amex.svg" alt="Amex"></span></label>
     <div class="cardf pbox on" id="pb-card">
       <div class="fld"><input id="cn" placeholder=" " inputmode="numeric" autocomplete="cc-number"><label for="cn">Kartennummer</label></div>
-      <div class="g2"><div class="fld"><input id="ce" placeholder=" " autocomplete="cc-exp"><label for="ce">Ablaufdatum (MM/JJ)</label></div><div class="fld"><input id="cc" placeholder=" " inputmode="numeric" autocomplete="cc-csc"><label for="cc">CVC</label></div></div>
+      <div class="g2"><div class="fld"><input id="ce" placeholder=" " autocomplete="cc-exp"><label for="ce">Ablauf MM/JJ</label></div><div class="fld"><input id="cc" placeholder=" " inputmode="numeric" autocomplete="cc-csc"><label for="cc">CVC</label></div></div>
       <div class="fld" style="margin-bottom:0"><input id="cname" placeholder=" " autocomplete="cc-name"><label for="cname">Name auf der Karte</label></div>
     </div>
     <label class="ro"><input type="radio" name="pay" value="ap"><i></i><div><b>Apple Pay</b></div><span class="paym"><img src="img/pay/applepay-mark.svg" alt="Apple Pay"></span></label>
