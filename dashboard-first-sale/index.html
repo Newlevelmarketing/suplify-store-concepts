@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suplify · Overview (new store) · concept 9 Dec</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap');
+:root{--ink:#111315;--muted:#5f6360;--line:#e9ece8;--page:#fafaf9;--g:#1b7356;--gt:#e8f3ec;--g2:#0f5a42}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--page);font-size:13px}
+h1,h2,h3,.m{font-family:Manrope,system-ui,sans-serif}
+svg.i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}
+/* sidebar */
+.side{background:#fff;border-right:1px solid var(--line);padding:14px 12px;display:flex;flex-direction:column;gap:10px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:8px;padding:2px 6px 6px}
+.logo img{height:22px}.beta{font-size:9px;font-weight:600;letter-spacing:.06em;color:var(--muted);background:#f1f3f0;border-radius:6px;padding:2px 6px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:12px;background:linear-gradient(180deg,#fff, #f4f8f5)}
+.plan .row{display:flex;justify-content:space-between;align-items:center}
+.plan small{color:var(--muted);font-size:11px}.plan b{font-family:Manrope;font-size:15px}
+.btn-dark{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:7px 14px;font:600 12px Poppins;cursor:pointer}
+.xp{margin-top:10px;display:flex;gap:8px;align-items:center}
+.bar{flex:1;height:5px;border-radius:9px;background:#e6ebe7;overflow:hidden}.bar i{display:block;height:100%;width:51%;background:var(--g);border-radius:9px}
+.nav{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.nav a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;color:#2b2f2d;text-decoration:none;font-weight:500}
+.nav a.on{background:var(--gt);color:var(--g2);box-shadow:inset 0 0 0 1px #cfe5d8}
+.nav a:hover{background:#f3f5f3}
+.grow{flex:1}
+.card-s{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff}
+.invite{display:flex;gap:10px;align-items:center;background:var(--gt);border-color:#d3e7da}
+.invite .ic{width:30px;height:30px;border-radius:9px;background:var(--g);color:#fff;display:grid;place-items:center}
+.seg{display:flex;background:#f1f3f0;border-radius:10px;padding:3px;margin-top:8px}
+.seg span{flex:1;text-align:center;padding:5px;border-radius:8px;font-size:12px;color:var(--muted)}
+.seg span.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.foot{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;padding:0 4px}
+/* top */
+.top{height:60px;display:flex;align-items:center;gap:16px;padding:0 28px;border-bottom:1px solid var(--line);background:rgba(250,250,249,.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:5}
+.store b{font-family:Manrope;font-size:15px;display:block}.store small{color:var(--muted);font-size:11px;display:flex;align-items:center;gap:6px}
+.dot{width:7px;height:7px;border-radius:50%;background:#e0a526;display:inline-block}
+.search{margin:0 auto;width:min(340px,40%);display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;color:var(--muted)}
+.icons{display:flex;gap:8px}.icons span{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:#3a3f3c}
+.burger{display:none}
+/* main */
+main{padding:24px 28px 60px;max-width:1120px;margin:0 auto;width:100%}
+.hello{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:16px}
+.hello h1{font-size:24px;letter-spacing:-.02em}.hello p{color:var(--muted);margin-top:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(16,24,20,.04),0 8px 24px rgba(16,24,20,.05)}
+/* first sale */
+.first{background:radial-gradient(120% 140% at 100% 0%,#1f7a5b 0%,#0f3d2e 55%,#0b241c 100%);color:#fff;padding:22px 22px 18px;border:0}
+.first .head{display:flex;gap:16px;align-items:center}
+.ring{width:64px;height:64px;flex:none;position:relative}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:800 16px Manrope}
+.first h2{font-size:20px;letter-spacing:-.01em}.first .sub{color:#bfe0cf;margin-top:2px}
+.steps{margin-top:16px;display:flex;flex-direction:column;gap:6px}
+.step{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06)}
+.step .c{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.35);flex:none;font-size:11px}
+.step.done{opacity:.7}.step.done .c{background:#3fbf8a;border-color:#3fbf8a;color:#0b241c}
+.step.now{background:#fff;color:var(--ink);padding:14px}
+.step.now .c{border-color:var(--g);color:var(--g)}
+.step .t{flex:1;min-width:0}.step .t b{display:block;font-weight:600}.step .t small{color:inherit;opacity:.7;font-size:11.5px}
+.step .xpb{font-size:11px;opacity:.75;white-space:nowrap}
+.btn-g{background:var(--g);color:#fff;border:0;border-radius:999px;padding:10px 18px;font:600 13px Poppins;white-space:nowrap;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.step.now .btn-g{box-shadow:0 6px 16px rgba(27,115,86,.35)}
+/* preview */
+.prev{padding:12px;display:flex;flex-direction:column;gap:10px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:624/372;background:#eee}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.status{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fdf6e6;color:#8a6410;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:500}
+.url{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn-l{background:#f2f4f2;color:var(--ink);border:0;border-radius:999px;padding:10px;font:600 12.5px Poppins;display:flex;justify-content:center;gap:6px;align-items:center}
+.btn-k{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:10px;font:600 12.5px Poppins;display:flex;justify-content:center;gap:6px;align-items:center}
+.stats{display:flex;gap:8px}.stats span{flex:1;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:11.5px;color:var(--muted)}.stats b{display:block;color:var(--ink);font:700 15px Manrope}
+/* team */
+.team{margin-top:16px;padding:20px}
+.team .h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.team h2{font-size:19px}.badge{background:var(--gt);color:var(--g2);border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;margin-left:8px}
+.toggle{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 12px;white-space:nowrap}
+.sw{width:30px;height:18px;border-radius:9px;background:#d9ddd9;position:relative}.sw:after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff}
+.agents{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.ag{display:flex;gap:10px;align-items:center;border:1px solid #cfe5d8;background:linear-gradient(180deg,#fff,#f5faf7);border-radius:14px;padding:10px 12px;min-width:200px;flex:1}
+.av{width:32px;height:32px;border-radius:50%;flex:none}
+.ag b{display:block;font-size:13px}.ag small{color:var(--g);font-size:11px}
+.more{display:flex;align-items:center;gap:8px;border:1px dashed #cfd5d0;border-radius:14px;padding:10px 14px;color:var(--muted);white-space:nowrap}
+.faces{display:flex}.faces i{width:22px;height:22px;border-radius:50%;border:2px solid #fff;margin-left:-6px;display:block}
+.chat{margin-top:14px;border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.to{display:inline-flex;gap:6px;align-items:center;background:#f2f4f2;border-radius:999px;padding:3px 10px 3px 4px;font-size:11.5px}
+.chat .ph{color:#8a8f8b;font-size:15px;margin:10px 2px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12px;color:#3a3f3c;display:inline-flex;gap:6px;align-items:center}
+.chat .bot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;color:var(--muted);font-size:12px}
+.send{width:34px;height:34px;border-radius:50%;background:#e9ece8;display:grid;place-items:center}
+.note{margin-top:18px;color:#9aa09b;font-size:11px;text-align:center}
+/* phone */
+@media (max-width:760px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ .side{display:none}
+ .top{padding:0 14px;height:56px;gap:10px}.search,.icons span:not(:last-child){display:none}.icons{margin-left:auto}
+ .burger{display:grid;width:34px;height:34px;place-items:center;border:1px solid var(--line);border-radius:10px;background:#fff}
+ main{padding:16px 14px 90px}
+ .hello h1{font-size:21px}.hello .btn-l{display:none}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .first{padding:18px 16px}
+ .step.now{flex-wrap:wrap}.step.now .btn-g{width:100%;justify-content:center;margin-top:4px}
+ .step .xpb{display:none}
+ .team{padding:16px}.team .h{flex-wrap:wrap}
+ .ag{min-width:0}
+ .more{width:100%;justify-content:center}
+ .tabs{display:flex}
+}
+.tabs{display:none;position:fixed;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--line);border-radius:20px;padding:8px;justify-content:space-around;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:9}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;color:var(--muted);text-decoration:none}.tabs a.on{color:var(--g)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></symbol>
+<symbol id="card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6 6 0 0 0-4-5.6"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></symbol>
+<symbol id="mega" viewBox="0 0 24 24"><path d="M3 10v4h4l6 4V6L7 10zM17 9a4 4 0 0 1 0 6"/></symbol>
+<symbol id="shop" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9M4 9h16v11H4zM9 20v-6h6v6"/></symbol>
+<symbol id="brush" viewBox="0 0 24 24"><path d="M14 4l6 6-8 8H6v-6z"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S9 3 7 5s5 3 5 3 3-5 5-3-5 3-5 3"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-2-1.2L14 3h-4l-.5 2.6a7 7 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6a7 7 0 0 0 0 2.4l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 2 1.2L10 21h4l.5-2.6a7 7 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.1-.8.1-1.2z"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+<symbol id="chatb" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M20 11l-8 8a5 5 0 0 1-7-7l8-8a3.5 3.5 0 0 1 5 5l-8 8a2 2 0 0 1-3-3l7-7"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8zM7.5 7.5h.01"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+</defs></svg>
+
+<div class="app">
+<aside class="side">
+  <div class="logo"><img src="assets/logo.svg" alt="Suplify"><span class="beta">BETA</span></div>
+  <div class="plan">
+    <div class="row"><div><small>Your plan</small><br><b>Basic</b></div><button class="btn-dark">Upgrade</button></div>
+    <div class="xp"><small style="white-space:nowrap">Starter</small><div class="bar"><i></i></div><small style="white-space:nowrap">511 / 1,000 XP</small></div>
+  </div>
+  <nav class="nav">
+    <a class="on"><svg class="i"><use href="#home"/></svg>Overview</a>
+    <a><svg class="i"><use href="#bag"/></svg>Orders</a>
+    <a><svg class="i"><use href="#box"/></svg>Products</a>
+    <a><svg class="i"><use href="#card"/></svg>Payments</a>
+    <a><svg class="i"><use href="#users"/></svg>Customers</a>
+    <a><svg class="i"><use href="#chart"/></svg>Analytics</a>
+    <a><svg class="i"><use href="#mega"/></svg>Marketing</a>
+    <a><svg class="i"><use href="#shop"/></svg>Online Store</a>
+    <a><svg class="i"><use href="#brush"/></svg>Branding</a>
+  </nav>
+  <div class="grow"></div>
+  <div class="card-s invite"><span class="ic"><svg class="i"><use href="#gift"/></svg></span><div style="flex:1"><b style="font-size:12.5px">Invite friends</b><br><small style="color:var(--muted);font-size:11px">Earn 25% when they join</small></div><svg class="i"><use href="#arrow"/></svg></div>
+  <div class="card-s" style="text-align:center"><b style="font-size:12px">Make it your own</b><br><small style="color:var(--muted);font-size:11px">Customise your dashboard</small><div class="seg"><span class="on">Standard</span><span>Custom</span></div></div>
+  <div class="card-s" style="display:flex;gap:8px;align-items:center"><svg class="i"><use href="#gear"/></svg><span style="flex:1">Settings</span>›</div>
+  <div class="foot"><svg class="i"><use href="#sun"/></svg><span>🇬🇧 English ▾</span></div>
+</aside>
+
+<div>
+  <header class="top">
+    <span class="burger"><svg class="i"><use href="#menu"/></svg></span>
+    <div class="store"><b>Korvo</b><small><span class="dot"></span>korvo.suplify.ai · payments off</small></div>
+    <div class="search"><svg class="i"><use href="#search"/></svg>Search your store<span style="margin-left:auto;font-size:11px">⌘K</span></div>
+    <div class="icons"><span><svg class="i"><use href="#users"/></svg></span><span><svg class="i"><use href="#chatb"/></svg></span><span><svg class="i"><use href="#bell"/></svg></span><span><svg class="i"><use href="#out"/></svg></span></div>
+  </header>
+
+  <main>
+    <div class="hello"><div><h1>Good afternoon, Freddy</h1><p>Your store is built. One step and it can take orders.</p></div><button class="btn-l" style="padding:9px 16px"><svg class="i"><use href="#chart"/></svg>Sales & visitors</button></div>
+
+    <div class="grid">
+      <section class="card first">
+        <div class="head">
+          <div class="ring"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="27" stroke="rgba(255,255,255,.18)" stroke-width="6" fill="none"/><circle cx="32" cy="32" r="27" stroke="#3fbf8a" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="169.6" stroke-dashoffset="67.9" transform="rotate(-90 32 32)"/></svg><b>2/5</b></div>
+          <div><h2>Your first sale</h2><div class="sub">2 of 5 steps done · about 15 minutes left</div></div>
+        </div>
+        <div class="steps">
+          <div class="step done"><span class="c"><svg class="i" style="width:13px;height:13px"><use href="#check"/></svg></span><div class="t"><b>Store built</b></div><span class="xpb">+100 XP</span></div>
+          <div class="step done"><span class="c"><svg class="i" style="width:13px;height:13px"><use href="#check"/></svg></span><div class="t"><b>Products & pictures</b></div><span class="xpb">+100 XP</span></div>
+          <div class="step now"><span class="c">3</span><div class="t"><b>Connect payments</b><small>So customers can pay you. Takes about 2 minutes.</small></div><button class="btn-g"><svg class="i"><use href="#card"/></svg>Connect payments</button></div>
+          <div class="step"><span class="c">4</span><div class="t"><b>Your own domain</b><small>korvo.de instead of korvo.suplify.ai</small></div><span class="xpb">+150 XP</span></div>
+          <div class="step"><span class="c">5</span><div class="t"><b>First ad</b><small>Your Manager writes it with you</small></div><span class="xpb">+150 XP</span></div>
+        </div>
+      </section>
+
+      <section class="card prev">
+        <div class="shot"><img src="assets/store.jpg" alt="Korvo store"></div>
+        <div class="status"><span class="pill"><span class="dot"></span>Visible · can't take orders yet</span></div>
+        <div class="url">korvo.suplify.ai <svg class="i" style="color:var(--muted)"><use href="#ext"/></svg></div>
+        <div class="stats"><span><b>11</b>visitors today</span><span><b>4</b>products</span></div>
+        <div class="two"><button class="btn-l"><svg class="i"><use href="#brush"/></svg>Edit store</button><button class="btn-k">Open <svg class="i"><use href="#ext"/></svg></button></div>
+      </section>
+    </div>
+
+    <section class="card team">
+      <div class="h"><div style="display:flex;align-items:center"><h2>Your AI Team</h2><span class="badge">2 active</span></div>
+        <div class="toggle">All agents work in parallel <span class="sw"></span></div></div>
+      <div class="agents">
+        <div class="ag"><span class="av" style="background:radial-gradient(circle at 35% 30%,#7fe0b4,#1b7356)"></span><div><b>Manager</b><small>● Active 24/7 · included</small></div></div>
+        <div class="ag"><span class="av" style="background:radial-gradient(circle at 35% 30%,#ffc2a8,#d9582b)"></span><div><b>Emails</b><small>● Active · 1 sent today</small></div></div>
+        <div class="more"><span class="faces"><i style="background:#e9c48a"></i><i style="background:#9fc3e6"></i><i style="background:#c9b3e8"></i></span>Marketing, Support +1 <b style="color:var(--ink)">with Pro</b> <svg class="i" style="width:13px"><use href="#lock"/></svg></div>
+      </div>
+      <div class="chat">
+        <span class="to"><span class="av" style="width:18px;height:18px;background:radial-gradient(circle at 35% 30%,#7fe0b4,#1b7356)"></span>To Manager</span>
+        <div class="ph">Help me connect payments</div>
+        <div class="chips"><span><svg class="i" style="width:13px"><use href="#card"/></svg>Turn on payments</span><span><svg class="i" style="width:13px"><use href="#globe"/></svg>Connect my domain</span><span><svg class="i" style="width:13px"><use href="#mega"/></svg>Create an ad</span><span><svg class="i" style="width:13px"><use href="#tag"/></svg>Discount code</span></div>
+        <div class="bot"><span style="display:flex;gap:16px"><span style="display:flex;gap:5px;align-items:center"><svg class="i" style="width:14px"><use href="#clip"/></svg>Attach</span><span style="display:flex;gap:5px;align-items:center"><svg class="i" style="width:14px"><use href="#mic"/></svg>Speak</span></span><span class="send"><svg class="i"><use href="#up"/></svg></span></div>
+      </div>
+    </section>
+    <p class="note">Concept · sample data · after the first sale the green card turns into the sales card (today / 7 days / 30 days).</p>
+  </main>
+</div>
+</div>
+<nav class="tabs"><a class="on"><svg class="i"><use href="#home"/></svg>Overview</a><a><svg class="i"><use href="#bag"/></svg>Orders</a><a><svg class="i"><use href="#users"/></svg>AI Team</a><a><svg class="i"><use href="#shop"/></svg>Store</a><a><svg class="i"><use href="#menu"/></svg>More</a></nav>
+</body>
+</html>
