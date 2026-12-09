@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suplify · Analytics (simple) · concept 9 Dec</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+/* Suplify dashboard tokens (src/styles/app.css): one family Plus Jakarta Sans, 12px controls, 16px surfaces, pills full,
+   hairline #f3f3f1, bg #fbfbfa, ink #111312, muted #6a6e6b, sections 28px apart, rows 60px. */
+:root{--bg:#fbfbfa;--card:#fff;--ink:#111312;--muted:#6a6e6b;--hair:#f3f3f1;--border:#f1f1ef;--fill:#f7f7f5;--g:#1b7356;--gt:#eaf4ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;letter-spacing:-.006em;color:var(--ink);background:var(--bg);font-size:14px;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* app header (same as dashboard) */
+.top{height:56px;display:flex;align-items:center;gap:16px;padding:0 28px;border-bottom:1px solid var(--hair);background:#fff;position:sticky;top:0;z-index:5}
+.store b{font-size:14px;font-weight:600;display:block}.store small{color:var(--muted);font-size:11px;display:flex;align-items:center;gap:6px}
+.dot{width:6px;height:6px;border-radius:50%;background:#2fb67c}
+.search{margin:0 auto;width:min(330px,38%);display:flex;align-items:center;gap:8px;border:1px solid var(--hair);border-radius:999px;padding:8px 14px;color:var(--muted);font-size:13px}
+.hb{display:flex;gap:8px}.hb span{width:40px;height:40px;border-radius:999px;border:1px solid var(--hair);background:#fff;display:grid;place-items:center}
+main{max-width:720px;margin:0 auto;padding:28px 20px 120px}
+h1{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.lead{color:var(--muted);margin-top:4px}
+/* range pills (as today: green filled active, white outlined others) */
+.pills{display:flex;gap:6px;margin-top:16px;overflow-x:auto;scrollbar-width:none}
+.pills::-webkit-scrollbar{display:none}
+.pills button{border:1px solid var(--border);background:#fff;border-radius:999px;padding:7px 14px;font:500 13px inherit;font-family:inherit;color:var(--ink);white-space:nowrap;cursor:pointer}
+.pills button.on{background:var(--g);border-color:var(--g);color:#fff}
+.demo{display:flex;gap:6px;align-items:center;margin-top:10px;font-size:11.5px;color:#9a9e9b;white-space:nowrap}
+.demo button{border:1px dashed #d9dcd8;background:none;border-radius:999px;padding:3px 10px;font:500 11.5px inherit;font-family:inherit;color:#9a9e9b;cursor:pointer}
+.demo button.on{border-style:solid;color:var(--ink);background:#fff}
+/* hero (same dark green card as today) */
+.hero{margin-top:20px;border-radius:20px;padding:24px;color:#fff;background:radial-gradient(130% 140% at 100% 0%,#1f6e53 0%,#0f3a2c 48%,#0a1f18 100%);box-shadow:0 1px 2px rgb(0 0 0/4%),0 16px 40px -16px rgb(0 0 0/18%)}
+.hero small{font-size:13px;color:rgba(255,255,255,.72)}
+.hero .big{font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:6px}
+.hero .say{font-size:15px;line-height:1.5;margin-top:10px;color:rgba(255,255,255,.9);max-width:520px}
+.hero .say b{color:#9be3bf;font-weight:600}
+.hero .row{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.hb1{background:#fff;color:var(--ink);border:0;border-radius:999px;padding:10px 16px;font:600 13px inherit;font-family:inherit;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.hb2{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:10px 16px;font:600 13px inherit;font-family:inherit;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+/* tiles (same as today: uppercase label, big number, hairline, explanation) */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.tile{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:16px}
+.lab{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.val{font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1;margin-top:10px}
+.exp{margin-top:12px;border-top:1px solid var(--hair);padding-top:10px;font-size:13px;line-height:1.5;color:var(--muted)}
+.up{color:var(--g);font-size:12px;font-weight:600;margin-left:6px;letter-spacing:0}
+/* path */
+h2{font-size:18px;font-weight:600;letter-spacing:-.01em;margin-top:28px}
+.sub{color:var(--muted);font-size:13px;margin-top:2px}
+.path{display:flex;align-items:stretch;margin-top:12px;background:#fff;border:1px solid var(--hair);border-radius:16px;overflow:hidden}
+.pst{flex:1;padding:14px 12px;text-align:center;position:relative;min-width:0}
+.pst+.pst{border-left:1px solid var(--hair)}
+.pst .n{font-size:24px;font-weight:600;letter-spacing:-.02em}
+.pst .t{font-size:12px;color:var(--muted);margin-top:2px}
+.pst.warn{background:#fdf8ec}
+.pst.warn .n{color:#9a6a12}
+.tip{display:flex;gap:12px;align-items:center;margin-top:12px;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:14px 16px}
+.tip .ic{width:36px;height:36px;border-radius:12px;background:var(--gt);color:var(--g);display:grid;place-items:center;flex:none}
+.tip p{flex:1;font-size:13.5px;line-height:1.45}.tip p span{color:var(--muted)}
+.gbtn{background:var(--g);color:#fff;border:0;border-radius:999px;padding:9px 14px;font:600 13px inherit;font-family:inherit;white-space:nowrap}
+/* more */
+details{margin-top:28px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;color:var(--g);font-weight:600;font-size:13.5px}
+summary::-webkit-details-marker{display:none}
+.group{margin-top:10px;background:#fff;border:1px solid var(--hair);border-radius:16px;overflow:hidden}
+.r{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}
+.r+.r{border-top:1px solid var(--hair)}
+.r small{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+.r b{font-weight:600;white-space:nowrap}
+.gh{padding:12px 16px 4px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.ask{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));background:#fff;border:1px solid var(--hair);border-radius:999px;padding:7px 7px 7px 12px;display:flex;align-items:center;gap:10px;box-shadow:0 1px 2px rgb(0 0 0/4%),0 16px 40px -16px rgb(0 0 0/18%);z-index:9}
+.ask .av{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7fe0b4,#1b7356);flex:none}
+.ask .q{flex:1;min-width:0;color:#9a9e9b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+.ask .send{width:34px;height:34px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;flex:none}
+.hide{display:none!important}
+@media (max-width:640px){
+ .top{padding:0 14px}.search,.hb span:not(:last-child){display:none}.hb{margin-left:auto}
+ main{padding:20px 14px 110px}
+ h1{font-size:23px}
+ .hero{padding:20px}.hero .big{font-size:38px}
+ .tiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .tiles .tile:last-child{grid-column:1/-1}
+ .val{font-size:28px}
+ .pst{padding:12px 4px}.pst .n{font-size:20px}.pst .t{font-size:11px}
+ .tip{flex-wrap:wrap}.tip .gbtn{width:100%}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6 6 0 0 0-4-5.6"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+<symbol id="chatb" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+</defs></svg>
+
+<header class="top">
+  <div class="store"><b>Korvo</b><small><span class="dot"></span>korvo.suplify.ai</small></div>
+  <div class="search"><svg class="i"><use href="#search"/></svg>Search your store</div>
+  <div class="hb"><span><svg class="i"><use href="#users"/></svg></span><span><svg class="i"><use href="#chatb"/></svg></span><span><svg class="i"><use href="#bell"/></svg></span><span><svg class="i"><use href="#out"/></svg></span></div>
+</header>
+
+<main>
+  <h1>Analytics</h1>
+  <p class="lead">How your shop is doing.</p>
+  <div class="pills" id="range"><button class="on">Today</button><button>7 days</button><button>30 days</button><button>90 days</button><button><svg class="i" style="width:13px;vertical-align:-2px"><use href="#cal"/></svg> Pick dates</button></div>
+  <div class="demo">Concept preview: <button class="on" data-s="new">New shop</button><button data-s="sales">With sales</button></div>
+
+  <!-- 1. one card, one sentence -->
+  <section class="hero">
+    <small data-new>Today</small><small class="hide" data-sales>Last 7 days</small>
+    <div class="big num" data-new>7 visitors</div><div class="big num hide" data-sales>€1,284</div>
+    <p class="say" data-new><b>2 people</b> started to pay but didn't finish. Your first order is close.</p>
+    <p class="say hide" data-sales>From <b>27 orders</b>. You keep <b>€512</b>. That's <b>18% more</b> than the week before.</p>
+    <div class="row">
+      <button class="hb1" data-new><svg class="i"><use href="#mail"/></svg>Remind them by email</button>
+      <button class="hb1 hide" data-sales><svg class="i"><use href="#spark"/></svg>Sell more</button>
+      <span class="hb2"><svg class="i"><use href="#chatb"/></svg>Explain my numbers</span>
+    </div>
+  </section>
+
+  <!-- 2. three numbers -->
+  <div class="tiles">
+    <div class="tile"><div class="lab">Orders</div><div class="val num" data-new>–</div><div class="val num hide" data-sales>27<span class="up">↑ 4</span></div><div class="exp">Paid orders.</div></div>
+    <div class="tile"><div class="lab">You keep</div><div class="val num" data-new>–</div><div class="val num hide" data-sales>€512</div><div class="exp">After product, shipping and fees.</div></div>
+    <div class="tile"><div class="lab">Subscribers</div><div class="val num" data-new>–</div><div class="val num hide" data-sales>14<span class="up">+3</span></div><div class="exp">Get refills automatically.</div></div>
+  </div>
+
+  <!-- 3. the path, 4 numbers -->
+  <h2>From visit to order</h2>
+  <p class="sub">What your visitors did.</p>
+  <div class="path">
+    <div class="pst"><div class="n num" data-v-new="7" data-v-sales="1,930">7</div><div class="t">visited</div></div>
+    <div class="pst"><div class="n num" data-v-new="4" data-v-sales="926">4</div><div class="t">saw a product</div></div>
+    <div class="pst warn"><div class="n num" data-v-new="2" data-v-sales="96">2</div><div class="t">started to pay</div></div>
+    <div class="pst"><div class="n num" data-v-new="–" data-v-sales="27">–</div><div class="t">ordered</div></div>
+  </div>
+  <div class="tip">
+    <span class="ic"><svg class="i"><use href="#link"/></svg></span>
+    <p data-new>Share your shop link. <span>Every visit is a chance to sell.</span></p>
+    <p class="hide" data-sales>69 people didn't finish paying. <span>A reminder email brings some back.</span></p>
+    <button class="gbtn" data-new>Copy link</button><button class="gbtn hide" data-sales>Turn on reminder</button>
+  </div>
+
+  <!-- 4. everything else -->
+  <details>
+    <summary>More numbers <svg class="i" style="width:14px"><use href="#down"/></svg></summary>
+    <div class="group">
+      <div class="gh">Shop</div>
+      <div class="r"><div>All visits<small>One person can come more than once.</small></div><b class="num" data-new>11</b><b class="num hide" data-sales>2,644</b></div>
+      <div class="r"><div>Average order<small>What one order brings.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>€47.55</b></div>
+      <div class="r"><div>Buying rate<small>Out of 100 visitors, how many ordered.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>1.4%</b></div>
+      <div class="r"><div>Email click rate<small>Automatic emails where someone clicked.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>9%</b></div>
+      <div class="gh">Subscribers</div>
+      <div class="r"><div>Monthly income<small>From subscriptions, every month.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>€392</b></div>
+      <div class="r"><div>Stay after 3 months<small>Out of 100 subscribers.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>86%</b></div>
+      <div class="r"><div>Cancelled<small>In this period.</small></div><b class="num" data-new>–</b><b class="num hide" data-sales>1</b></div>
+    </div>
+  </details>
+  <p style="margin-top:20px;color:#a4a8a5;font-size:11px;text-align:center">Concept · sample data</p>
+</main>
+
+<div class="ask"><span class="av"></span><span class="q">Ask about your numbers…</span><span class="send"><svg class="i"><use href="#up"/></svg></span></div>
+
+<script>
+document.querySelectorAll('#range button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#range button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+function setState(s){
+  document.querySelectorAll('.demo button').forEach(b=>b.classList.toggle('on',b.dataset.s===s));
+  document.querySelectorAll('[data-new]').forEach(e=>e.classList.toggle('hide',s!=='new'));
+  document.querySelectorAll('[data-sales]').forEach(e=>e.classList.toggle('hide',s!=='sales'));
+  document.querySelectorAll('.pst .n').forEach(n=>n.textContent=n.dataset[s==='new'?'vNew':'vSales']);
+}
+document.querySelectorAll('.demo button').forEach(b=>b.onclick=()=>setState(b.dataset.s));
+setState(new URLSearchParams(location.search).get('s')==='sales'?'sales':'new');
+</script>
+</body>
+</html>
