@@ -182,6 +182,9 @@ body:has(#decide:target) .n-decide,body:has(#shopify:target) .n-shopify,body:has
 body:has(#decide:target) .n-decide .i,body:has(#shopify:target) .n-shopify .i,body:has(#suplify:target) .n-suplify .i,body:has(#agents:target) .n-agents .i,body:has(#ideas:target) .n-ideas .i,body:has(#support:target) .n-support .i,body:not(:has(.tab:target)) .n-overview .i,body:has(#overview:target) .n-overview .i{color:#0A7A3E}
 .tbd{position:absolute;top:2px;right:calc(50% - 22px);min-width:16px;height:16px;border-radius:999px;background:#B42318;color:#fff;font-size:10px;display:grid;place-items:center;padding:0 4px}
 }
+
+.tab{scroll-margin-top:96px}
+@media(max-width:700px){.tab{scroll-margin-top:84px;padding-top:4px}}
 </style></head>
 <body>
 <input class="radios" type="radio" name="per" id="pt"><input class="radios" type="radio" name="per" id="p7" checked><input class="radios" type="radio" name="per" id="p30"><input class="radios" type="checkbox" id="cmdk">
@@ -308,9 +311,9 @@ body:has(#decide:target) .n-decide .i,body:has(#shopify:target) .n-shopify .i,bo
 </div>
 <div class="agrid"><article class="ag-c"><div class="agh"><span class="avt">M</span><div><h3>main Hermes</h3><small>Suplify.ai + coordinates all agents</small></div><span class="chip green">Working</span></div>
 <div class="now"><small>Doing now</small><p>Building this command center concept.</p></div>
-<div class="ags"><div><b>3,592 sessions</b><small>work, 7 days</small></div><div><b>1 min ago</b><small>last activity</small></div><div><b>~$605 est.</b><small>cost, 7 days</small></div></div></article><article class="ag-c"><div class="agh"><span class="avt">S</span><div><h3>shopifyapp</h3><small>Shopify app + suplify.app</small></div><span class="chip green">Working</span></div>
+<div class="ags"><div><b>3,592 sessions</b><small>work, 7 days</small></div><div><b>1 min ago</b><small>last activity</small></div><div><b>~$606 est.</b><small>cost, 7 days</small></div></div></article><article class="ag-c"><div class="agh"><span class="avt">S</span><div><h3>shopifyapp</h3><small>Shopify app + suplify.app</small></div><span class="chip green">Working</span></div>
 <div class="now"><small>Doing now</small><p>Answering astra&#x27;s seller questions and checking the live app.</p></div>
-<div class="ags"><div><b>112 sessions</b><small>work, 7 days</small></div><div><b>1 min ago</b><small>last activity</small></div><div><b>~$204 est.</b><small>cost, 7 days</small></div></div></article><article class="ag-c"><div class="agh"><span class="avt">A</span><div><h3>astra</h3><small>Inbox and support drafts</small></div><span class="chip green">Working</span></div>
+<div class="ags"><div><b>112 sessions</b><small>work, 7 days</small></div><div><b>1 min ago</b><small>last activity</small></div><div><b>~$206 est.</b><small>cost, 7 days</small></div></div></article><article class="ag-c"><div class="agh"><span class="avt">A</span><div><h3>astra</h3><small>Inbox and support drafts</small></div><span class="chip green">Working</span></div>
 <div class="now"><small>Doing now</small><p>Drafting replies for sellers with facts from main and shopifyapp.</p></div>
 <div class="ags"><div><b>149 sessions</b><small>work, 7 days</small></div><div><b>2 min ago</b><small>last activity</small></div><div><b>–</b><small>cost, 7 days</small></div></div></article><article class="ag-c"><div class="agh"><span class="avt">S</span><div><h3>suplifymail</h3><small>Email marketing</small></div><span class="chip slate">Idle</span></div>
 <div class="now"><small>Doing now</small><p>Waiting for the next mail brief.</p></div>
@@ -371,7 +374,7 @@ body:has(#decide:target) .n-decide .i,body:has(#shopify:target) .n-shopify .i,bo
 <section class="card" id="costs"><div class="ch"><h2>Costs</h2><span class="muted">last 30 days vs the 30 before</span></div>
 <ul class="cgrid">
 <li class="cc"><div class="ck">AI (Suplify.ai)</div><div class="cv">$823</div><div class="ct"><span class="tr bad">↑ 7% vs before</span></div><div class="cn">Real stores $43, tests and staff the rest.</div></li>
-<li class="cc"><div class="ck">Agents (Hermes)</div><div class="cv">$5,152<em> est.</em></div><div class="ct"><span class="tr good">↓ 46% vs before</span></div><div class="cn">Main agent. All agents together this week: $814</div></li>
+<li class="cc"><div class="ck">Agents (Hermes)</div><div class="cv">$5,152<em> est.</em></div><div class="ct"><span class="tr good">↓ 46% vs before</span></div><div class="cn">Main agent. All agents together this week: $817</div></li>
 <li class="cc"><div class="ck">Tools and servers</div><div class="cv">~$197</div><div class="ct"><span class="tr flat">→ stable</span></div><div class="cn">Supabase, Resend, GitHub, Hetzner, partner plans. Fixed monthly.</div></li>
 <li class="cc miss"><div class="ck">Payment fees</div><div class="cv"><span class="nd">needs data feed</span></div><div class="cn">Stripe fees per order, per store.</div></li>
 <li class="cc miss"><div class="ck">Marketing</div><div class="cv"><span class="nd">needs data feed</span></div><div class="cn">Meta and Google spend. A cost agent will feed this.</div></li>
