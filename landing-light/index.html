@@ -401,6 +401,12 @@ footer p{grid-column:1/-1;margin:10px 0 0;padding-top:22px;border-top:1px solid 
 /* lead 71 */
 .m71{display:none}
 @media (max-width:640px){.d71{display:none}.m71{display:inline}}
+/* facts 72 */
+.hero .facts>div{text-align:center}.hero .facts .fg36{justify-content:center}
+@media (min-width:641px){.hero .facts{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}.hero .facts>div{padding:0 10px}}
+@media (max-width:640px){.hero .facts{grid-template-columns:1fr 1fr}.hero .facts>div:nth-child(n){padding:20px 8px 18px}}
+/* fix 73 */
+@media (max-width:640px){.hero .facts>div:nth-child(n){padding-inline:6px}.hero .facts span{font-size:13px;letter-spacing:-.01em;text-wrap:balance}}
 </style><style id="dk9" media="not all">:root{--ink:#eef5f0;--mut:#9db0a5;--line:#1f2c25;--wash:#0f1914;--mist:#101d16;--green:#3ddc84;--leaf:#3ddc84;color-scheme:dark}
 body{background:#070c09}header{background:rgba(7,12,9,.86)}
 .btn{color:#04140b}.btn i{background:#04140b;color:#3ddc84}.btn:hover{background:#6be8a4}
