@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Toode, tarne ja tasud",
 "You keep per sale": "Sulle jääb müügi pealt",
 "Orders per month": "Tellimusi kuus",
-"Illustration with example numbers; results are not guaranteed.": "Illustratsioon näidisnumbritega; tulemused ei ole garanteeritud.",
 "€49.00, 1 item from Verdell": "€49.00, 1 toode poest Verdell",
 "€98.00, 2 items from Verdell": "€98.00, 2 toodet poest Verdell",
 "€147.00, 3 items from Verdell": "€147.00, 3 toodet poest Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Ideaalne, aitäh!",
 "today, for your first 3 days": "täna, sinu esimese 3 päeva eest",
 "Get it all for €1": "Võta kõik €1 eest",
-"Then from €79/month. Renews automatically, cancel any time.": "Seejärel alates €79/kuu. Uueneb automaatselt, tühista igal ajal.",
 "Good to know before you start": "Hea teada enne alustamist",
 "Do I need to buy stock?": "Kas pean laovaru ostma?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Ei. Laovaru pole vaja osta ja miinimumtellimust ei ole. Partnerid panevad tootele etiketi ja saadavad selle teele siis, kui keegi sinult tellib.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Funktsioonid",
 "Menu": "Menüü",
-"Steady monthly revenue": "Stabiilne igakuine tulu"
+"Steady monthly revenue": "Stabiilne igakuine tulu",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Näide, garantiita. Enne makse, reklaami ja muid kulusid.",
+"Then from €79/month. Cancel anytime.": "Seejärel alates €79/kuu. Tühista igal ajal."
 }

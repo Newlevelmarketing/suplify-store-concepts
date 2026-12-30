@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produs, livrare și comisioane",
 "You keep per sale": "Îți rămân per vânzare",
 "Orders per month": "Comenzi pe lună",
-"Illustration with example numbers; results are not guaranteed.": "Ilustrație cu cifre exemplu; rezultatele nu sunt garantate.",
 "€49.00, 1 item from Verdell": "€49,00, 1 produs de la Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 produse de la Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 produse de la Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Perfect, mulțumesc!",
 "today, for your first 3 days": "azi, pentru primele 3 zile",
 "Get it all for €1": "Ia totul cu €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Apoi de la €79/lună. Se reînnoiește automat, anulezi oricând.",
 "Good to know before you start": "Bine de știut înainte să începi",
 "Do I need to buy stock?": "Trebuie să cumpăr stoc?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nu. Nu ai stoc de cumpărat și nici comandă minimă. Partenerii etichetează și trimit produsele când cineva comandă de la tine.",
@@ -482,5 +480,7 @@
 "Contact": "Contact",
 "Features": "Funcții",
 "Menu": "Meniu",
-"Steady monthly revenue": "Venit lunar stabil"
+"Steady monthly revenue": "Venit lunar stabil",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Exemplu, fără garanție. Înainte de taxe, reclame și alte costuri.",
+"Then from €79/month. Cancel anytime.": "Apoi de la €79/lună. Anulezi oricând."
 }

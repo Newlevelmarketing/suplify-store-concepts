@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produkt, doprava a poplatky",
 "You keep per sale": "Z každého prodeje ti zůstane",
 "Orders per month": "Objednávek měsíčně",
-"Illustration with example numbers; results are not guaranteed.": "Ilustrace s ukázkovými čísly; výsledky nejsou zaručené.",
 "€49.00, 1 item from Verdell": "49,00 €, 1 položka od Verdell",
 "€98.00, 2 items from Verdell": "98,00 €, 2 položky od Verdell",
 "€147.00, 3 items from Verdell": "147,00 €, 3 položky od Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Super, díky!",
 "today, for your first 3 days": "dnes, na první 3 dny",
 "Get it all for €1": "Získej to všechno za 1 €",
-"Then from €79/month. Renews automatically, cancel any time.": "Potom od 79 €/měsíc. Obnovuje se automaticky, zrušíš kdykoli.",
 "Good to know before you start": "Co je dobré vědět, než začneš",
 "Do I need to buy stock?": "Musím nakoupit zásoby?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Ne. Nekupuješ žádné zásoby a není tu žádný minimální odběr. Partneři produkty označí etiketou a odešlou, až když si u tebe někdo objedná.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Funkce",
 "Menu": "Menu",
-"Steady monthly revenue": "Stabilní měsíční tržby"
+"Steady monthly revenue": "Stabilní měsíční tržby",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Příklad, bez záruky. Před daněmi, reklamou a dalšími náklady.",
+"Then from €79/month. Cancel anytime.": "Potom od 79 €/měsíc. Zrušíš kdykoli."
 }

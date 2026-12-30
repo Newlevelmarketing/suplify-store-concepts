@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Продукт, доставка и такси",
 "You keep per sale": "Остава за теб от продажба",
 "Orders per month": "Поръчки на месец",
-"Illustration with example numbers; results are not guaranteed.": "Илюстрация с примерни числа; резултатите не са гарантирани.",
 "€49.00, 1 item from Verdell": "€49.00, 1 артикул от Verdell",
 "€98.00, 2 items from Verdell": "€98.00, 2 артикула от Verdell",
 "€147.00, 3 items from Verdell": "€147.00, 3 артикула от Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Супер, благодаря!",
 "today, for your first 3 days": "днес, за първите ти 3 дни",
 "Get it all for €1": "Вземи всичко за €1",
-"Then from €79/month. Renews automatically, cancel any time.": "После от €79/месец. Подновява се автоматично, отказ по всяко време.",
 "Good to know before you start": "Добре е да знаеш, преди да започнеш",
 "Do I need to buy stock?": "Трябва ли да купувам стока?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Не. Няма стока за купуване и няма минимална поръчка. Партньорите слагат етикет и изпращат продуктите, когато някой поръча от теб.",
@@ -482,5 +480,7 @@
 "Contact": "Контакт",
 "Features": "Функции",
 "Menu": "Меню",
-"Steady monthly revenue": "Стабилни месечни приходи"
+"Steady monthly revenue": "Стабилни месечни приходи",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Пример, без гаранция. Преди данъци, реклама и други разходи.",
+"Then from €79/month. Cancel anytime.": "После от €79/месец. Отказ по всяко време."
 }

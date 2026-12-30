@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Tuote, toimitus ja palkkiot",
 "You keep per sale": "Sinulle jää myynnistä",
 "Orders per month": "Tilauksia kuukaudessa",
-"Illustration with example numbers; results are not guaranteed.": "Havainnollistus esimerkkiluvuilla. Tuloksia ei taata.",
 "€49.00, 1 item from Verdell": "49,00 €, 1 tuote kaupasta Verdell",
 "€98.00, 2 items from Verdell": "98,00 €, 2 tuotetta kaupasta Verdell",
 "€147.00, 3 items from Verdell": "147,00 €, 3 tuotetta kaupasta Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Täydellistä, kiitos!",
 "today, for your first 3 days": "tänään, ensimmäisiltä 3 päivältä",
 "Get it all for €1": "Ota kaikki 1 €:lla",
-"Then from €79/month. Renews automatically, cancel any time.": "Sen jälkeen alkaen 79 €/kk. Uusiutuu automaattisesti, peru milloin vain.",
 "Good to know before you start": "Hyvä tietää ennen kuin aloitat",
 "Do I need to buy stock?": "Pitääkö minun ostaa varastoa?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Ei. Varastoa ei tarvitse ostaa, eikä minimitilausta ole. Kumppanit etiketöivät ja lähettävät tuotteet, kun joku tilaa sinulta.",
@@ -482,5 +480,7 @@
 "Contact": "Yhteystiedot",
 "Features": "Ominaisuudet",
 "Menu": "Valikko",
-"Steady monthly revenue": "Tasainen kuukausimyynti"
+"Steady monthly revenue": "Tasainen kuukausimyynti",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Esimerkki, ei takuuta. Ennen veroja, mainontaa ja muita kuluja.",
+"Then from €79/month. Cancel anytime.": "Sitten alkaen 79 €/kk. Peru milloin vain."
 }

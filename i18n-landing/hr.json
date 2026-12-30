@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Proizvod, dostava i naknade",
 "You keep per sale": "Tebi ostaje po prodaji",
 "Orders per month": "Narudžbi mjesečno",
-"Illustration with example numbers; results are not guaranteed.": "Prikaz s oglednim brojkama; rezultati nisu zajamčeni.",
 "€49.00, 1 item from Verdell": "49,00 €, 1 artikl iz trgovine Verdell",
 "€98.00, 2 items from Verdell": "98,00 €, 2 artikla iz trgovine Verdell",
 "€147.00, 3 items from Verdell": "147,00 €, 3 artikla iz trgovine Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Savršeno, hvala!",
 "today, for your first 3 days": "danas, za prva 3 dana",
 "Get it all for €1": "Uzmi sve za 1 €",
-"Then from €79/month. Renews automatically, cancel any time.": "Zatim od 79 €/mj. Obnavlja se automatski, otkaži kad god želiš.",
 "Good to know before you start": "Dobro je znati prije početka",
 "Do I need to buy stock?": "Moram li kupiti zalihe?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Ne. Nema kupnje zaliha ni minimalne narudžbe. Partneri etiketiraju i šalju proizvode kad netko naruči kod tebe.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Značajke",
 "Menu": "Izbornik",
-"Steady monthly revenue": "Stabilan mjesečni prihod"
+"Steady monthly revenue": "Stabilan mjesečni prihod",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Primjer, bez jamstva. Prije poreza, oglasa i drugih troškova.",
+"Then from €79/month. Cancel anytime.": "Zatim od 79 €/mj. Otkaži kad god želiš."
 }

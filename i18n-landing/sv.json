@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produkt, frakt och avgifter",
 "You keep per sale": "Du behåller per försäljning",
 "Orders per month": "Beställningar per månad",
-"Illustration with example numbers; results are not guaranteed.": "Illustration med exempelsiffror; resultat garanteras inte.",
 "€49.00, 1 item from Verdell": "€49,00, 1 vara från Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 varor från Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 varor från Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Perfekt, tack!",
 "today, for your first 3 days": "i dag, för dina första 3 dagar",
 "Get it all for €1": "Få allt för €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Sedan från €79/månad. Förnyas automatiskt, avsluta när du vill.",
 "Good to know before you start": "Bra att veta innan du börjar",
 "Do I need to buy stock?": "Måste jag köpa in lager?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nej. Det finns inget lager att köpa in och ingen minimiorder. Partnerna etiketterar och skickar produkterna när någon beställer av dig.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Funktioner",
 "Menu": "Meny",
-"Steady monthly revenue": "Stabila månadsintäkter"
+"Steady monthly revenue": "Stabila månadsintäkter",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Exempel, ingen garanti. Före skatt, annonser och andra kostnader.",
+"Then from €79/month. Cancel anytime.": "Sedan från €79/månad. Avsluta när du vill."
 }

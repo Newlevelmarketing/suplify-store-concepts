@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produkt, frakt og gebyrer",
 "You keep per sale": "Du beholder per salg",
 "Orders per month": "Bestillinger per måned",
-"Illustration with example numbers; results are not guaranteed.": "Illustrasjon med eksempeltall; resultater er ikke garantert.",
 "€49.00, 1 item from Verdell": "€49,00, 1 vare fra Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 varer fra Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 varer fra Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Perfekt, takk!",
 "today, for your first 3 days": "i dag, for de 3 første dagene",
 "Get it all for €1": "Få alt for €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Deretter fra €79/måned. Fornyes automatisk, si opp når som helst.",
 "Good to know before you start": "Greit å vite før du starter",
 "Do I need to buy stock?": "Må jeg kjøpe inn varelager?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nei. Du trenger ikke kjøpe varelager, og det er ingen minstebestilling. Partnere setter på etikett og sender produktene når noen bestiller hos deg.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Funksjoner",
 "Menu": "Meny",
-"Steady monthly revenue": "Stabile månedlige inntekter"
+"Steady monthly revenue": "Stabile månedlige inntekter",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Eksempel, ingen garanti. Før skatt, annonser og andre kostnader.",
+"Then from €79/month. Cancel anytime.": "Deretter fra €79/måned. Si opp når som helst."
 }

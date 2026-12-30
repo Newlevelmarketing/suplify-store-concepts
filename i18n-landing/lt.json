@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produktas, siuntimas ir mokesčiai",
 "You keep per sale": "Tau lieka nuo pardavimo",
 "Orders per month": "Užsakymų per mėnesį",
-"Illustration with example numbers; results are not guaranteed.": "Iliustracija su pavyzdiniais skaičiais; rezultatai negarantuojami.",
 "€49.00, 1 item from Verdell": "€49,00, 1 prekė iš Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 prekės iš Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 prekės iš Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Puiku, ačiū!",
 "today, for your first 3 days": "šiandien, už pirmas 3 dienas",
 "Get it all for €1": "Gauk viską už €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Vėliau nuo €79/mėn. Atsinaujina automatiškai, atšauk bet kada.",
 "Good to know before you start": "Ką verta žinoti prieš pradedant",
 "Do I need to buy stock?": "Ar reikia pirkti atsargas?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Ne. Nereikia pirkti atsargų ir nėra minimalaus užsakymo. Partneriai užklijuoja etiketes ir išsiunčia produktus tada, kai kas nors iš tavęs užsako.",
@@ -482,5 +480,7 @@
 "Contact": "Kontaktai",
 "Features": "Funkcijos",
 "Menu": "Meniu",
-"Steady monthly revenue": "Stabilios mėnesio pajamos"
+"Steady monthly revenue": "Stabilios mėnesio pajamos",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Pavyzdys, be garantijos. Prieš mokesčius, reklamą ir kitas išlaidas.",
+"Then from €79/month. Cancel anytime.": "Vėliau nuo €79/mėn. Atšaukti gali bet kada."
 }

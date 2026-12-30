@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Product, verzending en fees",
 "You keep per sale": "Dit houd je over per verkoop",
 "Orders per month": "Bestellingen per maand",
-"Illustration with example numbers; results are not guaranteed.": "Illustratie met voorbeeldcijfers; resultaten zijn niet gegarandeerd.",
 "€49.00, 1 item from Verdell": "€49,00, 1 artikel van Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 artikelen van Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 artikelen van Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Perfect, bedankt!",
 "today, for your first 3 days": "vandaag, voor je eerste 3 dagen",
 "Get it all for €1": "Pak alles voor €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Daarna vanaf €79/maand. Wordt automatisch verlengd, altijd opzegbaar.",
 "Good to know before you start": "Goed om te weten voordat je begint",
 "Do I need to buy stock?": "Moet ik voorraad inkopen?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nee. Je hoeft geen voorraad in te kopen en er is geen minimale afname. Partners etiketteren en verzenden producten zodra iemand bij jou bestelt.",
@@ -482,5 +480,7 @@
 "Contact": "Contact",
 "Features": "Functies",
 "Menu": "Menu",
-"Steady monthly revenue": "Stabiele maandomzet"
+"Steady monthly revenue": "Stabiele maandomzet",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Voorbeeld, geen garantie. Vóór belasting, advertenties en andere kosten.",
+"Then from €79/month. Cancel anytime.": "Daarna vanaf €79/maand. Altijd opzegbaar."
 }

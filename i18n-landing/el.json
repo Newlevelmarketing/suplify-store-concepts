@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Προϊόν, αποστολή και χρεώσεις",
 "You keep per sale": "Κρατάς ανά πώληση",
 "Orders per month": "Παραγγελίες τον μήνα",
-"Illustration with example numbers; results are not guaranteed.": "Απεικόνιση με ενδεικτικά νούμερα· τα αποτελέσματα δεν είναι εγγυημένα.",
 "€49.00, 1 item from Verdell": "€49,00, 1 προϊόν από Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 προϊόντα από Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 προϊόντα από Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Τέλεια, ευχαριστώ!",
 "today, for your first 3 days": "σήμερα, για τις 3 πρώτες σου μέρες",
 "Get it all for €1": "Πάρ' τα όλα με €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Μετά, από €79/μήνα. Ανανεώνεται αυτόματα, ακύρωση όποτε θες.",
 "Good to know before you start": "Καλό να ξέρεις πριν ξεκινήσεις",
 "Do I need to buy stock?": "Χρειάζεται να αγοράσω απόθεμα;",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Όχι. Δεν υπάρχει απόθεμα για αγορά ούτε ελάχιστη παραγγελία. Οι συνεργάτες βάζουν ετικέτα και στέλνουν τα προϊόντα όταν κάποιος παραγγείλει από σένα.",
@@ -482,5 +480,7 @@
 "Contact": "Επικοινωνία",
 "Features": "Λειτουργίες",
 "Menu": "Μενού",
-"Steady monthly revenue": "Σταθερά μηνιαία έσοδα"
+"Steady monthly revenue": "Σταθερά μηνιαία έσοδα",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Παράδειγμα, χωρίς εγγύηση. Πριν από φόρους, διαφημίσεις και άλλα έξοδα.",
+"Then from €79/month. Cancel anytime.": "Μετά από €79/μήνα. Ακύρωση όποτε θες."
 }

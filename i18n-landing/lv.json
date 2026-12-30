@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produkts, piegāde un komisijas",
 "You keep per sale": "Tev paliek no pārdevuma",
 "Orders per month": "Pasūtījumi mēnesī",
-"Illustration with example numbers; results are not guaranteed.": "Ilustrācija ar piemēra skaitļiem; rezultāti nav garantēti.",
 "€49.00, 1 item from Verdell": "€49,00, 1 prece no Verdell",
 "€98.00, 2 items from Verdell": "€98,00, 2 preces no Verdell",
 "€147.00, 3 items from Verdell": "€147,00, 3 preces no Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Ideāli, paldies!",
 "today, for your first 3 days": "šodien, par pirmajām 3 dienām",
 "Get it all for €1": "Saņem visu par €1",
-"Then from €79/month. Renews automatically, cancel any time.": "Pēc tam no €79 mēnesī. Atjaunojas automātiski, atcel jebkurā laikā.",
 "Good to know before you start": "Ko vērts zināt pirms starta",
 "Do I need to buy stock?": "Vai man jāpērk krājumi?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nē. Nav jāpērk krājumi, un nav minimālā pasūtījuma. Partneri uzliek etiķeti un nosūta produktus tad, kad kāds pie tevis pasūta.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakti",
 "Features": "Funkcijas",
 "Menu": "Izvēlne",
-"Steady monthly revenue": "Stabili ikmēneša ieņēmumi"
+"Steady monthly revenue": "Stabili ikmēneša ieņēmumi",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Piemērs, bez garantijas. Pirms nodokļiem, reklāmas un citām izmaksām.",
+"Then from €79/month. Cancel anytime.": "Pēc tam no €79 mēnesī. Atcel jebkurā laikā."
 }

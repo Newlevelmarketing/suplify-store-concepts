@@ -251,7 +251,6 @@
 "Product, shipping and fees": "Produkt, Versand und Gebühren",
 "You keep per sale": "Das bleibt dir pro Verkauf",
 "Orders per month": "Bestellungen pro Monat",
-"Illustration with example numbers; results are not guaranteed.": "Darstellung mit Beispielzahlen; Ergebnisse sind nicht garantiert.",
 "€49.00, 1 item from Verdell": "49,00 €, 1 Artikel von Verdell",
 "€98.00, 2 items from Verdell": "98,00 €, 2 Artikel von Verdell",
 "€147.00, 3 items from Verdell": "147,00 €, 3 Artikel von Verdell",
@@ -320,7 +319,6 @@
 "Perfect, thanks!": "Perfekt, danke!",
 "today, for your first 3 days": "heute, für deine ersten 3 Tage",
 "Get it all for €1": "Alles für 1 € sichern",
-"Then from €79/month. Renews automatically, cancel any time.": "Danach ab 79 €/Monat. Verlängert sich automatisch, jederzeit kündbar.",
 "Good to know before you start": "Gut zu wissen, bevor du startest",
 "Do I need to buy stock?": "Muss ich Ware einkaufen?",
 "No. There is no stock to buy and no minimum order. Partners label and ship products when someone orders from you.": "Nein. Du musst keine Ware einkaufen, und es gibt keine Mindestbestellung. Partner etikettieren und verschicken Produkte, wenn jemand bei dir bestellt.",
@@ -482,5 +480,7 @@
 "Contact": "Kontakt",
 "Features": "Funktionen",
 "Menu": "Menü",
-"Steady monthly revenue": "Stabiler Monatsumsatz"
+"Steady monthly revenue": "Stabiler Monatsumsatz",
+"Example, not guaranteed. Before taxes, ads and other costs.": "Beispiel, keine Garantie. Vor Steuern, Werbung und weiteren Kosten.",
+"Then from €79/month. Cancel anytime.": "Danach ab 79 €/Monat. Jederzeit kündbar."
 }
