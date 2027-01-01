@@ -1062,6 +1062,8 @@ img.real{background:#4b0d1c}
 /* Computers: the lock sits on the corner of the picture, so the text keeps its width. */
 @media (min-width:880px){.gf11:not(.on)>span:after{position:absolute;left:34px;right:auto;top:auto;bottom:4px;margin:0}}
 @media (min-width:880px) and (max-width:1060px){html:not([lang="de"]) .gf11>span{padding:6px;gap:6px}html:not([lang="de"]) .gf11 .ic,html:not([lang="de"]) .gf11 .ic img{width:28px;height:28px}html:not([lang="de"]) .gf11 .ic.de37{font-size:12px}html:not([lang="de"]) .gf11 b{font-size:11px;letter-spacing:-.03em}html:not([lang="de"]) .gf11 small{font-size:10.5px}html:not([lang="de"]) .gf11:not(.on)>span:after{left:24px;width:14px;height:14px;background-size:9px}}
+/* Owner, 1 Jan: "cancel anytime" is a line of its own on phones; on computers it never breaks in the middle when it fits a line. */
+.any8{display:inline-block}@media (max-width:879px){.any8{display:block}}
 .pb{position:relative;overflow:hidden}.pb>span{display:block;width:100%;height:100%}.pb>span>svg{display:block;width:100%;height:100%}.pb>span[data-payment-frame]{position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(15,23,42,.18)}
 /* /start's payment page, second version (owner, 1 Jan: more premium, bonus code, "Ändern"). page.ts appends this for
    Suplify with sign-up first (/start and /v3); every rule is under html[data-v2], so the other pages keep theirs. */
@@ -1151,6 +1153,8 @@ html[data-v2] .z-secure svg{width:13px;height:13px;flex:none;color:var(--gd)}
  html[data-v2] .m3.pay .paybox .paym{grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:6px}
  html[data-v2] .m3.pay .pm{padding:6px;gap:6px}
 }
+/* Owner, 1 Jan: more air between the price card and the e-mail field, on phones with room for it. */
+@media (max-width:879px) and (min-height:640px){html[data-v2] .m3.pay .s3>.paybox{margin-top:22px}html[data-v2] .m3.pay .step .v7ny{display:inline-block}}
 </style>
 </head>
 <body>
@@ -1314,7 +1318,7 @@ html[data-v2] .z-secure svg{width:13px;height:13px;flex:none;color:var(--gd)}
         <p class="lead">Von 10 bis 10.000 Bestellungen im Monat.<br>Eine Plattform, die mit dir wächst.</p>
       </section>
       <section class="step s3">
-        <div class="pay25"><div class="v7ny">Fast geschafft</div><h1>Starte für <span class="hl">1€</span></h1>
+        <div class="pay25"><div class="v7ny">Deine Marke in 5 Minuten</div><h1>Jetzt starten für <span class="hl">1€</span></h1>
           <div class="sum25 num"><div><span>Bonus-Code: <b>2027</b></span><span class="ok41"><i class="ck41" aria-hidden="true"></i>Aktiv</span></div><div><span>Heute</span><b class="big25">1€</b></div><div><span id="p25a"></span><b id="p25b"></b></div></div></div>
         <div class="ny41"><div class="v7ny">Neujahrsangebot</div><span class="cd41 num"><span>Bonus-Code: <b>2027</b></span></span></div>
         <div class="h41"><h1>Wähle deinen <span class="hl">Plan</span></h1></div>
@@ -1410,7 +1414,7 @@ const DAY8=new Date(Date.now()+C.days*864e5).toLocaleDateString(C.intl,{day:'2-d
 function due8(){
   const d=$('#due8');if(!d)return;const p=P[plan],amount=yearly?say('js.payYear',{price:p.yt}):say('js.payMonth',{price:p.m});
   d.querySelector('p b').textContent=say('js.due')+(document.documentElement.lang==='fr'?'\u00a0:':':');d.querySelector('strong').textContent=C.fee;
-  d.querySelector('small').innerHTML=`<span class="ln8">${say('js.renew',{fee:C.fee})} <b>${say('js.renewFrom',{date:DAY8,amount})}</b></span><span class="ln8">${say('js.cancel').replace(/\S*-mail\S*/i,'<span class="nw8">$&</span>')} ${say('js.anytime')}</span>`;
+  d.querySelector('small').innerHTML=`<span class="ln8">${say('js.renew',{fee:C.fee})} <b>${say('js.renewFrom',{date:DAY8,amount})}</b></span><span class="ln8">${say('js.cancel').replace(/\S*-mail\S*/i,'<span class="nw8">$&</span>')} <span class="any8">${say('js.anytime')}</span></span>`;
 }
 function sync(){
   // Paid (sfShowPaid below): the page shows that plan and period, whatever is tapped.
