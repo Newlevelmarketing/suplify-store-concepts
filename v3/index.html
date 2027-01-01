@@ -893,9 +893,7 @@ img.real{background:#4b0d1c}
 @media (min-width:880px){.p8head{margin-bottom:clamp(30px,4.5vh,40px)}}
 .pb{position:relative;overflow:hidden}.pb>span{display:block;width:100%;height:100%}.pb>span>svg{display:block;width:100%;height:100%}.pb>span[data-payment-frame]{position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(15,23,42,.18)}</style>
 </head>
-<body><style>#lg{position:fixed;inset:0;z-index:99;background:#fff;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}#lg.on{opacity:1;visibility:visible}#lg iframe{border:0;width:100%;height:100%;display:block}#dn{position:fixed;z-index:120;left:50%;top:18px;transform:translate(-50%,-80px);background:#111312;color:#fff;font:600 14px/1.4 "Plus Jakarta Sans",sans-serif;padding:12px 18px;border-radius:14px;transition:transform .3s;width:max-content;max-width:88vw;text-align:center}#dn.on{transform:translate(-50%,0)}</style>
-<div id="lg" aria-hidden="true"><iframe title="Anmelden" src="login.html"></iframe></div><div id="dn" role="status">Entwurf: Hier wird später wirklich bezahlt.</div>
-<script>(function(){var L=document.getElementById("lg"),N=document.getElementById("dn"),cb;window.v3login=function(f){cb=f;L.classList.add("on");L.removeAttribute("aria-hidden")};window.v3note=function(){N.classList.add("on");setTimeout(function(){N.classList.remove("on")},2600)};addEventListener("message",function(e){if(e.source!==L.firstElementChild.contentWindow)return;if(e.data==="v3back"){L.classList.remove("on")}if(e.data&&e.data.v3ok){window.v3in=true;document.getElementById("pemail").value=e.data.v3ok;L.classList.remove("on");cb&&cb()}})})()</script>
+<body>
 <div class="behind"></div><div class="dim"></div>
 
 <div class="modal m0" id="m" role="dialog" aria-modal="true" aria-label="Start mit Suplify">
@@ -1386,5 +1384,47 @@ if(i>0)morePictures();else{Promise.all($$('img.real').map(e=>e.complete?0:new Pr
 })();</script>
 
 
-</body>
+<style>
+#lg{position:fixed;inset:0;z-index:50;background:#e9ebe9;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}#lg.on{opacity:1;visibility:visible}
+#dn{position:fixed;z-index:120;left:50%;top:18px;transform:translate(-50%,-90px);background:#111312;color:#fff;font:600 14px/1.4 "Plus Jakarta Sans",sans-serif;padding:12px 18px;border-radius:14px;transition:transform .3s;width:max-content;max-width:88vw;text-align:center}#dn.on{transform:translate(-50%,0)}
+#lg,#lg button,#lg input{font-family:"Plus Jakarta Sans",-apple-system,sans-serif}
+#lg .vis{background:radial-gradient(75% 48% at 60% 0,rgba(33,140,86,.72),transparent 70%),radial-gradient(90% 60% at 15% 100%,rgba(10,70,42,.5),transparent 70%),#04100a}
+#lg .track{width:min(84%,360px)}#lg .tl{margin-top:0}#lg .tl li span b{display:block;font-size:15px;font-weight:700}#lg .tl li span small{display:block;font-size:12.5px;color:#a9b5ae;margin-top:1px}#lg .tl li.n{color:#fff}
+.lgg{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;margin-top:18px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font-size:15.5px;font-weight:600}.lgg svg{width:20px;height:20px}.lgg:focus-visible,.lgl:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.lgo{display:flex;align-items:center;gap:12px;margin:12px 0;font-size:13px;color:var(--mut)}.lgo:before,.lgo:after{content:"";flex:1;height:1px;background:var(--line)}
+#lg .pinput{height:50px}#lg #lgc{letter-spacing:.35em;text-align:center;font-size:22px;font-weight:700;margin-top:18px;height:58px}#lg #lgc::placeholder{color:#c4c8c5}
+#lg .pterms a{color:inherit}.lgw{display:grid;justify-items:center;gap:22px;width:100%}.lgw>img{height:30px;width:auto}#lg .pterms{font-size:12px;margin-top:10px}.lgs{margin-top:10px;font-size:13.5px;color:var(--mut)}.lgl{font-weight:700;color:var(--gd);border-radius:6px;padding:6px 2px}
+@media (min-width:880px){#lg{place-items:center;display:grid;padding:36px}#lg .pmail{margin-top:0}}
+@media (max-width:879px){#lg .modal{height:100dvh;min-height:0;grid-template-rows:minmax(0,1fr) auto!important}.lgw{gap:18px;padding-top:30px}#lg .track{padding:16px 18px}}
+@media (max-width:879px) and (max-height:700px){.lgw{gap:0;padding-top:44px}.lgw>img{position:absolute;top:20px;left:50%;transform:translateX(-50%);height:24px}#lg .track{padding:12px 16px}#lg .tl{gap:9px}#lg .tl li span small{display:none}.lgg{margin-top:12px;height:46px}.lgo{margin:8px 0}#lg .pinput{height:46px}#lg .lead{margin-top:4px!important}#lg .dots{margin-bottom:12px!important}#lg .pterms{margin-top:8px;font-size:11.5px}.lgs{margin-top:4px}}
+@media (max-width:879px) and (max-height:600px){#lg .track{display:none}.lgw{padding-top:36px}.lgw>img{position:static;transform:none;height:30px}#lg .dots{display:none}}
+</style>
+<div id="lg" aria-hidden="true"><div class="behind"></div><div class="dim"></div><div class="modal ml" role="dialog" aria-modal="true" aria-label="Konto erstellen">
+<button class="backt" type="button" data-lb aria-label="Zurück"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><a class="exit" href="https://suplify.ai/de" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+<div class="vis"><div class="v on"><div class="lgw"><img src="a/a0a5032396.svg" alt="Suplify"><div class="track"><ul class="tl"><li class="n"><i></i><span><b>Konto erstellen</b><small>Dauert nur ein paar Sekunden</small></span></li><li><i></i><span><b>Plan wählen</b><small>Basic oder Pro</small></span></li><li><i></i><span><b>Marke starten</b><small>Logo, Produkte und Shop</small></span></li></ul></div></div></div></div>
+<div class="panel"><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="copy">
+<section class="step on" id="lga"><div class="v7ny">Fast geschafft</div><h1>Erstelle dein <span class="hl">Konto</span></h1><p class="lead">Kein Passwort nötig.</p>
+<button class="lgg" type="button"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" class="h-5 w-5 shrink-0"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"></path><path fill="none" d="M0 0h48v48H0z"></path></svg>Weiter mit Google</button><div class="lgo">oder</div>
+<form id="lgf"><label class="pmail" for="lgm">E-Mail</label><input class="pinput" id="lgm" type="email" required autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="du@beispiel.de"></form>
+<p class="pterms">Wenn du fortfährst, akzeptierst du <a href="https://suplify.ai/de/agb" target="_blank">AGB</a>, <a href="https://suplify.ai/de/avv" target="_blank">AVV</a> und <a href="https://suplify.ai/de/nutzungsrichtlinie" target="_blank">Nutzungsrichtlinie</a>. <a href="https://suplify.ai/de/datenschutz" target="_blank">Datenschutz</a></p>
+<p class="lgs"><span>Schon ein Konto?</span> <button class="lgl" type="button" id="lgt">Anmelden</button></p></section>
+<section class="step" id="lgb"><div class="v7ny">Schau in dein Postfach</div><h1><span class="hl">Code</span> eingeben</h1><p class="lead">Gesendet an <b id="lge" style="overflow-wrap:anywhere"></b></p>
+<form id="lgk"><input class="pinput" id="lgc" inputmode="numeric" autocomplete="one-time-code" aria-label="Code" placeholder="000000" maxlength="6" pattern="[0-9]{6}" required></form>
+<p class="lgs">Entwurf: Gib 6 beliebige Zahlen ein.</p><p class="lgs">Nichts angekommen? <button class="lgl" type="button" id="lgr">Nochmal senden</button></p></section>
+</div><div class="foot"><button class="back" type="button" data-lb><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Zurück</button><button class="next" id="lgn" form="lgf">Weiter <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div></div></div>
+<div id="dn" role="status"></div>
+<script>(function(){var $=function(i){return document.getElementById(i)},L=$("lg"),M=$("m"),N=$("dn"),cb,tm,si=false;
+function note(t){N.textContent=t;N.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){N.classList.remove("on")},2600)}
+function show(c){$("lga").classList.toggle("on",!c);$("lgb").classList.toggle("on",c);$("lgn").setAttribute("form",c?"lgk":"lgf")}
+function hide(){L.classList.remove("on");L.setAttribute("aria-hidden","true");M.inert=false}
+function done(m){window.v3in=true;$("pemail").value=m;hide();cb&&cb()}
+window.v3note=function(){note("Entwurf: Hier wird später wirklich bezahlt.")};
+window.v3login=function(f){cb=f;show(false);L.classList.add("on");L.removeAttribute("aria-hidden");M.inert=true};
+L.querySelector(".lgg").onclick=function(){done("du@gmail.com")};
+$("lgf").onsubmit=function(e){e.preventDefault();$("lge").textContent=$("lgm").value;$("lgc").value="";show(true);$("lgc").focus()};
+$("lgk").onsubmit=function(e){e.preventDefault();done($("lgm").value)};
+$("lgc").oninput=function(){this.value=this.value.replace(/[^0-9]/g,"");if(this.value.length===6)done($("lgm").value)};
+$("lgr").onclick=function(){note("Entwurf: Hier kommt später ein neuer Code.")};
+$("lgt").onclick=function(){si=!si;L.querySelector("#lga h1").innerHTML=si?'Willkommen <span class="hl">zurück</span>':'Erstelle dein <span class="hl">Konto</span>';this.previousElementSibling.textContent=si?"Noch kein Konto?":"Schon ein Konto?";this.textContent=si?"Konto erstellen":"Anmelden"};
+L.querySelectorAll("[data-lb]").forEach(function(b){b.onclick=function(){$("lgb").classList.contains("on")?show(false):hide()}})})()</script></body>
 </html>
